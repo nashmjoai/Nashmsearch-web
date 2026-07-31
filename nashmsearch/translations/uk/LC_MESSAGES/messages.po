@@ -1,0 +1,2399 @@
+# Ukrainian translations for .
+# Copyright (C) 2020 ORGANIZATION
+# This file is distributed under the same license as the  project.
+#
+# Translators:
+# pvhn4 <pvhn4@protonmail.com>, 2017
+# zubr139, 2016-2017
+# Andrij Mizyk <andmizyk@gmail.com>, 2022.
+# Markus Heiser <markus.heiser@darmarit.de>, 2022, 2023.
+# BalkanMadman <zurabid2016@gmail.com>, 2023.
+# return42 <markus.heiser@darmarit.de>, 2023.
+# maxch <maxletters@tutanota.com>, 2023.
+# SomeTr <SomeTr@users.noreply.translate.codeberg.org>, 2023, 2024.
+# SomeTr <sometr@users.noreply.translate.codeberg.org>, 2025.
+# return42 <return42@users.noreply.translate.codeberg.org>, 2025.
+# Anonymous <anonymous@users.noreply.translate.codeberg.org>, 2025.
+# maxch <maxch@users.noreply.translate.codeberg.org>, 2025.
+# BalkanMadman <balkanmadman@users.noreply.translate.codeberg.org>, 2025.
+# curtwheeler <curtwheeler@users.noreply.translate.codeberg.org>, 2025.
+# SomeTr <sometr@noreply.codeberg.org>, 2025, 2026.
+# sprinklerillicitly <sprinklerillicitly@noreply.codeberg.org>, 2025.
+# return42 <return42@noreply.codeberg.org>, 2025.
+msgid ""
+msgstr ""
+"Project-Id-Version:  nashmsearch\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2026-07-15 15:45+0000\n"
+"PO-Revision-Date: 2026-06-14 13:07+0000\n"
+"Last-Translator: SomeTr <sometr@noreply.codeberg.org>\n"
+"Language: uk\n"
+"Language-Team: Ukrainian "
+"<https://translate.codeberg.org/projects/nashmsearch/nashmsearch/uk/>\n"
+"Plural-Forms: nplurals=4; plural=(n % 1 == 0 && n % 10 == 1 && n % 100 !="
+" 11 ? 0 : n % 1 == 0 && n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n "
+"% 100 > 14) ? 1 : n % 1 == 0 && (n % 10 ==0 || (n % 10 >=5 && n % 10 <=9)"
+" || (n % 100 >=11 && n % 100 <=14 )) ? 2: 3);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#. CONSTANT_NAMES['NO_SUBGROUPING']
+#: nashmsearch/nashmsearch.msg
+msgid "without further subgrouping"
+msgstr "без подальшого підгрупування"
+
+#. CONSTANT_NAMES['DEFAULT_CATEGORY']
+#: nashmsearch/nashmsearch.msg
+msgid "other"
+msgstr "інше"
+
+#. CATEGORY_NAMES['FILES']
+#: nashmsearch/nashmsearch.msg
+msgid "files"
+msgstr "файли"
+
+#. CATEGORY_NAMES['GENERAL']
+#: nashmsearch/nashmsearch.msg
+msgid "general"
+msgstr "загальні"
+
+#. CATEGORY_NAMES['MUSIC']
+#: nashmsearch/nashmsearch.msg
+msgid "music"
+msgstr "музика"
+
+#. CATEGORY_NAMES['SOCIAL_MEDIA']
+#: nashmsearch/nashmsearch.msg
+msgid "social media"
+msgstr "соцмережі"
+
+#. CATEGORY_NAMES['IMAGES']
+#: nashmsearch/nashmsearch.msg
+msgid "images"
+msgstr "зображення"
+
+#. CATEGORY_NAMES['VIDEOS']
+#: nashmsearch/nashmsearch.msg
+msgid "videos"
+msgstr "відео"
+
+#. CATEGORY_NAMES['RADIO']
+#: nashmsearch/engines/radio_browser.py:160 nashmsearch/nashmsearch.msg
+msgid "radio"
+msgstr "радіо"
+
+#. CATEGORY_NAMES['TV']
+#: nashmsearch/nashmsearch.msg
+msgid "tv"
+msgstr "ТБ"
+
+#. CATEGORY_NAMES['IT']
+#: nashmsearch/nashmsearch.msg
+msgid "it"
+msgstr "IT"
+
+#. CATEGORY_NAMES['NEWS']
+#: nashmsearch/nashmsearch.msg
+msgid "news"
+msgstr "новини"
+
+#. CATEGORY_NAMES['MAP']
+#: nashmsearch/nashmsearch.msg
+msgid "map"
+msgstr "карти"
+
+#. CATEGORY_NAMES['ONIONS']
+#: nashmsearch/nashmsearch.msg
+msgid "onions"
+msgstr "onions"
+
+#. CATEGORY_NAMES['SCIENCE']
+#: nashmsearch/nashmsearch.msg
+msgid "science"
+msgstr "наука"
+
+#. CATEGORY_GROUPS['APPS']
+#: nashmsearch/nashmsearch.msg
+msgid "apps"
+msgstr "програми"
+
+#. CATEGORY_GROUPS['DICTIONARIES']
+#: nashmsearch/nashmsearch.msg
+msgid "dictionaries"
+msgstr "словники"
+
+#. CATEGORY_GROUPS['LYRICS']
+#: nashmsearch/nashmsearch.msg
+msgid "lyrics"
+msgstr "тексти пісень"
+
+#. CATEGORY_GROUPS['PACKAGES']
+#: nashmsearch/nashmsearch.msg
+msgid "packages"
+msgstr "пакети"
+
+#. CATEGORY_GROUPS['Q_A']
+#: nashmsearch/nashmsearch.msg
+msgid "q&a"
+msgstr "запитання і відповіді"
+
+#. CATEGORY_GROUPS['REPOS']
+#: nashmsearch/nashmsearch.msg
+msgid "repos"
+msgstr "репозиторії"
+
+#. CATEGORY_GROUPS['SOFTWARE_WIKIS']
+#: nashmsearch/nashmsearch.msg
+msgid "software wikis"
+msgstr "вікі програм"
+
+#. CATEGORY_GROUPS['WEB']
+#: nashmsearch/nashmsearch.msg
+msgid "web"
+msgstr "веб"
+
+#. CATEGORY_GROUPS['SCIENTIFIC PUBLICATIONS']
+#: nashmsearch/nashmsearch.msg
+msgid "scientific publications"
+msgstr "наукові публікації"
+
+#. STYLE_NAMES['AUTO']
+#: nashmsearch/nashmsearch.msg
+msgid "auto"
+msgstr "автоматично"
+
+#. STYLE_NAMES['LIGHT']
+#: nashmsearch/nashmsearch.msg
+msgid "light"
+msgstr "світла"
+
+#. STYLE_NAMES['DARK']
+#: nashmsearch/nashmsearch.msg
+msgid "dark"
+msgstr "темна"
+
+#. STYLE_NAMES['BLACK']
+#: nashmsearch/nashmsearch.msg
+msgid "black"
+msgstr "чорна"
+
+#. BRAND_CUSTOM_LINKS['UPTIME']
+#: nashmsearch/nashmsearch.msg
+msgid "Uptime"
+msgstr "Час роботи"
+
+#. BRAND_CUSTOM_LINKS['ABOUT']
+#: nashmsearch/nashmsearch.msg nashmsearch/templates/simple/base.html:47
+msgid "About"
+msgstr "Про"
+
+#. WEATHER_TERMS['AVERAGE TEMP.']
+#: nashmsearch/nashmsearch.msg
+msgid "Average temp."
+msgstr "Середня темп."
+
+#. WEATHER_TERMS['CLOUD COVER']
+#: nashmsearch/nashmsearch.msg
+msgid "Cloud cover"
+msgstr "Хмарність"
+
+#. WEATHER_TERMS['CONDITION']
+#: nashmsearch/nashmsearch.msg
+msgid "Condition"
+msgstr "Умови"
+
+#. WEATHER_TERMS['CURRENT CONDITION']
+#: nashmsearch/nashmsearch.msg
+msgid "Current condition"
+msgstr "Поточні умови"
+
+#. WEATHER_TERMS['EVENING']
+#: nashmsearch/nashmsearch.msg
+msgid "Evening"
+msgstr "Вечір"
+
+#. WEATHER_TERMS['FEELS LIKE']
+#: nashmsearch/nashmsearch.msg
+msgid "Feels like"
+msgstr "Відчувається як"
+
+#. WEATHER_TERMS['HUMIDITY']
+#: nashmsearch/nashmsearch.msg nashmsearch/templates/simple/answer/weather.html:29
+msgid "Humidity"
+msgstr "Вологість"
+
+#. WEATHER_TERMS['MAX TEMP.']
+#: nashmsearch/nashmsearch.msg
+msgid "Max temp."
+msgstr "Макс. температура"
+
+#. WEATHER_TERMS['MIN TEMP.']
+#: nashmsearch/nashmsearch.msg
+msgid "Min temp."
+msgstr "Мін. температура"
+
+#. WEATHER_TERMS['MORNING']
+#: nashmsearch/nashmsearch.msg
+msgid "Morning"
+msgstr "Ранок"
+
+#. WEATHER_TERMS['NIGHT']
+#: nashmsearch/nashmsearch.msg
+msgid "Night"
+msgstr "Ніч"
+
+#. WEATHER_TERMS['NOON']
+#: nashmsearch/nashmsearch.msg
+msgid "Noon"
+msgstr "День"
+
+#. WEATHER_TERMS['PRESSURE']
+#: nashmsearch/nashmsearch.msg nashmsearch/templates/simple/answer/weather.html:25
+msgid "Pressure"
+msgstr "Тиск"
+
+#. WEATHER_TERMS['SUNRISE']
+#: nashmsearch/nashmsearch.msg
+msgid "Sunrise"
+msgstr "Схід"
+
+#. WEATHER_TERMS['SUNSET']
+#: nashmsearch/nashmsearch.msg
+msgid "Sunset"
+msgstr "Захід"
+
+#. WEATHER_TERMS['TEMPERATURE']
+#: nashmsearch/nashmsearch.msg nashmsearch/templates/simple/answer/weather.html:17
+msgid "Temperature"
+msgstr "Температура"
+
+#. WEATHER_TERMS['UV INDEX']
+#: nashmsearch/nashmsearch.msg
+msgid "UV index"
+msgstr "Індекс УФ"
+
+#. WEATHER_TERMS['VISIBILITY']
+#: nashmsearch/nashmsearch.msg
+msgid "Visibility"
+msgstr "Видимість"
+
+#. WEATHER_TERMS['WIND']
+#: nashmsearch/nashmsearch.msg nashmsearch/templates/simple/answer/weather.html:23
+msgid "Wind"
+msgstr "Вітер"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Clear sky"
+msgstr "Ясне небо"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Partly cloudy"
+msgstr "Мінлива хмарність"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Cloudy"
+msgstr "Хмарно"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Fair"
+msgstr "Ясно"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Fog"
+msgstr "Туман"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Light rain and thunder"
+msgstr "Невеликий дощ із грозою"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Light rain showers and thunder"
+msgstr "Короткочасні зливи з грозою"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Light rain showers"
+msgstr "Короткочасні зливи"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Light rain"
+msgstr "Невеликий дощ"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Rain and thunder"
+msgstr "Дощ із грозою"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Rain showers and thunder"
+msgstr "Зливи з грозою"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Rain showers"
+msgstr "Зливи"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Rain"
+msgstr "Дощ"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Heavy rain and thunder"
+msgstr "Сильний дощ із грозою"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Heavy rain showers and thunder"
+msgstr "Сильні зливи з грозою"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Heavy rain showers"
+msgstr "Сильні зливи"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Heavy rain"
+msgstr "Сильний дощ"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Light sleet and thunder"
+msgstr "Невеликий мокрий сніг із грозою"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Light sleet showers and thunder"
+msgstr "Короткочасні зливи з мокрим снігом і грозою"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Light sleet showers"
+msgstr "Короткочасні зливи з мокрим снігом"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Light sleet"
+msgstr "Невеликий мокрий сніг"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Sleet and thunder"
+msgstr "Mокрий сніг із грозою"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Sleet showers and thunder"
+msgstr "Зливи з мокрим снігом і грозою"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Sleet showers"
+msgstr "Зливи з мокрим снігом"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Sleet"
+msgstr "Mокрий сніг"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Heavy sleet and thunder"
+msgstr "Сильний мокрий сніг із грозою"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Heavy sleet showers and thunder"
+msgstr "Сильні зливи з мокрим снігом і грозою"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Heavy sleet showers"
+msgstr "Сильні зливи з мокрим снігом"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Heavy sleet"
+msgstr "Сильний мокрий сніг"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Light snow and thunder"
+msgstr "Невеликий сніг із грозою"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Light snow showers and thunder"
+msgstr "Невеликий снігопад із грозою"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Light snow showers"
+msgstr "Невеликий снігопад"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Light snow"
+msgstr "Невеликий сніг"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Snow and thunder"
+msgstr "Сніг із грозою"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Snow showers and thunder"
+msgstr "Снігопад із грозою"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Snow showers"
+msgstr "Снігопад"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Snow"
+msgstr "Сніг"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Heavy snow and thunder"
+msgstr "Сильний сніг із грозою"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Heavy snow showers and thunder"
+msgstr "Сильний снігопад із грозою"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Heavy snow showers"
+msgstr "Сильний снігопад"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Heavy snow"
+msgstr "Сильний сніг"
+
+#. SOCIAL_MEDIA_TERMS['SUBSCRIBERS']
+#: nashmsearch/engines/lemmy.py:85 nashmsearch/nashmsearch.msg
+msgid "subscribers"
+msgstr "підписників"
+
+#. SOCIAL_MEDIA_TERMS['POSTS']
+#: nashmsearch/engines/lemmy.py:86 nashmsearch/nashmsearch.msg
+msgid "posts"
+msgstr "дописів"
+
+#. SOCIAL_MEDIA_TERMS['ACTIVE USERS']
+#: nashmsearch/engines/lemmy.py:87 nashmsearch/nashmsearch.msg
+msgid "active users"
+msgstr "активних користувачів"
+
+#. SOCIAL_MEDIA_TERMS['COMMENTS']
+#: nashmsearch/engines/discourse.py:157 nashmsearch/engines/hackernews.py:83
+#: nashmsearch/engines/lemmy.py:130 nashmsearch/nashmsearch.msg
+msgid "comments"
+msgstr "коментарів"
+
+#. SOCIAL_MEDIA_TERMS['USER']
+#: nashmsearch/engines/lemmy.py:129 nashmsearch/engines/lemmy.py:164 nashmsearch/nashmsearch.msg
+msgid "user"
+msgstr "користувач"
+
+#. SOCIAL_MEDIA_TERMS['COMMUNITY']
+#: nashmsearch/engines/lemmy.py:131 nashmsearch/engines/lemmy.py:165 nashmsearch/nashmsearch.msg
+msgid "community"
+msgstr "спільнота"
+
+#. SOCIAL_MEDIA_TERMS['POINTS']
+#: nashmsearch/engines/hackernews.py:83 nashmsearch/nashmsearch.msg
+msgid "points"
+msgstr "балів"
+
+#. SOCIAL_MEDIA_TERMS['TITLE']
+#: nashmsearch/nashmsearch.msg
+msgid "title"
+msgstr "назва"
+
+#. SOCIAL_MEDIA_TERMS['AUTHOR']
+#: nashmsearch/engines/hackernews.py:86 nashmsearch/nashmsearch.msg
+msgid "author"
+msgstr "автор"
+
+#. SOCIAL_MEDIA_TERMS['THREAD OPEN']
+#: nashmsearch/engines/discourse.py:149 nashmsearch/nashmsearch.msg
+msgid "open"
+msgstr "відкрито"
+
+#. SOCIAL_MEDIA_TERMS['THREAD CLOSED']
+#: nashmsearch/engines/discourse.py:149 nashmsearch/nashmsearch.msg
+msgid "closed"
+msgstr "закрито"
+
+#. SOCIAL_MEDIA_TERMS['THREAD ANSWERED']
+#: nashmsearch/engines/discourse.py:160 nashmsearch/nashmsearch.msg
+msgid "answered"
+msgstr "є відповідь"
+
+#: nashmsearch/webapp.py:326
+msgid "No item found"
+msgstr "Нічого не знайдено"
+
+#: nashmsearch/engines/qwant.py:286
+#: nashmsearch/templates/simple/result_templates/images.html:62 nashmsearch/webapp.py:328
+msgid "Source"
+msgstr "Джерело"
+
+#: nashmsearch/webapp.py:330
+msgid "Error loading the next page"
+msgstr "Не вдалося завантажити наступну сторінку"
+
+#: nashmsearch/webapp.py:478 nashmsearch/webapp.py:876
+msgid "Invalid settings, please edit your preferences"
+msgstr "Неправильні налаштування, будь ласка, зробіть зміни в налаштуваннях"
+
+#: nashmsearch/webapp.py:494
+msgid "Invalid settings"
+msgstr "Неправильні налаштування"
+
+#: nashmsearch/webapp.py:570 nashmsearch/webapp.py:660
+msgid "search error"
+msgstr "помилка пошуку"
+
+#: nashmsearch/webutils.py:36
+msgid "timeout"
+msgstr "тайм-аут"
+
+#: nashmsearch/webutils.py:37
+msgid "parsing error"
+msgstr "помилка парсингу"
+
+#: nashmsearch/webutils.py:38
+msgid "HTTP protocol error"
+msgstr "помилка протоколу HTTP"
+
+#: nashmsearch/webutils.py:39
+msgid "network error"
+msgstr "помилка мережі"
+
+#: nashmsearch/webutils.py:40
+msgid "SSL error: certificate validation has failed"
+msgstr "Помилка SSL: не вдалося перевірити сертифікат"
+
+#: nashmsearch/webutils.py:42
+msgid "unexpected crash"
+msgstr "непередбачена помилка"
+
+#: nashmsearch/webutils.py:49
+msgid "HTTP error"
+msgstr "помилка HTTP"
+
+#: nashmsearch/webutils.py:50
+msgid "HTTP connection error"
+msgstr "помилка з’єднання HTTP"
+
+#: nashmsearch/webutils.py:56
+msgid "proxy error"
+msgstr "помилка проксі"
+
+#: nashmsearch/webutils.py:57
+msgid "CAPTCHA"
+msgstr "CAPTCHA"
+
+#: nashmsearch/webutils.py:58
+msgid "too many requests"
+msgstr "забагато запитів"
+
+#: nashmsearch/webutils.py:59
+msgid "access denied"
+msgstr "доступ заборонено"
+
+#: nashmsearch/webutils.py:60
+msgid "server API error"
+msgstr "помилка API сервера"
+
+#: nashmsearch/webutils.py:79
+msgid "Suspended"
+msgstr "Призупинено"
+
+#: nashmsearch/webutils.py:307
+#, python-brace-format
+msgid "{minutes} minute(s) ago"
+msgstr "{minutes} хвилин тому"
+
+#: nashmsearch/webutils.py:308
+#, python-brace-format
+msgid "{hours} hour(s), {minutes} minute(s) ago"
+msgstr "{hours} годин, {minutes} хвилин тому"
+
+#: nashmsearch/answerers/random.py:68
+msgid "Generate different random values"
+msgstr "Створити різні випадкові значення"
+
+#: nashmsearch/answerers/statistics.py:37
+#, python-brace-format
+msgid "Compute {func} of the arguments"
+msgstr "Обчислити {func} від аргументів"
+
+#: nashmsearch/engines/boardreader.py:108
+#, python-brace-format
+msgid "Posted by {author}"
+msgstr "Опубліковано {author}"
+
+#: nashmsearch/engines/openstreetmap.py:155
+msgid "Show route in map .."
+msgstr "Показати маршрут на карті ..."
+
+#: nashmsearch/engines/pdbe.py:96
+#, python-brace-format
+msgid "{title} (OBSOLETE)"
+msgstr "{title} (ЗАСТАРІЛО)"
+
+#: nashmsearch/engines/pdbe.py:103
+msgid "This entry has been superseded by"
+msgstr "Цей запис було замінено на"
+
+#: nashmsearch/engines/qwant.py:288
+msgid "Channel"
+msgstr "Канал"
+
+#: nashmsearch/engines/radio_browser.py:162
+msgid "bitrate"
+msgstr "бітрейт"
+
+#: nashmsearch/engines/radio_browser.py:163
+msgid "votes"
+msgstr "голоси"
+
+#: nashmsearch/engines/radio_browser.py:164
+msgid "clicks"
+msgstr "кліки"
+
+#: nashmsearch/engines/semantic_scholar.py:141
+#, python-brace-format
+msgid ""
+"{numCitations} citations from the year {firstCitationVelocityYear} to "
+"{lastCitationVelocityYear}"
+msgstr ""
+"{numCitations} цитувань з {firstCitationVelocityYear} по "
+"{lastCitationVelocityYear} рік"
+
+#: nashmsearch/engines/tineye.py:42
+msgid ""
+"Could not read that image url. This may be due to an unsupported file "
+"format. TinEye only supports images that are JPEG, PNG, GIF, BMP, TIFF or"
+" WebP."
+msgstr ""
+"Не вдалося зчитати зображення за вказаним URL. Можливо, тому що формат "
+"цього зображення не підтримується. TinEye підтримує зображення у форматах"
+" JPEG, PNG, GIF, BMP, TIFF та WebP."
+
+#: nashmsearch/engines/tineye.py:48
+msgid ""
+"The image is too simple to find matches. TinEye requires a basic level of"
+" visual detail to successfully identify matches."
+msgstr ""
+"Зображення занадто просте, щоб знайти збіги. TinEye вимагає базового "
+"рівня візуальної деталізації для успішного визначення збігів."
+
+#: nashmsearch/engines/tineye.py:53
+msgid "The image could not be downloaded."
+msgstr "Зображення неможливо завантажити."
+
+#: nashmsearch/engines/zlibrary.py:80
+msgid "Language"
+msgstr "Мова"
+
+#: nashmsearch/engines/zlibrary.py:81
+msgid "Book rating"
+msgstr "Рейтинг книги"
+
+#: nashmsearch/engines/zlibrary.py:82
+msgid "File quality"
+msgstr "Якість файлу"
+
+#: nashmsearch/plugins/ahmia_filter.py:33
+msgid "Ahmia blacklist"
+msgstr "Чорний список Ahmia"
+
+#: nashmsearch/plugins/ahmia_filter.py:34
+msgid "Filter out onion results that appear in Ahmia's blacklist."
+msgstr "Відфільтрувати onion-адреси, внесені до чорного списку Ahmia."
+
+#: nashmsearch/plugins/calculator.py:25
+msgid "Calculator"
+msgstr "Калькулятор"
+
+#: nashmsearch/plugins/calculator.py:26
+msgid "Parses and solves mathematical expressions."
+msgstr "Аналізує і розв’язує математичні вирази."
+
+#: nashmsearch/plugins/hash_plugin.py:33
+msgid "Hash plugin"
+msgstr "Плагін Hash"
+
+#: nashmsearch/plugins/hash_plugin.py:35
+msgid ""
+"Converts strings to different hash digests. Available functions: md5, "
+"sha1, sha224, sha256, sha384, sha512."
+msgstr ""
+"Конвертує рядки у різні хеш-дайджести. Доступні функції: md5, sha1, "
+"sha224, sha256, sha384, sha512."
+
+#: nashmsearch/plugins/hash_plugin.py:63
+msgid "hash digest"
+msgstr "геш-послідовність"
+
+#: nashmsearch/plugins/hostnames.py:119
+msgid "Hostnames plugin"
+msgstr "Плагін Hostnames"
+
+#: nashmsearch/plugins/hostnames.py:120
+msgid "Rewrite hostnames and remove or prioritize results based on the hostname"
+msgstr ""
+"Перепишіть імена хостів і видаляйте результати або визначайте їх "
+"пріоритетність на основі імені хоста"
+
+#: nashmsearch/plugins/infinite_scroll.py:25
+msgid "Infinite scroll"
+msgstr "Нескінченна прокрутка"
+
+#: nashmsearch/plugins/infinite_scroll.py:26
+msgid ""
+"Automatically loads the next page when scrolling to bottom of the current"
+" page"
+msgstr ""
+"Автоматично завантажує наступну сторінку при прокручуванні до кінця "
+"поточної"
+
+#: nashmsearch/plugins/oa_doi_rewrite.py:54
+msgid "Open Access DOI rewrite"
+msgstr "Переадресація на Open Access DOI"
+
+#: nashmsearch/plugins/oa_doi_rewrite.py:55
+msgid ""
+"Avoid paywalls by redirecting to open-access versions of publications "
+"when available"
+msgstr ""
+"Уникайте платіжних каналів шляхом переадресації на версії публікацій з "
+"відкритим доступом, коли це можливо"
+
+#: nashmsearch/plugins/self_info.py:37
+msgid "Self Information"
+msgstr "Інформація про себе"
+
+#: nashmsearch/plugins/self_info.py:39
+msgid ""
+"Displays your IP if the query is \"ip\" and your user agent if the query "
+"is \"user-agent\"."
+msgstr ""
+"Показує вашу IP-адресу, якщо запит «ip», і ваш User-Agent, якщо запит "
+"«user-agent»."
+
+#: nashmsearch/plugins/self_info.py:53
+msgid "Your IP is: "
+msgstr "Ваша IP-адреса: "
+
+#: nashmsearch/plugins/self_info.py:57
+msgid "Your user-agent is: "
+msgstr "Ваш User-Agent: "
+
+#: nashmsearch/plugins/time_zone.py:33
+msgid "Timezones plugin"
+msgstr "Плагін часового поясу"
+
+#: nashmsearch/plugins/time_zone.py:34
+msgid "Display the current time on different time zones."
+msgstr "Показує поточний час у різних часових поясах."
+
+#: nashmsearch/plugins/tor_check.py:41
+msgid "Tor check plugin"
+msgstr "Плагін перевірки Tor"
+
+#: nashmsearch/plugins/tor_check.py:43
+msgid ""
+"This plugin checks if the address of the request is a Tor exit-node, and "
+"informs the user if it is; like check.torproject.org, but from Nashm Search."
+msgstr ""
+"Цей плагін перевіряє, чи належить адреса запиту вихідному вузлу Tor і, "
+"якщо так, інформує користувача; як check.torproject.org, але від Nashm Search."
+
+#: nashmsearch/plugins/tor_check.py:64
+msgid "Could not download the list of Tor exit-nodes from"
+msgstr "Не вдалося завантажити список вихідних вузлів Tor із"
+
+#: nashmsearch/plugins/tor_check.py:71
+msgid "You are using Tor and it looks like you have the external IP address"
+msgstr "Ви використовуєте Tor, і виглядає так, що у вас зовнішня IP-адреса"
+
+#: nashmsearch/plugins/tor_check.py:75
+msgid "You are not using Tor and you have the external IP address"
+msgstr "Ви не використовуєте Tor, і у вас зовнішня IP-адреса"
+
+#: nashmsearch/plugins/tracker_url_remover.py:35
+msgid "Tracker URL remover"
+msgstr "Видалення URL-адреси трекера"
+
+#: nashmsearch/plugins/tracker_url_remover.py:36
+msgid "Remove trackers arguments from the returned URL"
+msgstr "Вилучіть аргументи трекера з поверненої URL-адреси"
+
+#: nashmsearch/plugins/unit_converter.py:42
+msgid "Unit converter plugin"
+msgstr "Плагін-конвертер одиниць вимірювання"
+
+#: nashmsearch/plugins/unit_converter.py:43
+msgid "Convert between units"
+msgstr "Конвертувати одиниці"
+
+#: nashmsearch/result_types/answer.py:223
+#, python-brace-format
+msgid "{location}: {temperature}, {condition}"
+msgstr "{location}: {temperature}, {condition}"
+
+#: nashmsearch/templates/simple/404.html:4
+msgid "Page not found"
+msgstr "Сторінку не знайдено"
+
+#: nashmsearch/templates/simple/404.html:6
+#, python-format
+msgid "Go to %(search_page)s."
+msgstr "Перейти до %(search_page)s."
+
+#: nashmsearch/templates/simple/404.html:6
+msgid "search page"
+msgstr "сторінки пошуку"
+
+#: nashmsearch/templates/simple/base.html:51
+msgid "Donate"
+msgstr "Пожертви"
+
+#: nashmsearch/templates/simple/base.html:56 nashmsearch/templates/simple/base.html:58
+#: nashmsearch/templates/simple/preferences.html:152
+msgid "Preferences"
+msgstr "Опції"
+
+#: nashmsearch/templates/simple/base.html:69
+msgid "Powered by"
+msgstr "Використовується"
+
+#: nashmsearch/templates/simple/base.html:69
+msgid "a privacy-respecting, open metasearch engine"
+msgstr "відкрита пошукова система, що поважає конфіденційність"
+
+#: nashmsearch/templates/simple/base.html:70
+#: nashmsearch/templates/simple/result_templates/packages.html:59
+msgid "Source code"
+msgstr "Вихідний код"
+
+#: nashmsearch/templates/simple/base.html:71
+msgid "Issue tracker"
+msgstr "Трекер помилок"
+
+#: nashmsearch/templates/simple/base.html:72 nashmsearch/templates/simple/stats.html:17
+msgid "Engine stats"
+msgstr "Статистика пошукової системи"
+
+#: nashmsearch/templates/simple/base.html:74
+msgid "Public instances"
+msgstr "Публічні екземпляри"
+
+#: nashmsearch/templates/simple/base.html:77
+msgid "Privacy policy"
+msgstr "Політика приватності"
+
+#: nashmsearch/templates/simple/base.html:80
+msgid "Contact instance maintainer"
+msgstr "Зв’язатися з власником екземпляра"
+
+#: nashmsearch/templates/simple/categories.html:30
+msgid "Click on the magnifier to perform search"
+msgstr "Натисніть лупу, щоб виконати пошук"
+
+#: nashmsearch/templates/simple/macros.html:41
+msgid "Length"
+msgstr "Довжина"
+
+#: nashmsearch/templates/simple/macros.html:42
+#: nashmsearch/templates/simple/result_templates/paper.html:74
+msgid "Views"
+msgstr "Перегляди"
+
+#: nashmsearch/templates/simple/macros.html:43
+#: nashmsearch/templates/simple/result_templates/file.html:18
+#: nashmsearch/templates/simple/result_templates/images.html:52
+#: nashmsearch/templates/simple/result_templates/paper.html:14
+msgid "Author"
+msgstr "Автор"
+
+#: nashmsearch/templates/simple/macros.html:51
+msgid "cached"
+msgstr "кеш"
+
+#: nashmsearch/templates/simple/preferences.html:65
+msgid "No HTTPS"
+msgstr "Без HTTPS"
+
+#: nashmsearch/templates/simple/elements/engines_msg.html:14
+#: nashmsearch/templates/simple/preferences.html:69
+#: nashmsearch/templates/simple/preferences.html:70
+msgid "View error logs and submit a bug report"
+msgstr "Перегляньте журнали помилок і надішліть звіт про недолік"
+
+#: nashmsearch/templates/simple/preferences.html:74
+msgid "!bang for this engine"
+msgstr "!bang для цієї пошукової системи"
+
+#: nashmsearch/templates/simple/preferences.html:80
+msgid "!bang for its categories"
+msgstr "!bang для її категорій"
+
+#: nashmsearch/templates/simple/preferences.html:102
+#: nashmsearch/templates/simple/stats.html:63
+msgid "Median"
+msgstr "Медіана"
+
+#: nashmsearch/templates/simple/preferences.html:103
+#: nashmsearch/templates/simple/stats.html:69
+msgid "P80"
+msgstr "P80"
+
+#: nashmsearch/templates/simple/preferences.html:104
+#: nashmsearch/templates/simple/stats.html:75
+msgid "P95"
+msgstr "P95"
+
+#: nashmsearch/templates/simple/preferences.html:134
+msgid "Errors:"
+msgstr "Помилки:"
+
+#: nashmsearch/templates/simple/preferences.html:156
+msgid ""
+"This is a preview of the settings used by the 'Search URL' you used to "
+"get here."
+msgstr ""
+"Це попередній перегляд налаштувань, які використовуються в «Посиланні на "
+"пошук», за яким ви потрапили сюди."
+
+#: nashmsearch/templates/simple/preferences.html:158
+msgid "Press save to copy these preferences to your browser."
+msgstr "Натисніть «Зберегти», щоб скопіювати ці налаштування у свій браузер."
+
+#: nashmsearch/templates/simple/preferences.html:159
+msgid "Click here to view your browser preferences instead:"
+msgstr "Щоб переглянути налаштування браузера, натисніть тут:"
+
+#: nashmsearch/templates/simple/preferences.html:169
+msgid "General"
+msgstr "Загальні"
+
+#: nashmsearch/templates/simple/preferences.html:172
+msgid "Default categories"
+msgstr "Типові категорії"
+
+#: nashmsearch/templates/simple/preferences.html:200
+msgid "User interface"
+msgstr "Інтерфейс користувача"
+
+#: nashmsearch/templates/simple/preferences.html:220
+msgid "Privacy"
+msgstr "Конфіденційність"
+
+#: nashmsearch/templates/simple/preferences.html:235
+#: nashmsearch/templates/simple/result_templates/images.html:63
+msgid "Engines"
+msgstr "Пошукові системи"
+
+#: nashmsearch/templates/simple/preferences.html:237
+msgid "Currently used search engines"
+msgstr "Пошукові системи, які використовуються"
+
+#: nashmsearch/templates/simple/preferences.html:246
+msgid "Special Queries"
+msgstr "Особливі запити"
+
+#: nashmsearch/templates/simple/preferences.html:254
+msgid "Cookies"
+msgstr "Cookie-файли"
+
+#: nashmsearch/templates/simple/results.html:32
+msgid "Info"
+msgstr "Інфо"
+
+#: nashmsearch/templates/simple/results.html:73
+msgid "Back to top"
+msgstr "Доверху"
+
+#: nashmsearch/templates/simple/results.html:91
+msgid "Previous page"
+msgstr "Попередня сторінка"
+
+#: nashmsearch/templates/simple/results.html:109
+msgid "Next page"
+msgstr "Наступна сторінка"
+
+#: nashmsearch/templates/simple/search.html:3
+msgid "Display the front page"
+msgstr "Показати головну сторінку"
+
+#: nashmsearch/templates/simple/search.html:9
+#: nashmsearch/templates/simple/simple_search.html:5
+msgid "Search for..."
+msgstr "Шукати..."
+
+#: nashmsearch/templates/simple/search.html:10
+#: nashmsearch/templates/simple/simple_search.html:6
+msgid "clear"
+msgstr "очистити"
+
+#: nashmsearch/templates/simple/search.html:11
+#: nashmsearch/templates/simple/simple_search.html:7
+msgid "search"
+msgstr "шукати"
+
+#: nashmsearch/templates/simple/stats.html:20
+msgid "There is currently no data available. "
+msgstr "В даний час немає доступних даних. "
+
+#: nashmsearch/templates/simple/preferences/engines.html:24
+#: nashmsearch/templates/simple/stats.html:24
+msgid "Engine name"
+msgstr "Назва пошукової системи"
+
+#: nashmsearch/templates/simple/stats.html:25
+msgid "Scores"
+msgstr "Влучань"
+
+#: nashmsearch/templates/simple/stats.html:26
+msgid "Result count"
+msgstr "Кількість результатів"
+
+#: nashmsearch/templates/simple/elements/engines_msg.html:7
+#: nashmsearch/templates/simple/preferences/engines.html:30
+#: nashmsearch/templates/simple/stats.html:27
+msgid "Response time"
+msgstr "Час відгуку"
+
+#: nashmsearch/templates/simple/preferences/engines.html:34
+#: nashmsearch/templates/simple/stats.html:28
+msgid "Reliability"
+msgstr "Надійність"
+
+#: nashmsearch/templates/simple/stats.html:58
+msgid "Total"
+msgstr "Всього"
+
+#: nashmsearch/templates/simple/stats.html:59
+msgid "HTTP"
+msgstr "HTTP"
+
+#: nashmsearch/templates/simple/stats.html:60
+msgid "Processing"
+msgstr "Обробляється"
+
+#: nashmsearch/templates/simple/stats.html:98
+msgid "Warnings"
+msgstr "Попередження"
+
+#: nashmsearch/templates/simple/stats.html:98
+msgid "Errors and exceptions"
+msgstr "Помилки і винятки"
+
+#: nashmsearch/templates/simple/stats.html:104
+msgid "Exception"
+msgstr "Виняток"
+
+#: nashmsearch/templates/simple/stats.html:106
+msgid "Message"
+msgstr "Повідомлення"
+
+#: nashmsearch/templates/simple/stats.html:108
+msgid "Percentage"
+msgstr "Відсоток"
+
+#: nashmsearch/templates/simple/stats.html:110
+msgid "Parameter"
+msgstr "Параметр"
+
+#: nashmsearch/templates/simple/result_templates/code.html:29
+#: nashmsearch/templates/simple/result_templates/file.html:24
+#: nashmsearch/templates/simple/stats.html:118
+msgid "Filename"
+msgstr "Назва файлу"
+
+#: nashmsearch/templates/simple/stats.html:119
+msgid "Function"
+msgstr "Функція"
+
+#: nashmsearch/templates/simple/stats.html:120
+msgid "Code"
+msgstr "Код"
+
+#: nashmsearch/templates/simple/answer/translations.html:12
+#: nashmsearch/templates/simple/preferences/answerers.html:8
+msgid "Examples"
+msgstr "Приклади"
+
+#: nashmsearch/templates/simple/answer/translations.html:21
+msgid "Definitions"
+msgstr "Визначення"
+
+#: nashmsearch/templates/simple/answer/translations.html:30
+msgid "Synonyms"
+msgstr "Синоніми"
+
+#: nashmsearch/templates/simple/answer/weather.html:19
+msgid "Feels Like"
+msgstr "Відчувається як"
+
+#: nashmsearch/templates/simple/elements/answers.html:2
+msgid "Answers"
+msgstr "Відповіді"
+
+#: nashmsearch/templates/simple/elements/apis.html:3
+msgid "Download results"
+msgstr "Завантажити результати"
+
+#: nashmsearch/templates/simple/elements/corrections.html:2
+msgid "Try searching for:"
+msgstr "Спробуйте шукати:"
+
+#: nashmsearch/templates/simple/elements/engines_msg.html:4
+msgid "Messages from the search engines"
+msgstr "Повідомлення від пошукових систем"
+
+#: nashmsearch/templates/simple/elements/engines_msg.html:7
+msgid "seconds"
+msgstr "секунд"
+
+#: nashmsearch/templates/simple/elements/search_url.html:3
+msgid "Search URL"
+msgstr "Посилання на пошук"
+
+#: nashmsearch/templates/simple/elements/search_url.html:4
+#: nashmsearch/templates/simple/preferences/cookies.html:54
+msgid "Copied"
+msgstr "Скопійовано"
+
+#: nashmsearch/templates/simple/elements/search_url.html:4
+#: nashmsearch/templates/simple/preferences/cookies.html:54
+msgid "Copy"
+msgstr "Копіювати"
+
+#: nashmsearch/templates/simple/elements/suggestions.html:3
+msgid "Suggestions"
+msgstr "Пропозиції"
+
+#: nashmsearch/templates/simple/filters/languages.html:1
+#: nashmsearch/templates/simple/preferences/language.html:2
+msgid "Search language"
+msgstr "Мова пошуку"
+
+#: nashmsearch/templates/simple/filters/languages.html:4
+#: nashmsearch/templates/simple/preferences/language.html:7
+msgid "Default language"
+msgstr "Стандартна мова"
+
+#: nashmsearch/templates/simple/filters/languages.html:8
+#: nashmsearch/templates/simple/preferences/language.html:11
+msgid "Auto-detect"
+msgstr "Автовизначення"
+
+#: nashmsearch/templates/simple/filters/safesearch.html:1
+#: nashmsearch/templates/simple/filters/safesearch.html:2
+#: nashmsearch/templates/simple/filters/safesearch.html:3
+#: nashmsearch/templates/simple/filters/safesearch.html:4
+#: nashmsearch/templates/simple/preferences/engines.html:26
+#: nashmsearch/templates/simple/preferences/safesearch.html:2
+msgid "SafeSearch"
+msgstr "Безпечний пошук"
+
+#: nashmsearch/templates/simple/filters/safesearch.html:2
+#: nashmsearch/templates/simple/preferences/safesearch.html:7
+msgid "Strict"
+msgstr "Строгий"
+
+#: nashmsearch/templates/simple/filters/safesearch.html:3
+#: nashmsearch/templates/simple/preferences/safesearch.html:11
+msgid "Moderate"
+msgstr "Помірний"
+
+#: nashmsearch/templates/simple/filters/safesearch.html:4
+#: nashmsearch/templates/simple/preferences/safesearch.html:15
+msgid "None"
+msgstr "Вимкнений"
+
+#: nashmsearch/templates/simple/filters/time_range.html:1
+#: nashmsearch/templates/simple/preferences/engines.html:27
+msgid "Time range"
+msgstr "Часовий діапазон"
+
+#: nashmsearch/templates/simple/filters/time_range.html:3
+msgid "Anytime"
+msgstr "За весь час"
+
+#: nashmsearch/templates/simple/filters/time_range.html:6
+msgid "Last day"
+msgstr "За останній день"
+
+#: nashmsearch/templates/simple/filters/time_range.html:9
+msgid "Last week"
+msgstr "За останній тиждень"
+
+#: nashmsearch/templates/simple/filters/time_range.html:12
+msgid "Last month"
+msgstr "За останній місяць"
+
+#: nashmsearch/templates/simple/filters/time_range.html:15
+msgid "Last year"
+msgstr "За останній рік"
+
+#: nashmsearch/templates/simple/messages/no_cookies.html:3
+msgid "Information!"
+msgstr "Інформація!"
+
+#: nashmsearch/templates/simple/messages/no_cookies.html:4
+msgid "currently, there are no cookies defined."
+msgstr "в даний час cookie-файли не встановлені."
+
+#: nashmsearch/templates/simple/messages/no_results.html:6
+msgid "Sorry!"
+msgstr "Вибачте!"
+
+#: nashmsearch/templates/simple/messages/no_results.html:12
+msgid "No results were found. You can try to:"
+msgstr "Результатів не знайдено. Ви можете спробувати:"
+
+#: nashmsearch/templates/simple/messages/no_results.html:14
+msgid "There are no more results. You can try to:"
+msgstr "Результатів більше немає. Ви можете спробувати:"
+
+#: nashmsearch/templates/simple/messages/no_results.html:19
+msgid "Refresh the page."
+msgstr "Оновити сторінку."
+
+#: nashmsearch/templates/simple/messages/no_results.html:20
+msgid "Search for another query or select another category (above)."
+msgstr "Шукати за іншим запитом або вибрати іншу категорію (вгорі)."
+
+#: nashmsearch/templates/simple/messages/no_results.html:21
+msgid "Change the search engine used in the preferences:"
+msgstr "Змінити пошукову систему, вказану в налаштуваннях:"
+
+#: nashmsearch/templates/simple/messages/no_results.html:22
+msgid "Switch to another instance:"
+msgstr "Перемкнути екземпляр Nashm Search:"
+
+#: nashmsearch/templates/simple/messages/no_results.html:24
+msgid "Search for another query or select another category."
+msgstr "Шукати за іншим запитом або вибрати іншу категорію."
+
+#: nashmsearch/templates/simple/messages/no_results.html:25
+msgid "Go back to the previous page using the previous page button."
+msgstr "Повернутися до попередньої сторінки, натиснувши «Попередня сторінка»."
+
+#: nashmsearch/templates/simple/preferences/answerers.html:4
+#: nashmsearch/templates/simple/preferences/engines.html:23
+msgid "Allow"
+msgstr "Дозволити"
+
+#: nashmsearch/templates/simple/preferences/answerers.html:5
+msgid "Keywords (first word in query)"
+msgstr "Ключові слова (перше слово в запиті)"
+
+#: nashmsearch/templates/simple/preferences/answerers.html:6
+#: nashmsearch/templates/simple/result_templates/packages.html:7
+msgid "Name"
+msgstr "Назва"
+
+#: nashmsearch/templates/simple/preferences/answerers.html:7
+msgid "Description"
+msgstr "Опис"
+
+#: nashmsearch/templates/simple/preferences/answerers.html:13
+msgid "This is the list of Nashm Search's instant answering modules."
+msgstr "Модулі Nashm Search з миттєвою відповіддю."
+
+#: nashmsearch/templates/simple/preferences/answerers.html:29
+msgid "This is the list of plugins."
+msgstr "Це список плагінів."
+
+#: nashmsearch/templates/simple/preferences/autocomplete.html:2
+msgid "Autocomplete"
+msgstr "Автозаповнення"
+
+#: nashmsearch/templates/simple/preferences/autocomplete.html:15
+msgid "Show possible queries as you type"
+msgstr "Показувати можливі запити під час введення"
+
+#: nashmsearch/templates/simple/preferences/center_alignment.html:2
+msgid "Center Alignment"
+msgstr "Центрування"
+
+#: nashmsearch/templates/simple/preferences/center_alignment.html:14
+msgid "Display results in the center of the page (Oscar layout)."
+msgstr "Показувати результати в центрі сторінки (макет «Oscar»)."
+
+#: nashmsearch/templates/simple/preferences/cookies.html:2
+msgid ""
+"This is the list of cookies and their values Nashm Search is storing on your "
+"computer."
+msgstr ""
+"Список файлів cookie та їх значень, які Nashm Search зберігає на вашому "
+"комп’ютері."
+
+#: nashmsearch/templates/simple/preferences/cookies.html:3
+msgid "With this list, you can assess the transparency of Nashm Search."
+msgstr "За допомогою цього списку ви можете оцінити прозорість Nashm Search."
+
+#: nashmsearch/templates/simple/preferences/cookies.html:9
+msgid "Cookie name"
+msgstr "Ім’я cookie"
+
+#: nashmsearch/templates/simple/preferences/cookies.html:10
+msgid "Value"
+msgstr "Значення"
+
+#: nashmsearch/templates/simple/preferences/cookies.html:23
+msgid "Search URL of the currently saved preferences"
+msgstr "URL-адреса зі збереженими налаштуваннями"
+
+#: nashmsearch/templates/simple/preferences/cookies.html:32
+msgid ""
+"Note: specifying custom settings in the search URL can reduce privacy by "
+"leaking data to the clicked result sites."
+msgstr ""
+"Увага: використання URL з параметрами може призвести до витоку даних на "
+"сайти, відкриті з результатів пошуку."
+
+#: nashmsearch/templates/simple/preferences/cookies.html:35
+msgid "URL to restore your preferences in another browser"
+msgstr "URL для відновлення Ваших налаштувань в іншому оглядачі"
+
+#: nashmsearch/templates/simple/preferences/cookies.html:43
+msgid ""
+"A URL containing your preferences. This URL can be used to restore your "
+"settings on a different device."
+msgstr ""
+"URL-адреса, що містить Ваші налаштування. Цю URL-адресу можна використати"
+" для відновлення налаштувань на іншому пристрої."
+
+#: nashmsearch/templates/simple/preferences/cookies.html:46
+msgid "Copy preferences hash"
+msgstr "Копіювати хеш налаштувань"
+
+#: nashmsearch/templates/simple/preferences/cookies.html:57
+msgid "Insert copied preferences hash (without URL) to restore"
+msgstr "Вставте скопійований хеш налаштувань (без URL-адреси), щоб відновити"
+
+#: nashmsearch/templates/simple/preferences/cookies.html:59
+msgid "Preferences hash"
+msgstr "Хеш налаштувань"
+
+#: nashmsearch/templates/simple/preferences/doi_resolver.html:1
+msgid "Digital Object Identifier (DOI)"
+msgstr "Цифровий ідентифікатор об’єкта (DOI)"
+
+#: nashmsearch/templates/simple/preferences/doi_resolver.html:6
+msgid "Open Access DOI resolver"
+msgstr "Джерело Open Access DOI"
+
+#: nashmsearch/templates/simple/preferences/doi_resolver.html:18
+msgid "Select service used by DOI rewrite"
+msgstr "Виберіть послугу, яку використовує DOI rewrite"
+
+#: nashmsearch/templates/simple/preferences/engines.html:9
+msgid ""
+"This tab does not exist in the user interface, but you can search with "
+"these engines via !bangs."
+msgstr ""
+"Такої вкладки немає в інтерфейсі користувача, але ви можете шукати в цих "
+"системах за допомогою !bangs."
+
+#: nashmsearch/templates/simple/preferences/engines.html:15
+msgid "Enable all"
+msgstr "Увімкнути все"
+
+#: nashmsearch/templates/simple/preferences/engines.html:16
+msgid "Disable all"
+msgstr "Вимкнути все"
+
+#: nashmsearch/templates/simple/preferences/engines.html:25
+msgid "!bang"
+msgstr "!bang"
+
+#: nashmsearch/templates/simple/preferences/engines.html:28
+msgid "Weight"
+msgstr "Вага"
+
+#: nashmsearch/templates/simple/preferences/engines.html:32
+msgid "Max time"
+msgstr "Максимальний час"
+
+#: nashmsearch/templates/simple/preferences/favicon.html:2
+msgid "Favicon Resolver"
+msgstr "Обробник значків"
+
+#: nashmsearch/templates/simple/preferences/favicon.html:15
+msgid "Display favicons near search results"
+msgstr "Показувати значки біля результатів пошуку"
+
+#: nashmsearch/templates/simple/preferences/footer.html:2
+msgid ""
+"These settings are stored in your cookies. This allows us not to store "
+"this data about you."
+msgstr ""
+"Ці налаштування зберігаються у файлах cookie. Таким чином ми маємо змогу "
+"не зберігати дані про вас."
+
+#: nashmsearch/templates/simple/preferences/footer.html:3
+msgid "These cookies serve your sole convenience; we don't use them to track you."
+msgstr ""
+"Файли cookie необхідні виключно для вашої зручності; ми не використовуємо"
+" їх, щоб відстежити вас."
+
+#: nashmsearch/templates/simple/preferences/footer.html:6
+msgid "Save"
+msgstr "Зберегти"
+
+#: nashmsearch/templates/simple/preferences/footer.html:9
+msgid "Reset defaults"
+msgstr "Відновити стандартні налаштування"
+
+#: nashmsearch/templates/simple/preferences/footer.html:13
+msgid "Back"
+msgstr "Назад"
+
+#: nashmsearch/templates/simple/preferences/hotkeys.html:2
+msgid "Hotkeys"
+msgstr "Гарячі клавіші"
+
+#: nashmsearch/templates/simple/preferences/hotkeys.html:13
+msgid "Vim-like"
+msgstr "Вигляд як Vim"
+
+#: nashmsearch/templates/simple/preferences/hotkeys.html:18
+msgid ""
+"Navigate search results with hotkeys (JavaScript required). Press \"h\" "
+"key on main or result page to get help."
+msgstr ""
+"Переміщуйтеся в результатах пошуку за допомогою гарячих клавіш (потрібен "
+"JavaScript). Натисніть клавішу «h» на головній сторінці або сторінці "
+"результатів, щоб прочитати довідку."
+
+#: nashmsearch/templates/simple/preferences/image_proxy.html:2
+msgid "Image proxy"
+msgstr "Проксі для зображень"
+
+#: nashmsearch/templates/simple/preferences/image_proxy.html:14
+msgid "Proxy image results through Nashm Search"
+msgstr "Результати пошуку зображень через проксі Nashm Search"
+
+#: nashmsearch/templates/simple/preferences/language.html:24
+msgid "What language do you prefer for search?"
+msgstr "Якій мові ви віддаєте перевагу для пошуку?"
+
+#: nashmsearch/templates/simple/preferences/language.html:25
+msgid "Choose Auto-detect to let Nashm Search detect the language of your query."
+msgstr "Виберіть автовизначення, щоб Nashm Search сам визначав мову вашого запиту."
+
+#: nashmsearch/templates/simple/preferences/method.html:2
+msgid "HTTP Method"
+msgstr "Метод HTTP"
+
+#: nashmsearch/templates/simple/preferences/method.html:14
+msgid "Change how forms are submitted"
+msgstr "Змінити спосіб надсилання форм"
+
+#: nashmsearch/templates/simple/preferences/query_in_title.html:2
+msgid "Query in the page's title"
+msgstr "Пошуковий запит у заголовку сторінки"
+
+#: nashmsearch/templates/simple/preferences/query_in_title.html:14
+msgid ""
+"When enabled, the result page's title contains your query. Your browser "
+"can record this title"
+msgstr ""
+"Якщо ввімкнено, заголовок сторінки результатів містить ваш пошуковий "
+"запит. Ваш браузер може зберігати цю назву"
+
+#: nashmsearch/templates/simple/preferences/results_on_new_tab.html:2
+msgid "Results in new tabs"
+msgstr "Результати в нових вкладках"
+
+#: nashmsearch/templates/simple/preferences/results_on_new_tab.html:14
+msgid "Open result links in new browser tabs"
+msgstr "Відкривати посилання на результати в нових вкладках браузера"
+
+#: nashmsearch/templates/simple/preferences/safesearch.html:20
+msgid "Filter content"
+msgstr "Фільтр контенту"
+
+#: nashmsearch/templates/simple/preferences/search_on_category_select.html:2
+msgid "Search on category select"
+msgstr "Пошук при виборі категорії"
+
+#: nashmsearch/templates/simple/preferences/search_on_category_select.html:14
+msgid ""
+"Perform a search immediately if a category is selected. Disable to select"
+" multiple categories"
+msgstr ""
+"Шукати негайно, якщо вибрано категорію. Вимкніть, якщо хочете вибрати "
+"кілька категорій"
+
+#: nashmsearch/templates/simple/preferences/theme.html:2
+msgid "Theme"
+msgstr "Тема"
+
+#: nashmsearch/templates/simple/preferences/theme.html:14
+msgid "Change the layout of Nashm Search"
+msgstr "Змінити макет Nashm Search"
+
+#: nashmsearch/templates/simple/preferences/theme.html:19
+msgid "Theme style"
+msgstr "Стиль теми"
+
+#: nashmsearch/templates/simple/preferences/theme.html:31
+msgid "Choose auto to follow your browser settings"
+msgstr "Виберіть «автоматично» для використання налаштувань вашого браузера"
+
+#: nashmsearch/templates/simple/preferences/tokens.html:2
+msgid "Engine tokens"
+msgstr "Токени пошукової системи"
+
+#: nashmsearch/templates/simple/preferences/tokens.html:9
+msgid "Access tokens for private engines"
+msgstr "Токени доступу для приватних пошукових систем"
+
+#: nashmsearch/templates/simple/preferences/ui_locale.html:2
+msgid "Interface language"
+msgstr "Мова інтерфейсу"
+
+#: nashmsearch/templates/simple/preferences/ui_locale.html:14
+msgid "Change the language of the layout"
+msgstr "Змінити мову сайту"
+
+#: nashmsearch/templates/simple/preferences/urlformatting.html:2
+msgid "URL formatting"
+msgstr "Формат URL-адрес"
+
+#: nashmsearch/templates/simple/preferences/urlformatting.html:8
+msgid "Pretty"
+msgstr "Компактний"
+
+#: nashmsearch/templates/simple/preferences/urlformatting.html:13
+msgid "Full"
+msgstr "Повний"
+
+#: nashmsearch/templates/simple/preferences/urlformatting.html:18
+msgid "Host"
+msgstr "Хост"
+
+#: nashmsearch/templates/simple/preferences/urlformatting.html:23
+msgid "Change result URL formatting"
+msgstr "Змінити форматування URL-адрес результатів"
+
+#: nashmsearch/templates/simple/result_templates/code.html:13
+msgid "Repository"
+msgstr "Репозиторій"
+
+#: nashmsearch/templates/simple/result_templates/default.html:6
+#: nashmsearch/templates/simple/result_templates/file.html:53
+#: nashmsearch/templates/simple/result_templates/file.html:56
+msgid "show media"
+msgstr "показати медіа"
+
+#: nashmsearch/templates/simple/result_templates/default.html:6
+#: nashmsearch/templates/simple/result_templates/file.html:54
+msgid "hide media"
+msgstr "приховати медіа"
+
+#: nashmsearch/templates/simple/result_templates/default.html:14
+#: nashmsearch/templates/simple/result_templates/videos.html:14
+msgid "This site did not provide any description."
+msgstr "Цей сайт не надає опису."
+
+#: nashmsearch/templates/simple/result_templates/file.html:30
+#: nashmsearch/templates/simple/result_templates/images.html:61
+#: nashmsearch/templates/simple/result_templates/torrent.html:18
+msgid "Filesize"
+msgstr "Розмір файлу"
+
+#: nashmsearch/templates/simple/result_templates/file.html:36
+msgid "Date"
+msgstr "Дата"
+
+#: nashmsearch/templates/simple/result_templates/file.html:42
+#: nashmsearch/templates/simple/result_templates/paper.html:44
+msgid "Type"
+msgstr "Тип"
+
+#: nashmsearch/templates/simple/result_templates/file.html:67
+msgid "Download"
+msgstr "Завантажити"
+
+#: nashmsearch/templates/simple/result_templates/images.html:53
+msgid "Resolution"
+msgstr "Роздільна здатність"
+
+#: nashmsearch/templates/simple/result_templates/images.html:55
+msgid "Image formats"
+msgstr "Формати зображень"
+
+#: nashmsearch/templates/simple/result_templates/images.html:56
+msgid "original format"
+msgstr "формат оригіналу"
+
+#: nashmsearch/templates/simple/result_templates/images.html:64
+msgid "View source"
+msgstr "Переглянути джерело"
+
+#: nashmsearch/templates/simple/result_templates/map.html:12
+msgid "address"
+msgstr "адреса"
+
+#: nashmsearch/templates/simple/result_templates/map.html:43
+msgid "show map"
+msgstr "показати карту"
+
+#: nashmsearch/templates/simple/result_templates/map.html:43
+msgid "hide map"
+msgstr "приховати карту"
+
+#: nashmsearch/templates/simple/result_templates/packages.html:12
+msgid "Version"
+msgstr "Версія"
+
+#: nashmsearch/templates/simple/result_templates/packages.html:18
+msgid "Maintainer"
+msgstr "Підтримка"
+
+#: nashmsearch/templates/simple/result_templates/packages.html:24
+msgid "Updated at"
+msgstr "Оновлено о"
+
+#: nashmsearch/templates/simple/result_templates/packages.html:30
+#: nashmsearch/templates/simple/result_templates/paper.html:50
+msgid "Tags"
+msgstr "Теги"
+
+#: nashmsearch/templates/simple/result_templates/packages.html:36
+msgid "Popularity"
+msgstr "Популярність"
+
+#: nashmsearch/templates/simple/result_templates/packages.html:42
+msgid "License"
+msgstr "Ліцензія"
+
+#: nashmsearch/templates/simple/result_templates/packages.html:52
+msgid "Project"
+msgstr "Проєкт"
+
+#: nashmsearch/templates/simple/result_templates/packages.html:55
+msgid "Project homepage"
+msgstr "Сторінка проєкту"
+
+#: nashmsearch/templates/simple/result_templates/paper.html:8
+msgid "Published date"
+msgstr "Дата публікації"
+
+#: nashmsearch/templates/simple/result_templates/paper.html:20
+msgid "Journal"
+msgstr "Журнал"
+
+#: nashmsearch/templates/simple/result_templates/paper.html:32
+msgid "Editor"
+msgstr "Редактор"
+
+#: nashmsearch/templates/simple/result_templates/paper.html:38
+msgid "Publisher"
+msgstr "Видавець"
+
+#: nashmsearch/templates/simple/result_templates/paper.html:56
+msgid "DOI"
+msgstr "DOI"
+
+#: nashmsearch/templates/simple/result_templates/paper.html:62
+msgid "ISSN"
+msgstr "ISSN"
+
+#: nashmsearch/templates/simple/result_templates/paper.html:68
+msgid "ISBN"
+msgstr "ISBN"
+
+#: nashmsearch/templates/simple/result_templates/paper.html:91
+msgid "PDF"
+msgstr "PDF"
+
+#: nashmsearch/templates/simple/result_templates/paper.html:92
+msgid "HTML"
+msgstr "HTML"
+
+#: nashmsearch/templates/simple/result_templates/torrent.html:7
+msgid "magnet link"
+msgstr "магнет-посилання"
+
+#: nashmsearch/templates/simple/result_templates/torrent.html:8
+msgid "torrent file"
+msgstr "торрент-файл"
+
+#: nashmsearch/templates/simple/result_templates/torrent.html:13
+msgid "Seeder"
+msgstr "Сідер"
+
+#: nashmsearch/templates/simple/result_templates/torrent.html:14
+msgid "Leecher"
+msgstr "Лічер"
+
+#: nashmsearch/templates/simple/result_templates/torrent.html:19
+msgid "Number of Files"
+msgstr "Кількість файлів"
+
+#: nashmsearch/templates/simple/result_templates/videos.html:6
+msgid "show video"
+msgstr "показати відео"
+
+#: nashmsearch/templates/simple/result_templates/videos.html:6
+msgid "hide video"
+msgstr "приховати відео"
+
+#~ msgid "Engine time (sec)"
+#~ msgstr "Час пошуку (сек)"
+
+#~ msgid "Page loads (sec)"
+#~ msgstr "Час завантадення (сек)"
+
+#~ msgid "Errors"
+#~ msgstr "Помилок"
+
+#~ msgid "CAPTCHA required"
+#~ msgstr ""
+
+#~ msgid "Rewrite HTTP links to HTTPS if possible"
+#~ msgstr "За можливістю замінити в посиланнях HTTP на HTTPS"
+
+#~ msgid ""
+#~ "Results are opened in the same "
+#~ "window by default. This plugin "
+#~ "overwrites the default behaviour to open"
+#~ " links on new tabs/windows. (JavaScript "
+#~ "required)"
+#~ msgstr ""
+#~ "Типово результати відкриваються в тому ж"
+#~ " вікні. Цей плагін змінює поведінку, "
+#~ "щоб посилання відкривались типово в "
+#~ "нових вкладках/вікнах. (Необхідний JavaScript)"
+
+#~ msgid "Color"
+#~ msgstr "Колір"
+
+#~ msgid "Blue (default)"
+#~ msgstr "Синій (типово)"
+
+#~ msgid "Violet"
+#~ msgstr "Фіолетовий"
+
+#~ msgid "Green"
+#~ msgstr "Зелений"
+
+#~ msgid "Cyan"
+#~ msgstr "Блакитний"
+
+#~ msgid "Orange"
+#~ msgstr "Помаранчевий"
+
+#~ msgid "Red"
+#~ msgstr "Червоний"
+
+#~ msgid "Category"
+#~ msgstr "Категорія"
+
+#~ msgid "Block"
+#~ msgstr "Заблокувати"
+
+#~ msgid "original context"
+#~ msgstr "в контексті"
+
+#~ msgid "Plugins"
+#~ msgstr "Плагіни"
+
+#~ msgid "Answerers"
+#~ msgstr "Відповідачі"
+
+#~ msgid "Avg. time"
+#~ msgstr "Середній час"
+
+#~ msgid "show details"
+#~ msgstr "показати деталі"
+
+#~ msgid "hide details"
+#~ msgstr "приховати деталі"
+
+#~ msgid "Load more..."
+#~ msgstr "Завантажити більше..."
+
+#~ msgid "Loading..."
+#~ msgstr ""
+
+#~ msgid "Change nashmsearch layout"
+#~ msgstr "Змінити вигляд сайту"
+
+#~ msgid "Proxying image results through nashmsearch"
+#~ msgstr "Проксувати знайдені зображення за допомогою nashmsearch"
+
+#~ msgid "This is the list of nashmsearch's instant answering modules."
+#~ msgstr "Список модулів миттєвих відповідей nashmsearch."
+
+#~ msgid ""
+#~ "This is the list of cookies and"
+#~ " their values nashmsearch is storing on "
+#~ "your computer."
+#~ msgstr ""
+#~ "Це список cookie-файлів та їх значень,"
+#~ " які nashmsearch зберігає на вашому "
+#~ "комп'ютері."
+
+#~ msgid "With that list, you can assess nashmsearch transparency."
+#~ msgstr "По цьому списку ви можете оцінити відкритість nashmsearch."
+
+#~ msgid "It look like you are using nashmsearch first time."
+#~ msgstr "Схоже, що ви використовуєте nashmsearch вперше."
+
+#~ msgid "Please, try again later or find another nashmsearch instance."
+#~ msgstr ""
+
+#~ msgid "Themes"
+#~ msgstr "Теми"
+
+#~ msgid "Reliablity"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "When enabled, the result page's title"
+#~ " contains your query. Your browser "
+#~ "can record this title."
+#~ msgstr ""
+
+#~ msgid "Method"
+#~ msgstr "Метод"
+
+#~ msgid ""
+#~ "This tab does not show up for "
+#~ "search results but you can search "
+#~ "the engines listed here via bangs."
+#~ msgstr ""
+
+#~ msgid "Advanced settings"
+#~ msgstr "Додаткові налаштування"
+
+#~ msgid "Close"
+#~ msgstr "Закрити"
+
+#~ msgid "Language"
+#~ msgstr ""
+
+#~ msgid "broken"
+#~ msgstr ""
+
+#~ msgid "supported"
+#~ msgstr ""
+
+#~ msgid "not supported"
+#~ msgstr ""
+
+#~ msgid "about"
+#~ msgstr "про сайт"
+
+#~ msgid "Avg."
+#~ msgstr ""
+
+#~ msgid "User Interface"
+#~ msgstr ""
+
+#~ msgid "Choose style for this theme"
+#~ msgstr "Обрати стиль для цієї теми"
+
+#~ msgid "Style"
+#~ msgstr "Стиль"
+
+#~ msgid "Show advanced settings"
+#~ msgstr ""
+
+#~ msgid "Show advanced settings panel in the home page by default"
+#~ msgstr ""
+
+#~ msgid "Allow all"
+#~ msgstr ""
+
+#~ msgid "Disable all"
+#~ msgstr ""
+
+#~ msgid "Selected language"
+#~ msgstr ""
+
+#~ msgid "Query"
+#~ msgstr ""
+
+#~ msgid "save"
+#~ msgstr "зберегти"
+
+#~ msgid "back"
+#~ msgstr "назад"
+
+#~ msgid "Links"
+#~ msgstr "Посилання"
+
+#~ msgid "RSS subscription"
+#~ msgstr ""
+
+#~ msgid "Search results"
+#~ msgstr "Результати пошуку"
+
+#~ msgid "next page"
+#~ msgstr "наступна сторінка"
+
+#~ msgid "previous page"
+#~ msgstr "попередня сторінка"
+
+#~ msgid "Start search"
+#~ msgstr "Розпочати пошук"
+
+#~ msgid "Clear search"
+#~ msgstr ""
+
+#~ msgid "Clear"
+#~ msgstr ""
+
+#~ msgid "stats"
+#~ msgstr "статистика"
+
+#~ msgid "Heads up!"
+#~ msgstr "Отакої!"
+
+#~ msgid "It look like you are using Nashm Search first time."
+#~ msgstr ""
+
+#~ msgid "Well done!"
+#~ msgstr "Чудово!"
+
+#~ msgid "Settings saved successfully."
+#~ msgstr "Налаштування успішно збережені."
+
+#~ msgid "Oh snap!"
+#~ msgstr "От халепа!"
+
+#~ msgid "Something went wrong."
+#~ msgstr "Щось пішло не так."
+
+#~ msgid "Date"
+#~ msgstr ""
+
+#~ msgid "Type"
+#~ msgstr ""
+
+#~ msgid "Get image"
+#~ msgstr "Завантажити зображення"
+
+#~ msgid "Center Alignment"
+#~ msgstr ""
+
+#~ msgid "Displays results in the center of the page (Oscar layout)."
+#~ msgstr "Відображає результати в центрі сторінки (макет Оскар)."
+
+#~ msgid "preferences"
+#~ msgstr "опції"
+
+#~ msgid "Scores per result"
+#~ msgstr "Влучань за результат"
+
+#~ msgid "a privacy-respecting, hackable metasearch engine"
+#~ msgstr "вільна система метапошуку, яка поважає вашу приватність"
+
+#~ msgid "No abstract is available for this publication."
+#~ msgstr ""
+
+#~ msgid "Self Informations"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Change how forms are submited, <a "
+#~ "href=\"http://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol#Request_methods\""
+#~ " rel=\"external\">learn more about request "
+#~ "methods</a>"
+#~ msgstr ""
+#~ "Змінити спосіб відправки запитів, <a "
+#~ "href=\"http://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol#Request_methods\""
+#~ " rel=\"external\">детальніше про методи "
+#~ "запитів</a>"
+
+#~ msgid ""
+#~ "This plugin checks if the address "
+#~ "of the request is a TOR exit "
+#~ "node, and informs the user if it"
+#~ " is, like check.torproject.org but from "
+#~ "nashmsearch."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "The TOR exit node list "
+#~ "(https://check.torproject.org/exit-addresses) is "
+#~ "unreachable."
+#~ msgstr ""
+
+#~ msgid "You are using TOR. Your IP address seems to be: {ip_address}."
+#~ msgstr "Ви використовуєте TOR. Здається, Ваша IP-адреса: {ip_address}."
+
+#~ msgid "You are not using TOR. Your IP address seems to be: {ip_address}."
+#~ msgstr "Ви не використовуєте TOR. Здається, Ваша IP-адреса: {ip_address}."
+
+#~ msgid ""
+#~ "The could not download the list of"
+#~ " Tor exit-nodes from "
+#~ "https://check.torproject.org/exit-addresses."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "You are using Tor. It looks like"
+#~ " you have this external IP address:"
+#~ " {ip_address}."
+#~ msgstr ""
+
+#~ msgid "You are not using Tor. You have this external IP address: {ip_address}."
+#~ msgstr ""
+
+#~ msgid "Autodetect search language"
+#~ msgstr ""
+
+#~ msgid "Automatically detect the query search language and switch to it."
+#~ msgstr ""
+
+#~ msgid "others"
+#~ msgstr "інші"
+
+#~ msgid ""
+#~ "This tab does not show up for "
+#~ "search results, but you can search "
+#~ "the engines listed here via bangs."
+#~ msgstr ""
+
+#~ msgid "Shortcut"
+#~ msgstr "Гарячі клавіші"
+
+#~ msgid "!bang"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "This tab dues not exists in the"
+#~ " user interface, but you can search"
+#~ " in these engines by its !bangs."
+#~ msgstr ""
+
+#~ msgid "Engines cannot retrieve results."
+#~ msgstr ""
+
+#~ msgid "Please, try again later or find another Nashm Search instance."
+#~ msgstr "Будь ласка, спробуйте пізніше або пошукайте інший екземпляр Nashm Search."
+
+#~ msgid ""
+#~ "Redirect to open-access versions of "
+#~ "publications when available (plugin required)"
+#~ msgstr ""
+
+#~ msgid "Bang"
+#~ msgstr "!bang"
+
+#~ msgid ""
+#~ "Change how forms are submitted, <a "
+#~ "href=\"http://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol#Request_methods\""
+#~ " rel=\"external\">learn more about request "
+#~ "methods</a>"
+#~ msgstr ""
+
+#~ msgid "On"
+#~ msgstr "Ввімк."
+
+#~ msgid "Off"
+#~ msgstr "Вимк."
+
+#~ msgid "Enabled"
+#~ msgstr "Ввімкнено"
+
+#~ msgid "Disabled"
+#~ msgstr "Вимкнено"
+
+#~ msgid ""
+#~ "Perform search immediately if a category"
+#~ " selected. Disable to select multiple "
+#~ "categories. (JavaScript required)"
+#~ msgstr ""
+#~ "Виконувати пошук зразу при обранні "
+#~ "категорії. Вимкнути вибір декількох категорій."
+#~ " (Необхідний JavaScript)"
+
+#~ msgid "Vim-like hotkeys"
+#~ msgstr "Гарячі клавіші Vim"
+
+#~ msgid ""
+#~ "Navigate search results with Vim-like"
+#~ " hotkeys (JavaScript required). Press \"h\""
+#~ " key on main or result page to"
+#~ " get help."
+#~ msgstr ""
+#~ "Переміщення результатів пошуку за допомогою"
+#~ " віртуальних клавіш (потрібно JavaScript). "
+#~ "Натисніть клавішу \"h\" на головній "
+#~ "сторінці або на сторінці результатів, "
+#~ "щоб отримати допомогу."
+
+#~ msgid ""
+#~ "we didn't find any results. Please "
+#~ "use another query or search in "
+#~ "more categories."
+#~ msgstr ""
+#~ "ми не знайшли жодних результатів. Будь"
+#~ " ласка, використайте інший запит або "
+#~ "виконайте пошук в декількох категоріях."
+
+#~ msgid "Rewrite result hostnames or remove results based on the hostname"
+#~ msgstr "Замінити ім'я хоста або видалити результати на основі імені хоста"
+
+#~ msgid "Bytes"
+#~ msgstr "Байтів"
+
+#~ msgid "kiB"
+#~ msgstr "КіБ"
+
+#~ msgid "MiB"
+#~ msgstr "МіБ"
+
+#~ msgid "GiB"
+#~ msgstr "ГіБ"
+
+#~ msgid "TiB"
+#~ msgstr "ТіБ"
+
+#~ msgid "Hostname replace"
+#~ msgstr "Зміна імені сайту"
+
+#~ msgid "Error!"
+#~ msgstr "Помилка!"
+
+#~ msgid "Engines cannot retrieve results"
+#~ msgstr "Пошукові системи не можуть отримати результати"
+
+#~ msgid "Start submiting a new issue on GitHub"
+#~ msgstr "Надсилайте нові проблеми на GitHub"
+
+#~ msgid "dummy"
+#~ msgstr ""
+
+#~ msgid "Random value generator"
+#~ msgstr "Генератор випадкових значень"
+
+#~ msgid "Statistics functions"
+#~ msgstr "Функції статистики"
+
+#~ msgid "Compute {functions} of the arguments"
+#~ msgstr "Розрахувати {functions} аргументів"
+
+#~ msgid "Get directions"
+#~ msgstr "Отримати директорії"
+
+#~ msgid ""
+#~ "Displays your IP if the query is"
+#~ " \"ip\" and your user agent if "
+#~ "the query contains \"user agent\"."
+#~ msgstr ""
+#~ "Відображає IP-адресу при запиті \"ip\" "
+#~ "та ваш user-agent при запиті "
+#~ "\"user agent\"."
+
+#~ msgid ""
+#~ "Could not download the list of Tor"
+#~ " exit-nodes from: https://check.torproject.org"
+#~ "/exit-addresses"
+#~ msgstr ""
+#~ "Не вдалося завантажити список вихідних "
+#~ "вузлів Tor з: https://check.torproject.org/exit-"
+#~ "addresses"
+
+#~ msgid ""
+#~ "You are using Tor and it looks "
+#~ "like you have this external IP "
+#~ "address: {ip_address}"
+#~ msgstr "Ви використовуєте Tor і, здається, Ваша IP-адреса така: {ip_address}"
+
+#~ msgid ""
+#~ "You are not using Tor and you "
+#~ "have this external IP address: "
+#~ "{ip_address}"
+#~ msgstr "Ви не використовуєте Tor та маєте зовнішню IP-адресу: {ip_address}"
+
+#~ msgid "Keywords"
+#~ msgstr "Ключові слова"
+
+#~ msgid "/"
+#~ msgstr "/"
+
+#~ msgid ""
+#~ "Specifying custom settings in the "
+#~ "preferences URL can be used to "
+#~ "sync preferences across devices."
+#~ msgstr ""
+#~ "Зазначення користувацьких налаштувань в "
+#~ "URL-адресі можна використовувати для "
+#~ "синхронізації налаштувань на різних пристроях."
+
+#~ msgid "proxied"
+#~ msgstr "проксовано"
+
+#~ msgid ""
+#~ "This tab does not exists in the"
+#~ " user interface, but you can search"
+#~ " in these engines by its !bangs."
+#~ msgstr ""
+#~ "Ця вкладка не існує в інтерфейсі "
+#~ "користувача, але ви можете шукати в "
+#~ "цих системах за допомогою їх !bang."
+
+#~ msgid "Results on new tabs"
+#~ msgstr "Результати в нових вкладках"
+
+#~ msgid "Open result links on new browser tabs"
+#~ msgstr "Відкривати посилання результатів у нових вкладках"
+
+#~ msgid "Find stuff as you type"
+#~ msgstr "Шукати під час набору"
+
+#~ msgid "Converts strings to different hash digests."
+#~ msgstr "Конвертує рядки в різні геш-послідовності."
+
+#~ msgid ""
+#~ "Rewrite hostnames, remove results or "
+#~ "prioritize them based on the hostname"
+#~ msgstr ""
+#~ "Переписування імен хостів, видалення "
+#~ "результатів або визначення їх пріоритетності"
+#~ " на основі імені хоста"
+
+#~ msgid "With that list, you can assess Nashm Search transparency."
+#~ msgstr "За допомогою цього списку ви можете оцінити прозорість Nashm Search."
+
+#~ msgid ""
+#~ "These settings are stored in your "
+#~ "cookies, this allows us not to "
+#~ "store this data about you."
+#~ msgstr ""
+#~ "Налаштування зберігаються в ваших "
+#~ "cookie-файлах, що дає нам змогу не "
+#~ "зберігати ці відомості про вас."
+
+#~ msgid ""
+#~ "These cookies serve your sole "
+#~ "convenience, we don't use these cookies"
+#~ " to track you."
+#~ msgstr ""
+#~ "Ці cookie-файли необхідні винятково для "
+#~ "вашої зручності, ми не використовуємо ці"
+#~ " cookie-файли, щоб відслідковувати вас."
+
+#~ msgid "Proxying image results through Nashm Search"
+#~ msgstr "Проксувати зображення в результатах методами Nashm Search"
+
+#~ msgid "Automatically load next page when scrolling to bottom of current page"
+#~ msgstr ""
+#~ "Автоматично завантажувати наступну сторінку "
+#~ "при прокрутці поточної до кінця"
+
+#~ msgid ""
+#~ "Perform search immediately if a category"
+#~ " selected. Disable to select multiple "
+#~ "categories"
+#~ msgstr ""
+#~ "Шукати негайно при виборі категорії. "
+#~ "Вимкніть, якщо хочете вибрати кілька "
+#~ "категорій"
+
+#~ msgid "Change Nashm Search layout"
+#~ msgstr "Змінити макет Nashm Search"
+
+#~ msgid "repo"
+#~ msgstr "репозиторій"
+
+#~ msgid "Basic Calculator"
+#~ msgstr "Простий калькулятор"
+
+#~ msgid "Calculate mathematical expressions via the search bar"
+#~ msgstr "Обчислювати математичні вирази в рядку пошуку"
+
+#~ msgid ""
+#~ "Automatically load the next page when"
+#~ " scrolling to the bottom of the "
+#~ "current page"
+#~ msgstr ""
+#~ "Автоматичне завантаження наступної сторінки "
+#~ "при прокручуванні поточної до кінця"
+
+#~ msgid "Failed checker test(s): "
+#~ msgstr "Невдалі тести: "
+
+#~ msgid "Checker"
+#~ msgstr "Перевірник"
+
+#~ msgid "Failed test"
+#~ msgstr "Провалений тест"
+
+#~ msgid "Comment(s)"
+#~ msgstr "Коментар(і)"
+
+#~ msgid "Start submitting a new issue on GitHub"
+#~ msgstr "Створення нового повідомлення про проблему на GitHub"
+
+#~ msgid "Please check for existing bugs about this engine on GitHub"
+#~ msgstr ""
+#~ "Будь ласка, перевірте наявність звіту "
+#~ "про помилку для цього рушія на "
+#~ "GitHub"
+
+#~ msgid "I confirm there is no existing bug about the issue I encounter"
+#~ msgstr ""
+#~ "Я підтверджую, що для проблеми, яка "
+#~ "мені зустрілася, не існує звіту про "
+#~ "помилку"
+
+#~ msgid "If this is a public instance, please specify the URL in the bug report"
+#~ msgstr "Якщо це публічний екземпляр, укажіть URL-адресу у звіті про помилку"
+
+#~ msgid "Submit a new issue on Github including the above information"
+#~ msgstr ""
+#~ "Надіслати нове повідомлення про проблему "
+#~ "на GitHub, включаючи вказану вище "
+#~ "інформацію"
+
+#~ msgid "Supports selected language"
+#~ msgstr "Підтримка обраної мови"
+
+#~ msgid "Number of results"
+#~ msgstr "Число результатів"
+
+#~ msgid "Format"
+#~ msgstr "Формат"
+
+#~ msgid "Engine"
+#~ msgstr "Рушій"
+

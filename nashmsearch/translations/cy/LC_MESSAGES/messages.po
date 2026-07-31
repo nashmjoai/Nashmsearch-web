@@ -1,0 +1,2365 @@
+# Welsh translations for .
+# Copyright (C) 2020 ORGANIZATION
+# This file is distributed under the same license as the  project.
+#
+# Translators:
+# Cymrodor <aled@aledpowell.cymru>, 2019
+# Markus Heiser <markus.heiser@darmarit.de>, 2022.
+# CJ <charl.cj.monke@gmail.com>, 2022.
+# RhysJones <proladrhys123@outlook.com>, 2023.
+# return42 <markus.heiser@darmarit.de>, 2023.
+# lloydsmart <lloydsmart@users.noreply.translate.codeberg.org>, 2024, 2025.
+# EifionLlwyd <EifionLlwyd@users.noreply.translate.codeberg.org>, 2024.
+# return42 <return42@users.noreply.translate.codeberg.org>, 2024, 2025.
+# Anonymous <anonymous@users.noreply.translate.codeberg.org>, 2025.
+# EifionLlwyd <eifionllwyd@users.noreply.translate.codeberg.org>, 2025.
+# RhysJones <rhysjones@users.noreply.translate.codeberg.org>, 2025.
+# DanielBoone <danielboone@noreply.codeberg.org>, 2025.
+# return42 <return42@noreply.codeberg.org>, 2025, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version:  nashmsearch\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2026-07-15 15:45+0000\n"
+"PO-Revision-Date: 2026-05-19 12:07+0000\n"
+"Last-Translator: return42 <return42@noreply.codeberg.org>\n"
+"Language: cy\n"
+"Language-Team: Welsh "
+"<https://translate.codeberg.org/projects/nashmsearch/nashmsearch/cy/>\n"
+"Plural-Forms: nplurals=4; plural=(n==1) ? 0 : (n==2) ? 1 : (n != 8 && n "
+"!= 11) ? 2 : 3;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#. CONSTANT_NAMES['NO_SUBGROUPING']
+#: nashmsearch/nashmsearch.msg
+msgid "without further subgrouping"
+msgstr "heb is-grwpio pellach"
+
+#. CONSTANT_NAMES['DEFAULT_CATEGORY']
+#: nashmsearch/nashmsearch.msg
+msgid "other"
+msgstr "arall"
+
+#. CATEGORY_NAMES['FILES']
+#: nashmsearch/nashmsearch.msg
+msgid "files"
+msgstr "ffeiliau"
+
+#. CATEGORY_NAMES['GENERAL']
+#: nashmsearch/nashmsearch.msg
+msgid "general"
+msgstr "cyffredinol"
+
+#. CATEGORY_NAMES['MUSIC']
+#: nashmsearch/nashmsearch.msg
+msgid "music"
+msgstr "cerddoriaeth"
+
+#. CATEGORY_NAMES['SOCIAL_MEDIA']
+#: nashmsearch/nashmsearch.msg
+msgid "social media"
+msgstr "cyfryngau cymdeithasol"
+
+#. CATEGORY_NAMES['IMAGES']
+#: nashmsearch/nashmsearch.msg
+msgid "images"
+msgstr "delweddau"
+
+#. CATEGORY_NAMES['VIDEOS']
+#: nashmsearch/nashmsearch.msg
+msgid "videos"
+msgstr "fideos"
+
+#. CATEGORY_NAMES['RADIO']
+#: nashmsearch/engines/radio_browser.py:160 nashmsearch/nashmsearch.msg
+msgid "radio"
+msgstr "radio"
+
+#. CATEGORY_NAMES['TV']
+#: nashmsearch/nashmsearch.msg
+msgid "tv"
+msgstr "teledu"
+
+#. CATEGORY_NAMES['IT']
+#: nashmsearch/nashmsearch.msg
+msgid "it"
+msgstr "technoleg"
+
+#. CATEGORY_NAMES['NEWS']
+#: nashmsearch/nashmsearch.msg
+msgid "news"
+msgstr "newyddion"
+
+#. CATEGORY_NAMES['MAP']
+#: nashmsearch/nashmsearch.msg
+msgid "map"
+msgstr "map"
+
+#. CATEGORY_NAMES['ONIONS']
+#: nashmsearch/nashmsearch.msg
+msgid "onions"
+msgstr "winwns"
+
+#. CATEGORY_NAMES['SCIENCE']
+#: nashmsearch/nashmsearch.msg
+msgid "science"
+msgstr "gwyddoniaeth"
+
+#. CATEGORY_GROUPS['APPS']
+#: nashmsearch/nashmsearch.msg
+msgid "apps"
+msgstr "apiau"
+
+#. CATEGORY_GROUPS['DICTIONARIES']
+#: nashmsearch/nashmsearch.msg
+msgid "dictionaries"
+msgstr "geiriaduron"
+
+#. CATEGORY_GROUPS['LYRICS']
+#: nashmsearch/nashmsearch.msg
+msgid "lyrics"
+msgstr "geiriau"
+
+#. CATEGORY_GROUPS['PACKAGES']
+#: nashmsearch/nashmsearch.msg
+msgid "packages"
+msgstr "pecynnau"
+
+#. CATEGORY_GROUPS['Q_A']
+#: nashmsearch/nashmsearch.msg
+msgid "q&a"
+msgstr "q&a"
+
+#. CATEGORY_GROUPS['REPOS']
+#: nashmsearch/nashmsearch.msg
+msgid "repos"
+msgstr "storfeydd"
+
+#. CATEGORY_GROUPS['SOFTWARE_WIKIS']
+#: nashmsearch/nashmsearch.msg
+msgid "software wikis"
+msgstr "wicis meddalwedd"
+
+#. CATEGORY_GROUPS['WEB']
+#: nashmsearch/nashmsearch.msg
+msgid "web"
+msgstr "gwe"
+
+#. CATEGORY_GROUPS['SCIENTIFIC PUBLICATIONS']
+#: nashmsearch/nashmsearch.msg
+msgid "scientific publications"
+msgstr "cyhoeddiadau gwyddonol"
+
+#. STYLE_NAMES['AUTO']
+#: nashmsearch/nashmsearch.msg
+msgid "auto"
+msgstr "auto"
+
+#. STYLE_NAMES['LIGHT']
+#: nashmsearch/nashmsearch.msg
+msgid "light"
+msgstr "golau"
+
+#. STYLE_NAMES['DARK']
+#: nashmsearch/nashmsearch.msg
+msgid "dark"
+msgstr "tywyll"
+
+#. STYLE_NAMES['BLACK']
+#: nashmsearch/nashmsearch.msg
+msgid "black"
+msgstr "du"
+
+#. BRAND_CUSTOM_LINKS['UPTIME']
+#: nashmsearch/nashmsearch.msg
+msgid "Uptime"
+msgstr "Amser Llafur"
+
+#. BRAND_CUSTOM_LINKS['ABOUT']
+#: nashmsearch/nashmsearch.msg nashmsearch/templates/simple/base.html:47
+msgid "About"
+msgstr "Ynghylch"
+
+#. WEATHER_TERMS['AVERAGE TEMP.']
+#: nashmsearch/nashmsearch.msg
+msgid "Average temp."
+msgstr "Tymheredd cyfartalog"
+
+#. WEATHER_TERMS['CLOUD COVER']
+#: nashmsearch/nashmsearch.msg
+msgid "Cloud cover"
+msgstr "Gorchuddiad cwmwl"
+
+#. WEATHER_TERMS['CONDITION']
+#: nashmsearch/nashmsearch.msg
+msgid "Condition"
+msgstr "Cyflwr"
+
+#. WEATHER_TERMS['CURRENT CONDITION']
+#: nashmsearch/nashmsearch.msg
+msgid "Current condition"
+msgstr "Cyflwr presennol"
+
+#. WEATHER_TERMS['EVENING']
+#: nashmsearch/nashmsearch.msg
+msgid "Evening"
+msgstr "Noswaith"
+
+#. WEATHER_TERMS['FEELS LIKE']
+#: nashmsearch/nashmsearch.msg
+msgid "Feels like"
+msgstr "Yn teimlo fel"
+
+#. WEATHER_TERMS['HUMIDITY']
+#: nashmsearch/nashmsearch.msg nashmsearch/templates/simple/answer/weather.html:29
+msgid "Humidity"
+msgstr "Lleithder"
+
+#. WEATHER_TERMS['MAX TEMP.']
+#: nashmsearch/nashmsearch.msg
+msgid "Max temp."
+msgstr "Tymheredd uchaf"
+
+#. WEATHER_TERMS['MIN TEMP.']
+#: nashmsearch/nashmsearch.msg
+msgid "Min temp."
+msgstr "Tymheredd isaf"
+
+#. WEATHER_TERMS['MORNING']
+#: nashmsearch/nashmsearch.msg
+msgid "Morning"
+msgstr "Bore"
+
+#. WEATHER_TERMS['NIGHT']
+#: nashmsearch/nashmsearch.msg
+msgid "Night"
+msgstr "Nos"
+
+#. WEATHER_TERMS['NOON']
+#: nashmsearch/nashmsearch.msg
+msgid "Noon"
+msgstr "Canol dydd"
+
+#. WEATHER_TERMS['PRESSURE']
+#: nashmsearch/nashmsearch.msg nashmsearch/templates/simple/answer/weather.html:25
+msgid "Pressure"
+msgstr "Pwysedd"
+
+#. WEATHER_TERMS['SUNRISE']
+#: nashmsearch/nashmsearch.msg
+msgid "Sunrise"
+msgstr "Codiad haul"
+
+#. WEATHER_TERMS['SUNSET']
+#: nashmsearch/nashmsearch.msg
+msgid "Sunset"
+msgstr "Machlud"
+
+#. WEATHER_TERMS['TEMPERATURE']
+#: nashmsearch/nashmsearch.msg nashmsearch/templates/simple/answer/weather.html:17
+msgid "Temperature"
+msgstr "Tymheredd"
+
+#. WEATHER_TERMS['UV INDEX']
+#: nashmsearch/nashmsearch.msg
+msgid "UV index"
+msgstr "Mynegai UV"
+
+#. WEATHER_TERMS['VISIBILITY']
+#: nashmsearch/nashmsearch.msg
+msgid "Visibility"
+msgstr "Gwelededd"
+
+#. WEATHER_TERMS['WIND']
+#: nashmsearch/nashmsearch.msg nashmsearch/templates/simple/answer/weather.html:23
+msgid "Wind"
+msgstr "Gwyn the"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Clear sky"
+msgstr ""
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Partly cloudy"
+msgstr ""
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Cloudy"
+msgstr ""
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Fair"
+msgstr ""
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Fog"
+msgstr ""
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Light rain and thunder"
+msgstr ""
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Light rain showers and thunder"
+msgstr ""
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Light rain showers"
+msgstr ""
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Light rain"
+msgstr ""
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Rain and thunder"
+msgstr ""
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Rain showers and thunder"
+msgstr ""
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Rain showers"
+msgstr ""
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Rain"
+msgstr ""
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Heavy rain and thunder"
+msgstr ""
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Heavy rain showers and thunder"
+msgstr ""
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Heavy rain showers"
+msgstr ""
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Heavy rain"
+msgstr ""
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Light sleet and thunder"
+msgstr ""
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Light sleet showers and thunder"
+msgstr ""
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Light sleet showers"
+msgstr ""
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Light sleet"
+msgstr ""
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Sleet and thunder"
+msgstr ""
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Sleet showers and thunder"
+msgstr ""
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Sleet showers"
+msgstr ""
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Sleet"
+msgstr ""
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Heavy sleet and thunder"
+msgstr ""
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Heavy sleet showers and thunder"
+msgstr ""
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Heavy sleet showers"
+msgstr ""
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Heavy sleet"
+msgstr ""
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Light snow and thunder"
+msgstr ""
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Light snow showers and thunder"
+msgstr ""
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Light snow showers"
+msgstr ""
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Light snow"
+msgstr ""
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Snow and thunder"
+msgstr ""
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Snow showers and thunder"
+msgstr ""
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Snow showers"
+msgstr ""
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Snow"
+msgstr ""
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Heavy snow and thunder"
+msgstr ""
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Heavy snow showers and thunder"
+msgstr ""
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Heavy snow showers"
+msgstr ""
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Heavy snow"
+msgstr ""
+
+#. SOCIAL_MEDIA_TERMS['SUBSCRIBERS']
+#: nashmsearch/engines/lemmy.py:85 nashmsearch/nashmsearch.msg
+msgid "subscribers"
+msgstr "tanysgrifwyr"
+
+#. SOCIAL_MEDIA_TERMS['POSTS']
+#: nashmsearch/engines/lemmy.py:86 nashmsearch/nashmsearch.msg
+msgid "posts"
+msgstr "postiau"
+
+#. SOCIAL_MEDIA_TERMS['ACTIVE USERS']
+#: nashmsearch/engines/lemmy.py:87 nashmsearch/nashmsearch.msg
+msgid "active users"
+msgstr "defnyddwyr gweithredol"
+
+#. SOCIAL_MEDIA_TERMS['COMMENTS']
+#: nashmsearch/engines/discourse.py:157 nashmsearch/engines/hackernews.py:83
+#: nashmsearch/engines/lemmy.py:130 nashmsearch/nashmsearch.msg
+msgid "comments"
+msgstr "sylwadau"
+
+#. SOCIAL_MEDIA_TERMS['USER']
+#: nashmsearch/engines/lemmy.py:129 nashmsearch/engines/lemmy.py:164 nashmsearch/nashmsearch.msg
+msgid "user"
+msgstr "defnyddiwr"
+
+#. SOCIAL_MEDIA_TERMS['COMMUNITY']
+#: nashmsearch/engines/lemmy.py:131 nashmsearch/engines/lemmy.py:165 nashmsearch/nashmsearch.msg
+msgid "community"
+msgstr "cymuned"
+
+#. SOCIAL_MEDIA_TERMS['POINTS']
+#: nashmsearch/engines/hackernews.py:83 nashmsearch/nashmsearch.msg
+msgid "points"
+msgstr "pwyntiau"
+
+#. SOCIAL_MEDIA_TERMS['TITLE']
+#: nashmsearch/nashmsearch.msg
+msgid "title"
+msgstr "teitl"
+
+#. SOCIAL_MEDIA_TERMS['AUTHOR']
+#: nashmsearch/engines/hackernews.py:86 nashmsearch/nashmsearch.msg
+msgid "author"
+msgstr "awdur"
+
+#. SOCIAL_MEDIA_TERMS['THREAD OPEN']
+#: nashmsearch/engines/discourse.py:149 nashmsearch/nashmsearch.msg
+msgid "open"
+msgstr "ar agor"
+
+#. SOCIAL_MEDIA_TERMS['THREAD CLOSED']
+#: nashmsearch/engines/discourse.py:149 nashmsearch/nashmsearch.msg
+msgid "closed"
+msgstr "ar gau"
+
+#. SOCIAL_MEDIA_TERMS['THREAD ANSWERED']
+#: nashmsearch/engines/discourse.py:160 nashmsearch/nashmsearch.msg
+msgid "answered"
+msgstr "wedi'i ateb"
+
+#: nashmsearch/webapp.py:326
+msgid "No item found"
+msgstr "Ni chanfuwyd eitem"
+
+#: nashmsearch/engines/qwant.py:286
+#: nashmsearch/templates/simple/result_templates/images.html:62 nashmsearch/webapp.py:328
+msgid "Source"
+msgstr "Ffynhonnell"
+
+#: nashmsearch/webapp.py:330
+msgid "Error loading the next page"
+msgstr "Gwall wrth lwytho'r dudalen nesaf"
+
+#: nashmsearch/webapp.py:478 nashmsearch/webapp.py:876
+msgid "Invalid settings, please edit your preferences"
+msgstr "Gosodiadau annilys, golygwch eich dewisiadau"
+
+#: nashmsearch/webapp.py:494
+msgid "Invalid settings"
+msgstr "Gosodiadau annilys"
+
+#: nashmsearch/webapp.py:570 nashmsearch/webapp.py:660
+msgid "search error"
+msgstr "gwall chwilio"
+
+#: nashmsearch/webutils.py:36
+msgid "timeout"
+msgstr "terfyn amser"
+
+#: nashmsearch/webutils.py:37
+msgid "parsing error"
+msgstr "gwall dosrannu"
+
+#: nashmsearch/webutils.py:38
+msgid "HTTP protocol error"
+msgstr "gwall protocol HTTP"
+
+#: nashmsearch/webutils.py:39
+msgid "network error"
+msgstr "gwall rhwydwaith"
+
+#: nashmsearch/webutils.py:40
+msgid "SSL error: certificate validation has failed"
+msgstr "Gwall SSL: dilysu tystysgrif wedi methu"
+
+#: nashmsearch/webutils.py:42
+msgid "unexpected crash"
+msgstr "damwain annisgwyl"
+
+#: nashmsearch/webutils.py:49
+msgid "HTTP error"
+msgstr "gwall HTTP"
+
+#: nashmsearch/webutils.py:50
+msgid "HTTP connection error"
+msgstr "gwall cysylltiad HTTP"
+
+#: nashmsearch/webutils.py:56
+msgid "proxy error"
+msgstr "gwall dirprwy"
+
+#: nashmsearch/webutils.py:57
+msgid "CAPTCHA"
+msgstr "CAPTCHA"
+
+#: nashmsearch/webutils.py:58
+msgid "too many requests"
+msgstr "gormod o geisiadau"
+
+#: nashmsearch/webutils.py:59
+msgid "access denied"
+msgstr "mynediad wedi ei wrthod"
+
+#: nashmsearch/webutils.py:60
+msgid "server API error"
+msgstr "gwall API gweinydd"
+
+#: nashmsearch/webutils.py:79
+msgid "Suspended"
+msgstr "Atal"
+
+#: nashmsearch/webutils.py:307
+#, python-brace-format
+msgid "{minutes} minute(s) ago"
+msgstr "{minutes} munud yn ôl"
+
+#: nashmsearch/webutils.py:308
+#, python-brace-format
+msgid "{hours} hour(s), {minutes} minute(s) ago"
+msgstr "{hours} awr, {minutes} munud yn ôl"
+
+#: nashmsearch/answerers/random.py:68
+msgid "Generate different random values"
+msgstr "Cynhyrchu gwahanol werthoedd ar hap"
+
+#: nashmsearch/answerers/statistics.py:37
+#, python-brace-format
+msgid "Compute {func} of the arguments"
+msgstr ""
+
+#: nashmsearch/engines/boardreader.py:108
+#, python-brace-format
+msgid "Posted by {author}"
+msgstr ""
+
+#: nashmsearch/engines/openstreetmap.py:155
+msgid "Show route in map .."
+msgstr ""
+
+#: nashmsearch/engines/pdbe.py:96
+#, python-brace-format
+msgid "{title} (OBSOLETE)"
+msgstr "{title} (OBSOLETE)"
+
+#: nashmsearch/engines/pdbe.py:103
+msgid "This entry has been superseded by"
+msgstr "Mae'r cofnod hwn wedi ei ddisodli gan"
+
+#: nashmsearch/engines/qwant.py:288
+msgid "Channel"
+msgstr "Sianel"
+
+#: nashmsearch/engines/radio_browser.py:162
+msgid "bitrate"
+msgstr "cyfradd didau"
+
+#: nashmsearch/engines/radio_browser.py:163
+msgid "votes"
+msgstr "pleidleisiau"
+
+#: nashmsearch/engines/radio_browser.py:164
+msgid "clicks"
+msgstr "cliciau"
+
+#: nashmsearch/engines/semantic_scholar.py:141
+#, python-brace-format
+msgid ""
+"{numCitations} citations from the year {firstCitationVelocityYear} to "
+"{lastCitationVelocityYear}"
+msgstr ""
+"{numCitations} o ddyfyniadau o'r flwyddyn {firstCitationVelocityYear} i "
+"{lastCitationVelocityYear}"
+
+#: nashmsearch/engines/tineye.py:42
+msgid ""
+"Could not read that image url. This may be due to an unsupported file "
+"format. TinEye only supports images that are JPEG, PNG, GIF, BMP, TIFF or"
+" WebP."
+msgstr ""
+"Methu darllen url y ddelwedd honno. Gall hyn fod oherwydd fformat nad "
+"yw'n cael ei gefnogi. Mae TinEye ond yn cefnogi delweddau JPEG, PNG, GIF,"
+" BMP, TIFF neu WebP."
+
+#: nashmsearch/engines/tineye.py:48
+msgid ""
+"The image is too simple to find matches. TinEye requires a basic level of"
+" visual detail to successfully identify matches."
+msgstr ""
+"Mae'r ddelwedd yn rhy syml i ganfod canlyniadau. Mae angen lefel "
+"sylfaenol o fanylion gweledol i TinEye allu canfod canlyniadau yn "
+"llwyddiannus."
+
+#: nashmsearch/engines/tineye.py:53
+msgid "The image could not be downloaded."
+msgstr "Doedd dim modd islwytho'r ddelwedd."
+
+#: nashmsearch/engines/zlibrary.py:80
+msgid "Language"
+msgstr "Iaith"
+
+#: nashmsearch/engines/zlibrary.py:81
+msgid "Book rating"
+msgstr "Gradd llyfr"
+
+#: nashmsearch/engines/zlibrary.py:82
+msgid "File quality"
+msgstr "ansawdd ffeil"
+
+#: nashmsearch/plugins/ahmia_filter.py:33
+msgid "Ahmia blacklist"
+msgstr ""
+
+#: nashmsearch/plugins/ahmia_filter.py:34
+msgid "Filter out onion results that appear in Ahmia's blacklist."
+msgstr ""
+
+#: nashmsearch/plugins/calculator.py:25
+msgid "Calculator"
+msgstr ""
+
+#: nashmsearch/plugins/calculator.py:26
+msgid "Parses and solves mathematical expressions."
+msgstr ""
+
+#: nashmsearch/plugins/hash_plugin.py:33
+msgid "Hash plugin"
+msgstr ""
+
+#: nashmsearch/plugins/hash_plugin.py:35
+msgid ""
+"Converts strings to different hash digests. Available functions: md5, "
+"sha1, sha224, sha256, sha384, sha512."
+msgstr ""
+
+#: nashmsearch/plugins/hash_plugin.py:63
+msgid "hash digest"
+msgstr "Digon o hash"
+
+#: nashmsearch/plugins/hostnames.py:119
+msgid "Hostnames plugin"
+msgstr "Ategyn enwau gwesteiwyr"
+
+#: nashmsearch/plugins/hostnames.py:120
+msgid "Rewrite hostnames and remove or prioritize results based on the hostname"
+msgstr ""
+
+#: nashmsearch/plugins/infinite_scroll.py:25
+msgid "Infinite scroll"
+msgstr "Sgrolio diddiwedd"
+
+#: nashmsearch/plugins/infinite_scroll.py:26
+msgid ""
+"Automatically loads the next page when scrolling to bottom of the current"
+" page"
+msgstr ""
+"Llwytho'r dudalen nesaf yn awtomatig wrth gyrraedd gwaelod y dudalen "
+"bresennol"
+
+#: nashmsearch/plugins/oa_doi_rewrite.py:54
+msgid "Open Access DOI rewrite"
+msgstr "Disodli DOI Open Access"
+
+#: nashmsearch/plugins/oa_doi_rewrite.py:55
+msgid ""
+"Avoid paywalls by redirecting to open-access versions of publications "
+"when available"
+msgstr ""
+"Osgoi wal dâl drwy arallgyfeirio i fersiynau mynediad agored o "
+"gyhoeddiadau os ydynt ar gael"
+
+#: nashmsearch/plugins/self_info.py:37
+msgid "Self Information"
+msgstr "Hunan-wybodaeth"
+
+#: nashmsearch/plugins/self_info.py:39
+msgid ""
+"Displays your IP if the query is \"ip\" and your user agent if the query "
+"is \"user-agent\"."
+msgstr ""
+
+#: nashmsearch/plugins/self_info.py:53
+msgid "Your IP is: "
+msgstr "Eich cyfeiriad IP: "
+
+#: nashmsearch/plugins/self_info.py:57
+msgid "Your user-agent is: "
+msgstr "Eich asiant defnyddiwr: "
+
+#: nashmsearch/plugins/time_zone.py:33
+msgid "Timezones plugin"
+msgstr ""
+
+#: nashmsearch/plugins/time_zone.py:34
+msgid "Display the current time on different time zones."
+msgstr ""
+
+#: nashmsearch/plugins/tor_check.py:41
+msgid "Tor check plugin"
+msgstr "Ategyn gwirio Tor"
+
+#: nashmsearch/plugins/tor_check.py:43
+msgid ""
+"This plugin checks if the address of the request is a Tor exit-node, and "
+"informs the user if it is; like check.torproject.org, but from Nashm Search."
+msgstr ""
+"Mae'r ategyn hwn yn gwirio a ydy cyfeiriad y cais yn nod ymadael Tor, ac "
+"yn rhoi gwybod i'r defnyddiwr os felly. Mae'n debyg i "
+"check.torproject.org, ond gan Nashm Search."
+
+#: nashmsearch/plugins/tor_check.py:64
+msgid "Could not download the list of Tor exit-nodes from"
+msgstr ""
+
+#: nashmsearch/plugins/tor_check.py:71
+msgid "You are using Tor and it looks like you have the external IP address"
+msgstr ""
+
+#: nashmsearch/plugins/tor_check.py:75
+msgid "You are not using Tor and you have the external IP address"
+msgstr ""
+
+#: nashmsearch/plugins/tracker_url_remover.py:35
+msgid "Tracker URL remover"
+msgstr "Tynnu tracwyr URL"
+
+#: nashmsearch/plugins/tracker_url_remover.py:36
+msgid "Remove trackers arguments from the returned URL"
+msgstr "Tynnu tracwyr sy'n ymddangos mewn URLs"
+
+#: nashmsearch/plugins/unit_converter.py:42
+msgid "Unit converter plugin"
+msgstr ""
+
+#: nashmsearch/plugins/unit_converter.py:43
+msgid "Convert between units"
+msgstr "Trosi rhwng unedau"
+
+#: nashmsearch/result_types/answer.py:223
+#, python-brace-format
+msgid "{location}: {temperature}, {condition}"
+msgstr "{location}: {temperature}, {condition}"
+
+#: nashmsearch/templates/simple/404.html:4
+msgid "Page not found"
+msgstr "Heb ganfod y dudalen"
+
+#: nashmsearch/templates/simple/404.html:6
+#, python-format
+msgid "Go to %(search_page)s."
+msgstr "Mynd i %(search_page)s."
+
+#: nashmsearch/templates/simple/404.html:6
+msgid "search page"
+msgstr "tudalen chwilio"
+
+#: nashmsearch/templates/simple/base.html:51
+msgid "Donate"
+msgstr "Rhoddi"
+
+#: nashmsearch/templates/simple/base.html:56 nashmsearch/templates/simple/base.html:58
+#: nashmsearch/templates/simple/preferences.html:152
+msgid "Preferences"
+msgstr "Dewisiadau"
+
+#: nashmsearch/templates/simple/base.html:69
+msgid "Powered by"
+msgstr "Pwerir gan"
+
+#: nashmsearch/templates/simple/base.html:69
+msgid "a privacy-respecting, open metasearch engine"
+msgstr "peiriant metachwilio sy'n parchu preifatrwydd"
+
+#: nashmsearch/templates/simple/base.html:70
+#: nashmsearch/templates/simple/result_templates/packages.html:59
+msgid "Source code"
+msgstr "Cod ffynhonnell"
+
+#: nashmsearch/templates/simple/base.html:71
+msgid "Issue tracker"
+msgstr "Traciwr problemau"
+
+#: nashmsearch/templates/simple/base.html:72 nashmsearch/templates/simple/stats.html:17
+msgid "Engine stats"
+msgstr "Ystadegau'r peiriannau"
+
+#: nashmsearch/templates/simple/base.html:74
+msgid "Public instances"
+msgstr "Gweinyddion cyhoeddus"
+
+#: nashmsearch/templates/simple/base.html:77
+msgid "Privacy policy"
+msgstr "Polisi preifatrwydd"
+
+#: nashmsearch/templates/simple/base.html:80
+msgid "Contact instance maintainer"
+msgstr "Cysylltu â chynhaliwr y gweinydd"
+
+#: nashmsearch/templates/simple/categories.html:30
+msgid "Click on the magnifier to perform search"
+msgstr "Cliciwch ar y chwyddwydr i chwilio"
+
+#: nashmsearch/templates/simple/macros.html:41
+msgid "Length"
+msgstr "Hyd"
+
+#: nashmsearch/templates/simple/macros.html:42
+#: nashmsearch/templates/simple/result_templates/paper.html:74
+msgid "Views"
+msgstr ""
+
+#: nashmsearch/templates/simple/macros.html:43
+#: nashmsearch/templates/simple/result_templates/file.html:18
+#: nashmsearch/templates/simple/result_templates/images.html:52
+#: nashmsearch/templates/simple/result_templates/paper.html:14
+msgid "Author"
+msgstr "Awdur"
+
+#: nashmsearch/templates/simple/macros.html:51
+msgid "cached"
+msgstr "wedi'i storio"
+
+#: nashmsearch/templates/simple/preferences.html:65
+msgid "No HTTPS"
+msgstr "Dim HTTPS"
+
+#: nashmsearch/templates/simple/elements/engines_msg.html:14
+#: nashmsearch/templates/simple/preferences.html:69
+#: nashmsearch/templates/simple/preferences.html:70
+msgid "View error logs and submit a bug report"
+msgstr "Gweld logiau gwallau a chyflwyno adroddiad nam"
+
+#: nashmsearch/templates/simple/preferences.html:74
+msgid "!bang for this engine"
+msgstr "!bang y peiriant hwn"
+
+#: nashmsearch/templates/simple/preferences.html:80
+msgid "!bang for its categories"
+msgstr ""
+
+#: nashmsearch/templates/simple/preferences.html:102
+#: nashmsearch/templates/simple/stats.html:63
+msgid "Median"
+msgstr "Canolrif"
+
+#: nashmsearch/templates/simple/preferences.html:103
+#: nashmsearch/templates/simple/stats.html:69
+msgid "P80"
+msgstr "P80"
+
+#: nashmsearch/templates/simple/preferences.html:104
+#: nashmsearch/templates/simple/stats.html:75
+msgid "P95"
+msgstr "P95"
+
+#: nashmsearch/templates/simple/preferences.html:134
+msgid "Errors:"
+msgstr "Gwallau:"
+
+#: nashmsearch/templates/simple/preferences.html:156
+msgid ""
+"This is a preview of the settings used by the 'Search URL' you used to "
+"get here."
+msgstr ""
+
+#: nashmsearch/templates/simple/preferences.html:158
+msgid "Press save to copy these preferences to your browser."
+msgstr ""
+
+#: nashmsearch/templates/simple/preferences.html:159
+msgid "Click here to view your browser preferences instead:"
+msgstr ""
+
+#: nashmsearch/templates/simple/preferences.html:169
+msgid "General"
+msgstr "Cyffredinol"
+
+#: nashmsearch/templates/simple/preferences.html:172
+msgid "Default categories"
+msgstr "Categorïau rhagosodedig"
+
+#: nashmsearch/templates/simple/preferences.html:200
+msgid "User interface"
+msgstr "Rhyngwyneb defnyddiwr"
+
+#: nashmsearch/templates/simple/preferences.html:220
+msgid "Privacy"
+msgstr "Preifatrwydd"
+
+#: nashmsearch/templates/simple/preferences.html:235
+#: nashmsearch/templates/simple/result_templates/images.html:63
+msgid "Engines"
+msgstr "Peiriannau"
+
+#: nashmsearch/templates/simple/preferences.html:237
+msgid "Currently used search engines"
+msgstr "Peiriannau a ddefnyddir ar hyn o bryd"
+
+#: nashmsearch/templates/simple/preferences.html:246
+msgid "Special Queries"
+msgstr "Ymholiadau arbennig"
+
+#: nashmsearch/templates/simple/preferences.html:254
+msgid "Cookies"
+msgstr "Briwsion"
+
+#: nashmsearch/templates/simple/results.html:32
+msgid "Info"
+msgstr "Gwybodaeth"
+
+#: nashmsearch/templates/simple/results.html:73
+msgid "Back to top"
+msgstr "Yn ôl i'r brig"
+
+#: nashmsearch/templates/simple/results.html:91
+msgid "Previous page"
+msgstr "Tudalen flaenorol"
+
+#: nashmsearch/templates/simple/results.html:109
+msgid "Next page"
+msgstr "Tudalen nesaf"
+
+#: nashmsearch/templates/simple/search.html:3
+msgid "Display the front page"
+msgstr "Dangos y dudalen flaen"
+
+#: nashmsearch/templates/simple/search.html:9
+#: nashmsearch/templates/simple/simple_search.html:5
+msgid "Search for..."
+msgstr "Chwilio am..."
+
+#: nashmsearch/templates/simple/search.html:10
+#: nashmsearch/templates/simple/simple_search.html:6
+msgid "clear"
+msgstr "clirio"
+
+#: nashmsearch/templates/simple/search.html:11
+#: nashmsearch/templates/simple/simple_search.html:7
+msgid "search"
+msgstr "chwilio"
+
+#: nashmsearch/templates/simple/stats.html:20
+msgid "There is currently no data available. "
+msgstr "Does dim data ar gael ar hyn o bryd."
+
+#: nashmsearch/templates/simple/preferences/engines.html:24
+#: nashmsearch/templates/simple/stats.html:24
+msgid "Engine name"
+msgstr "Enw'r peiriant"
+
+#: nashmsearch/templates/simple/stats.html:25
+msgid "Scores"
+msgstr "Sgôr"
+
+#: nashmsearch/templates/simple/stats.html:26
+msgid "Result count"
+msgstr "Canlyniadau"
+
+#: nashmsearch/templates/simple/elements/engines_msg.html:7
+#: nashmsearch/templates/simple/preferences/engines.html:30
+#: nashmsearch/templates/simple/stats.html:27
+msgid "Response time"
+msgstr "Amser ymateb"
+
+#: nashmsearch/templates/simple/preferences/engines.html:34
+#: nashmsearch/templates/simple/stats.html:28
+msgid "Reliability"
+msgstr "Dibynadwyedd"
+
+#: nashmsearch/templates/simple/stats.html:58
+msgid "Total"
+msgstr "Cyfanswm"
+
+#: nashmsearch/templates/simple/stats.html:59
+msgid "HTTP"
+msgstr "HTTP"
+
+#: nashmsearch/templates/simple/stats.html:60
+msgid "Processing"
+msgstr "Prosesu"
+
+#: nashmsearch/templates/simple/stats.html:98
+msgid "Warnings"
+msgstr "Rhybuddion"
+
+#: nashmsearch/templates/simple/stats.html:98
+msgid "Errors and exceptions"
+msgstr "Gwallau ac eithriadau"
+
+#: nashmsearch/templates/simple/stats.html:104
+msgid "Exception"
+msgstr "Eithriad"
+
+#: nashmsearch/templates/simple/stats.html:106
+msgid "Message"
+msgstr "Neges"
+
+#: nashmsearch/templates/simple/stats.html:108
+msgid "Percentage"
+msgstr "Canran"
+
+#: nashmsearch/templates/simple/stats.html:110
+msgid "Parameter"
+msgstr "Paramedr"
+
+#: nashmsearch/templates/simple/result_templates/code.html:29
+#: nashmsearch/templates/simple/result_templates/file.html:24
+#: nashmsearch/templates/simple/stats.html:118
+msgid "Filename"
+msgstr "Enw ffeil"
+
+#: nashmsearch/templates/simple/stats.html:119
+msgid "Function"
+msgstr "Ffwythiant"
+
+#: nashmsearch/templates/simple/stats.html:120
+msgid "Code"
+msgstr "Cod"
+
+#: nashmsearch/templates/simple/answer/translations.html:12
+#: nashmsearch/templates/simple/preferences/answerers.html:8
+msgid "Examples"
+msgstr "Enghreifftiau"
+
+#: nashmsearch/templates/simple/answer/translations.html:21
+msgid "Definitions"
+msgstr ""
+
+#: nashmsearch/templates/simple/answer/translations.html:30
+msgid "Synonyms"
+msgstr ""
+
+#: nashmsearch/templates/simple/answer/weather.html:19
+msgid "Feels Like"
+msgstr ""
+
+#: nashmsearch/templates/simple/elements/answers.html:2
+msgid "Answers"
+msgstr "Atebion"
+
+#: nashmsearch/templates/simple/elements/apis.html:3
+msgid "Download results"
+msgstr "Islwytho'r canlyniadau"
+
+#: nashmsearch/templates/simple/elements/corrections.html:2
+msgid "Try searching for:"
+msgstr "Rhowch gynnig ar chwilio am:"
+
+#: nashmsearch/templates/simple/elements/engines_msg.html:4
+msgid "Messages from the search engines"
+msgstr ""
+
+#: nashmsearch/templates/simple/elements/engines_msg.html:7
+msgid "seconds"
+msgstr ""
+
+#: nashmsearch/templates/simple/elements/search_url.html:3
+msgid "Search URL"
+msgstr "URL y chwiliad"
+
+#: nashmsearch/templates/simple/elements/search_url.html:4
+#: nashmsearch/templates/simple/preferences/cookies.html:54
+msgid "Copied"
+msgstr "Wedi'i gopïo"
+
+#: nashmsearch/templates/simple/elements/search_url.html:4
+#: nashmsearch/templates/simple/preferences/cookies.html:54
+msgid "Copy"
+msgstr "Copïo"
+
+#: nashmsearch/templates/simple/elements/suggestions.html:3
+msgid "Suggestions"
+msgstr "Awgrymiadau"
+
+#: nashmsearch/templates/simple/filters/languages.html:1
+#: nashmsearch/templates/simple/preferences/language.html:2
+msgid "Search language"
+msgstr "Iaith chwilio"
+
+#: nashmsearch/templates/simple/filters/languages.html:4
+#: nashmsearch/templates/simple/preferences/language.html:7
+msgid "Default language"
+msgstr "Iaith ragosodedig"
+
+#: nashmsearch/templates/simple/filters/languages.html:8
+#: nashmsearch/templates/simple/preferences/language.html:11
+msgid "Auto-detect"
+msgstr "Canfod yn awtomatig"
+
+#: nashmsearch/templates/simple/filters/safesearch.html:1
+#: nashmsearch/templates/simple/filters/safesearch.html:2
+#: nashmsearch/templates/simple/filters/safesearch.html:3
+#: nashmsearch/templates/simple/filters/safesearch.html:4
+#: nashmsearch/templates/simple/preferences/engines.html:26
+#: nashmsearch/templates/simple/preferences/safesearch.html:2
+msgid "SafeSearch"
+msgstr "Chwilio'n ddiogel"
+
+#: nashmsearch/templates/simple/filters/safesearch.html:2
+#: nashmsearch/templates/simple/preferences/safesearch.html:7
+msgid "Strict"
+msgstr "Llym"
+
+#: nashmsearch/templates/simple/filters/safesearch.html:3
+#: nashmsearch/templates/simple/preferences/safesearch.html:11
+msgid "Moderate"
+msgstr "Cymedrol"
+
+#: nashmsearch/templates/simple/filters/safesearch.html:4
+#: nashmsearch/templates/simple/preferences/safesearch.html:15
+msgid "None"
+msgstr "Dim"
+
+#: nashmsearch/templates/simple/filters/time_range.html:1
+#: nashmsearch/templates/simple/preferences/engines.html:27
+msgid "Time range"
+msgstr "Cyfnod amser"
+
+#: nashmsearch/templates/simple/filters/time_range.html:3
+msgid "Anytime"
+msgstr "Unrhyw bryd"
+
+#: nashmsearch/templates/simple/filters/time_range.html:6
+msgid "Last day"
+msgstr "Y diwrnod diwethaf"
+
+#: nashmsearch/templates/simple/filters/time_range.html:9
+msgid "Last week"
+msgstr "Yr wythnos diwethaf"
+
+#: nashmsearch/templates/simple/filters/time_range.html:12
+msgid "Last month"
+msgstr "Y mis diwethaf"
+
+#: nashmsearch/templates/simple/filters/time_range.html:15
+msgid "Last year"
+msgstr "Y flwyddyn ddiwethaf"
+
+#: nashmsearch/templates/simple/messages/no_cookies.html:3
+msgid "Information!"
+msgstr "Gwybodaeth!"
+
+#: nashmsearch/templates/simple/messages/no_cookies.html:4
+msgid "currently, there are no cookies defined."
+msgstr "ar hyn o bryd, does dim briwsion wedi'u diffinio."
+
+#: nashmsearch/templates/simple/messages/no_results.html:6
+msgid "Sorry!"
+msgstr "Mae'n ddrwg gennym!"
+
+#: nashmsearch/templates/simple/messages/no_results.html:12
+msgid "No results were found. You can try to:"
+msgstr "Chafodd dim canlyniadau eu canfod. Gallwch geisio:"
+
+#: nashmsearch/templates/simple/messages/no_results.html:14
+msgid "There are no more results. You can try to:"
+msgstr "Does dim rhagor o ganlyniadau. Gallwch geisio:"
+
+#: nashmsearch/templates/simple/messages/no_results.html:19
+msgid "Refresh the page."
+msgstr "Ail-lwytho'r dudalen."
+
+#: nashmsearch/templates/simple/messages/no_results.html:20
+msgid "Search for another query or select another category (above)."
+msgstr "Chwilio am rywbeth arall neu ddewis categori arall (uchod)."
+
+#: nashmsearch/templates/simple/messages/no_results.html:21
+msgid "Change the search engine used in the preferences:"
+msgstr "Newid y peiriant chwilio a ddefnyddir yn eich dewisiadau:"
+
+#: nashmsearch/templates/simple/messages/no_results.html:22
+msgid "Switch to another instance:"
+msgstr "Defnyddio gweinydd arall:"
+
+#: nashmsearch/templates/simple/messages/no_results.html:24
+msgid "Search for another query or select another category."
+msgstr "Chwilio am rywbeth arall neu ddewis categori arall."
+
+#: nashmsearch/templates/simple/messages/no_results.html:25
+msgid "Go back to the previous page using the previous page button."
+msgstr "Mynd yn ôl i'r dudalen flaenorol gan ddefnyddio'r botwm tudalen flaenorol."
+
+#: nashmsearch/templates/simple/preferences/answerers.html:4
+#: nashmsearch/templates/simple/preferences/engines.html:23
+msgid "Allow"
+msgstr "Caniatáu"
+
+#: nashmsearch/templates/simple/preferences/answerers.html:5
+msgid "Keywords (first word in query)"
+msgstr ""
+
+#: nashmsearch/templates/simple/preferences/answerers.html:6
+#: nashmsearch/templates/simple/result_templates/packages.html:7
+msgid "Name"
+msgstr "Enw"
+
+#: nashmsearch/templates/simple/preferences/answerers.html:7
+msgid "Description"
+msgstr "Disgrifiad"
+
+#: nashmsearch/templates/simple/preferences/answerers.html:13
+msgid "This is the list of Nashm Search's instant answering modules."
+msgstr "Dyma'r rhestr o fodylau Nashm Search sy'n ateb ar unwaith."
+
+#: nashmsearch/templates/simple/preferences/answerers.html:29
+msgid "This is the list of plugins."
+msgstr "Dyma'r rhestr o ategion."
+
+#: nashmsearch/templates/simple/preferences/autocomplete.html:2
+msgid "Autocomplete"
+msgstr "Cwblhau'n awtomatig"
+
+#: nashmsearch/templates/simple/preferences/autocomplete.html:15
+msgid "Show possible queries as you type"
+msgstr ""
+
+#: nashmsearch/templates/simple/preferences/center_alignment.html:2
+msgid "Center Alignment"
+msgstr "Alinio i'r canol"
+
+#: nashmsearch/templates/simple/preferences/center_alignment.html:14
+msgid "Display results in the center of the page (Oscar layout)."
+msgstr "Dangos canlyniadau yng nghanol y dudalen (cynllun Oscar)."
+
+#: nashmsearch/templates/simple/preferences/cookies.html:2
+msgid ""
+"This is the list of cookies and their values Nashm Search is storing on your "
+"computer."
+msgstr ""
+"Dyma'r rhestr o friwsion a'u gwerthoedd y mae Nashm Search yn eu storio ar "
+"eich cyfrifiadur."
+
+#: nashmsearch/templates/simple/preferences/cookies.html:3
+msgid "With this list, you can assess the transparency of Nashm Search."
+msgstr ""
+
+#: nashmsearch/templates/simple/preferences/cookies.html:9
+msgid "Cookie name"
+msgstr "Enw'r briwsionyn"
+
+#: nashmsearch/templates/simple/preferences/cookies.html:10
+msgid "Value"
+msgstr "Gwerth"
+
+#: nashmsearch/templates/simple/preferences/cookies.html:23
+msgid "Search URL of the currently saved preferences"
+msgstr "URL chwilio sy'n cynnwys eich gosodiadau presennol"
+
+#: nashmsearch/templates/simple/preferences/cookies.html:32
+msgid ""
+"Note: specifying custom settings in the search URL can reduce privacy by "
+"leaking data to the clicked result sites."
+msgstr ""
+"Noder: gall rhoi gosodiadau addasedig o fewn URL eich chwiliadau wanhau "
+"eich preifatrwydd drwy ddatgelu data i wefannau yr ymwelir â nhw o'r "
+"dudalen ganlyniadau."
+
+#: nashmsearch/templates/simple/preferences/cookies.html:35
+msgid "URL to restore your preferences in another browser"
+msgstr "URL i adfer eich dewisiadau mewn porwr arall"
+
+#: nashmsearch/templates/simple/preferences/cookies.html:43
+msgid ""
+"A URL containing your preferences. This URL can be used to restore your "
+"settings on a different device."
+msgstr ""
+
+#: nashmsearch/templates/simple/preferences/cookies.html:46
+msgid "Copy preferences hash"
+msgstr "Copïo'r hash dewisiadau"
+
+#: nashmsearch/templates/simple/preferences/cookies.html:57
+msgid "Insert copied preferences hash (without URL) to restore"
+msgstr "Rhowch hash dewisiadau yma (heb URL) i'w adfer"
+
+#: nashmsearch/templates/simple/preferences/cookies.html:59
+msgid "Preferences hash"
+msgstr "Hash dewisiadau"
+
+#: nashmsearch/templates/simple/preferences/doi_resolver.html:1
+msgid "Digital Object Identifier (DOI)"
+msgstr ""
+
+#: nashmsearch/templates/simple/preferences/doi_resolver.html:6
+msgid "Open Access DOI resolver"
+msgstr "Atebydd DOI Open Access"
+
+#: nashmsearch/templates/simple/preferences/doi_resolver.html:18
+msgid "Select service used by DOI rewrite"
+msgstr "Dewis y gwasanaeth i'r disodlydd DOI ddefnyddio"
+
+#: nashmsearch/templates/simple/preferences/engines.html:9
+msgid ""
+"This tab does not exist in the user interface, but you can search with "
+"these engines via !bangs."
+msgstr ""
+
+#: nashmsearch/templates/simple/preferences/engines.html:15
+msgid "Enable all"
+msgstr "Galluogi pob un"
+
+#: nashmsearch/templates/simple/preferences/engines.html:16
+msgid "Disable all"
+msgstr "Analluogi pob un"
+
+#: nashmsearch/templates/simple/preferences/engines.html:25
+msgid "!bang"
+msgstr "!bang"
+
+#: nashmsearch/templates/simple/preferences/engines.html:28
+msgid "Weight"
+msgstr "Pwysau"
+
+#: nashmsearch/templates/simple/preferences/engines.html:32
+msgid "Max time"
+msgstr "Amser hiraf"
+
+#: nashmsearch/templates/simple/preferences/favicon.html:2
+msgid "Favicon Resolver"
+msgstr ""
+
+#: nashmsearch/templates/simple/preferences/favicon.html:15
+msgid "Display favicons near search results"
+msgstr ""
+
+#: nashmsearch/templates/simple/preferences/footer.html:2
+msgid ""
+"These settings are stored in your cookies. This allows us not to store "
+"this data about you."
+msgstr ""
+"Cedwir y gosodiadau hyn yn eich briwsion. Golyga hyn nad oes rhaid i "
+"ninnau gadw'r data hyn amdanoch."
+
+#: nashmsearch/templates/simple/preferences/footer.html:3
+msgid "These cookies serve your sole convenience; we don't use them to track you."
+msgstr ""
+
+#: nashmsearch/templates/simple/preferences/footer.html:6
+msgid "Save"
+msgstr "Cadw"
+
+#: nashmsearch/templates/simple/preferences/footer.html:9
+msgid "Reset defaults"
+msgstr "Ailosod y rhagosodiadau"
+
+#: nashmsearch/templates/simple/preferences/footer.html:13
+msgid "Back"
+msgstr "Yn ôl"
+
+#: nashmsearch/templates/simple/preferences/hotkeys.html:2
+msgid "Hotkeys"
+msgstr ""
+
+#: nashmsearch/templates/simple/preferences/hotkeys.html:13
+msgid "Vim-like"
+msgstr "Fel Vim"
+
+#: nashmsearch/templates/simple/preferences/hotkeys.html:18
+msgid ""
+"Navigate search results with hotkeys (JavaScript required). Press \"h\" "
+"key on main or result page to get help."
+msgstr ""
+
+#: nashmsearch/templates/simple/preferences/image_proxy.html:2
+msgid "Image proxy"
+msgstr "Dirprwy delweddau"
+
+#: nashmsearch/templates/simple/preferences/image_proxy.html:14
+msgid "Proxy image results through Nashm Search"
+msgstr "Dirprwyo canlyniadau delweddau drwy Nashm Search"
+
+#: nashmsearch/templates/simple/preferences/language.html:24
+msgid "What language do you prefer for search?"
+msgstr "Ym mha iaith ydych chi'n ffafrio chwilio?"
+
+#: nashmsearch/templates/simple/preferences/language.html:25
+msgid "Choose Auto-detect to let Nashm Search detect the language of your query."
+msgstr "Dewiswch canfod yn awtomatig i adael i Nashm Search ganfod iaith eich chwiliad."
+
+#: nashmsearch/templates/simple/preferences/method.html:2
+msgid "HTTP Method"
+msgstr "Dull HTTP"
+
+#: nashmsearch/templates/simple/preferences/method.html:14
+msgid "Change how forms are submitted"
+msgstr "Newid sut caiff ffurflenni eu hanfon"
+
+#: nashmsearch/templates/simple/preferences/query_in_title.html:2
+msgid "Query in the page's title"
+msgstr "Dangos y chwiliad yn nheitl y dudalen"
+
+#: nashmsearch/templates/simple/preferences/query_in_title.html:14
+msgid ""
+"When enabled, the result page's title contains your query. Your browser "
+"can record this title"
+msgstr ""
+"Os galluogir, caiff eich chwiliad ei gynnwys yn nheitl y dudalen "
+"ganlyniadau. Gall eich porwr recordio'r teitl hwn."
+
+#: nashmsearch/templates/simple/preferences/results_on_new_tab.html:2
+msgid "Results in new tabs"
+msgstr ""
+
+#: nashmsearch/templates/simple/preferences/results_on_new_tab.html:14
+msgid "Open result links in new browser tabs"
+msgstr ""
+
+#: nashmsearch/templates/simple/preferences/safesearch.html:20
+msgid "Filter content"
+msgstr "Hidlo cynnwys"
+
+#: nashmsearch/templates/simple/preferences/search_on_category_select.html:2
+msgid "Search on category select"
+msgstr "Chwilio ar unwaith wrth ddewis categori"
+
+#: nashmsearch/templates/simple/preferences/search_on_category_select.html:14
+msgid ""
+"Perform a search immediately if a category is selected. Disable to select"
+" multiple categories"
+msgstr ""
+"Chwilio ar unwaith os dewisir categori. Analluogwch hyn i ddewis sawl "
+"categori"
+
+#: nashmsearch/templates/simple/preferences/theme.html:2
+msgid "Theme"
+msgstr "Thema"
+
+#: nashmsearch/templates/simple/preferences/theme.html:14
+msgid "Change the layout of Nashm Search"
+msgstr ""
+
+#: nashmsearch/templates/simple/preferences/theme.html:19
+msgid "Theme style"
+msgstr "Arddull y thema"
+
+#: nashmsearch/templates/simple/preferences/theme.html:31
+msgid "Choose auto to follow your browser settings"
+msgstr "Dewiswch yr opsiwn awtomatig i ddilyn gosodiadau eich porwr"
+
+#: nashmsearch/templates/simple/preferences/tokens.html:2
+msgid "Engine tokens"
+msgstr "Tocynnau peiriannau"
+
+#: nashmsearch/templates/simple/preferences/tokens.html:9
+msgid "Access tokens for private engines"
+msgstr "Tocynnau mynediad ar gyfer peiriannau preifat"
+
+#: nashmsearch/templates/simple/preferences/ui_locale.html:2
+msgid "Interface language"
+msgstr "Iaith y rhyngwyneb"
+
+#: nashmsearch/templates/simple/preferences/ui_locale.html:14
+msgid "Change the language of the layout"
+msgstr "Newid iaith y rhyngwyneb"
+
+#: nashmsearch/templates/simple/preferences/urlformatting.html:2
+msgid "URL formatting"
+msgstr ""
+
+#: nashmsearch/templates/simple/preferences/urlformatting.html:8
+msgid "Pretty"
+msgstr ""
+
+#: nashmsearch/templates/simple/preferences/urlformatting.html:13
+msgid "Full"
+msgstr ""
+
+#: nashmsearch/templates/simple/preferences/urlformatting.html:18
+msgid "Host"
+msgstr ""
+
+#: nashmsearch/templates/simple/preferences/urlformatting.html:23
+msgid "Change result URL formatting"
+msgstr ""
+
+#: nashmsearch/templates/simple/result_templates/code.html:13
+msgid "Repository"
+msgstr ""
+
+#: nashmsearch/templates/simple/result_templates/default.html:6
+#: nashmsearch/templates/simple/result_templates/file.html:53
+#: nashmsearch/templates/simple/result_templates/file.html:56
+msgid "show media"
+msgstr "dangos cyfryngau"
+
+#: nashmsearch/templates/simple/result_templates/default.html:6
+#: nashmsearch/templates/simple/result_templates/file.html:54
+msgid "hide media"
+msgstr "cuddio cyfryngau"
+
+#: nashmsearch/templates/simple/result_templates/default.html:14
+#: nashmsearch/templates/simple/result_templates/videos.html:14
+msgid "This site did not provide any description."
+msgstr "Ni wnaeth y wefan ddarparu disgrifiad."
+
+#: nashmsearch/templates/simple/result_templates/file.html:30
+#: nashmsearch/templates/simple/result_templates/images.html:61
+#: nashmsearch/templates/simple/result_templates/torrent.html:18
+msgid "Filesize"
+msgstr "Maint ffeil"
+
+#: nashmsearch/templates/simple/result_templates/file.html:36
+msgid "Date"
+msgstr "Dyddiad"
+
+#: nashmsearch/templates/simple/result_templates/file.html:42
+#: nashmsearch/templates/simple/result_templates/paper.html:44
+msgid "Type"
+msgstr "Math"
+
+#: nashmsearch/templates/simple/result_templates/file.html:67
+msgid "Download"
+msgstr ""
+
+#: nashmsearch/templates/simple/result_templates/images.html:53
+msgid "Resolution"
+msgstr "Cydraniad"
+
+#: nashmsearch/templates/simple/result_templates/images.html:55
+msgid "Image formats"
+msgstr ""
+
+#: nashmsearch/templates/simple/result_templates/images.html:56
+msgid "original format"
+msgstr ""
+
+#: nashmsearch/templates/simple/result_templates/images.html:64
+msgid "View source"
+msgstr "Gweld y ffynhonnell"
+
+#: nashmsearch/templates/simple/result_templates/map.html:12
+msgid "address"
+msgstr "cyfeiriad"
+
+#: nashmsearch/templates/simple/result_templates/map.html:43
+msgid "show map"
+msgstr "dangos map"
+
+#: nashmsearch/templates/simple/result_templates/map.html:43
+msgid "hide map"
+msgstr "cuddio'r map"
+
+#: nashmsearch/templates/simple/result_templates/packages.html:12
+msgid "Version"
+msgstr "Fersiwn"
+
+#: nashmsearch/templates/simple/result_templates/packages.html:18
+msgid "Maintainer"
+msgstr "Cynhaliwr"
+
+#: nashmsearch/templates/simple/result_templates/packages.html:24
+msgid "Updated at"
+msgstr "Diweddarwyd am"
+
+#: nashmsearch/templates/simple/result_templates/packages.html:30
+#: nashmsearch/templates/simple/result_templates/paper.html:50
+msgid "Tags"
+msgstr "Tagiau"
+
+#: nashmsearch/templates/simple/result_templates/packages.html:36
+msgid "Popularity"
+msgstr "Poblogrwydd"
+
+#: nashmsearch/templates/simple/result_templates/packages.html:42
+msgid "License"
+msgstr "Trwydded"
+
+#: nashmsearch/templates/simple/result_templates/packages.html:52
+msgid "Project"
+msgstr "Prosiect"
+
+#: nashmsearch/templates/simple/result_templates/packages.html:55
+msgid "Project homepage"
+msgstr "Hafan y prosiect"
+
+#: nashmsearch/templates/simple/result_templates/paper.html:8
+msgid "Published date"
+msgstr "Dyddiad cyhoeddi"
+
+#: nashmsearch/templates/simple/result_templates/paper.html:20
+msgid "Journal"
+msgstr "Cylchgrawn"
+
+#: nashmsearch/templates/simple/result_templates/paper.html:32
+msgid "Editor"
+msgstr "Golygydd"
+
+#: nashmsearch/templates/simple/result_templates/paper.html:38
+msgid "Publisher"
+msgstr "Cyhoeddwr"
+
+#: nashmsearch/templates/simple/result_templates/paper.html:56
+msgid "DOI"
+msgstr "DOI"
+
+#: nashmsearch/templates/simple/result_templates/paper.html:62
+msgid "ISSN"
+msgstr "ISSN"
+
+#: nashmsearch/templates/simple/result_templates/paper.html:68
+msgid "ISBN"
+msgstr "ISBN"
+
+#: nashmsearch/templates/simple/result_templates/paper.html:91
+msgid "PDF"
+msgstr "PDF"
+
+#: nashmsearch/templates/simple/result_templates/paper.html:92
+msgid "HTML"
+msgstr "HTML"
+
+#: nashmsearch/templates/simple/result_templates/torrent.html:7
+msgid "magnet link"
+msgstr "dolen magnet"
+
+#: nashmsearch/templates/simple/result_templates/torrent.html:8
+msgid "torrent file"
+msgstr "ffeil torrent"
+
+#: nashmsearch/templates/simple/result_templates/torrent.html:13
+msgid "Seeder"
+msgstr "Hadwr"
+
+#: nashmsearch/templates/simple/result_templates/torrent.html:14
+msgid "Leecher"
+msgstr "Lawrlwythwyr"
+
+#: nashmsearch/templates/simple/result_templates/torrent.html:19
+msgid "Number of Files"
+msgstr "Nifer o ffeiliau"
+
+#: nashmsearch/templates/simple/result_templates/videos.html:6
+msgid "show video"
+msgstr "dangos fideo"
+
+#: nashmsearch/templates/simple/result_templates/videos.html:6
+msgid "hide video"
+msgstr "cuddio'r fideo"
+
+#~ msgid "Engine time (sec)"
+#~ msgstr ""
+
+#~ msgid "Page loads (sec)"
+#~ msgstr ""
+
+#~ msgid "Errors"
+#~ msgstr "Gwallau"
+
+#~ msgid "CAPTCHA required"
+#~ msgstr ""
+
+#~ msgid "Rewrite HTTP links to HTTPS if possible"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Results are opened in the same "
+#~ "window by default. This plugin "
+#~ "overwrites the default behaviour to open"
+#~ " links on new tabs/windows. (JavaScript "
+#~ "required)"
+#~ msgstr ""
+#~ "Mae canlyniadau fel arfer yn cael "
+#~ "eu hagor yn yr un ffenestr. Mae'r"
+#~ " ategolyn hwn yn newid hyn fel "
+#~ "bod dolenni yn cael eu hagor mewn"
+#~ " tabiau/ffenestri newydd. (Angen JavaScript)"
+
+#~ msgid "Color"
+#~ msgstr "Lliw"
+
+#~ msgid "Blue (default)"
+#~ msgstr "Glas (arferol)"
+
+#~ msgid "Violet"
+#~ msgstr "Fioled"
+
+#~ msgid "Green"
+#~ msgstr "Gwyrdd"
+
+#~ msgid "Cyan"
+#~ msgstr "Gwyrddlas"
+
+#~ msgid "Orange"
+#~ msgstr "Oren"
+
+#~ msgid "Red"
+#~ msgstr "Coch"
+
+#~ msgid "Category"
+#~ msgstr "Categori"
+
+#~ msgid "Block"
+#~ msgstr "Rhwystro"
+
+#~ msgid "original context"
+#~ msgstr "cyd-destun gwreiddiol"
+
+#~ msgid "Plugins"
+#~ msgstr "Ategolion"
+
+#~ msgid "Answerers"
+#~ msgstr "Atebwyr"
+
+#~ msgid "Avg. time"
+#~ msgstr ""
+
+#~ msgid "show details"
+#~ msgstr "dangos manylion"
+
+#~ msgid "hide details"
+#~ msgstr "cuddio manylion"
+
+#~ msgid "Load more..."
+#~ msgstr "Dysgu mwy..."
+
+#~ msgid "Loading..."
+#~ msgstr ""
+
+#~ msgid "Change nashmsearch layout"
+#~ msgstr "Newid cynllun searX"
+
+#~ msgid "Proxying image results through nashmsearch"
+#~ msgstr ""
+
+#~ msgid "This is the list of nashmsearch's instant answering modules."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "This is the list of cookies and"
+#~ " their values nashmsearch is storing on "
+#~ "your computer."
+#~ msgstr ""
+#~ "Dyma restr y cwcis, a'u gwerthoedd, "
+#~ "mae searX yn eu cadw ar eich "
+#~ "dyfais."
+
+#~ msgid "With that list, you can assess nashmsearch transparency."
+#~ msgstr ""
+
+#~ msgid "It look like you are using nashmsearch first time."
+#~ msgstr "Mae'n ymddangos eich bod yn defnyddio nashmsearch am y tro cyntaf."
+
+#~ msgid "Please, try again later or find another nashmsearch instance."
+#~ msgstr ""
+
+#~ msgid "Themes"
+#~ msgstr "Themâu"
+
+#~ msgid "Reliablity"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "When enabled, the result page's title"
+#~ " contains your query. Your browser "
+#~ "can record this title."
+#~ msgstr ""
+
+#~ msgid "Method"
+#~ msgstr "Dull"
+
+#~ msgid ""
+#~ "This tab does not show up for "
+#~ "search results but you can search "
+#~ "the engines listed here via bangs."
+#~ msgstr ""
+
+#~ msgid "Advanced settings"
+#~ msgstr "Gosodiadau uwch"
+
+#~ msgid "Close"
+#~ msgstr "Cau"
+
+#~ msgid "Language"
+#~ msgstr ""
+
+#~ msgid "broken"
+#~ msgstr ""
+
+#~ msgid "supported"
+#~ msgstr "cefnogir"
+
+#~ msgid "not supported"
+#~ msgstr "ni chefnogir"
+
+#~ msgid "about"
+#~ msgstr "ynghylch"
+
+#~ msgid "Avg."
+#~ msgstr ""
+
+#~ msgid "User Interface"
+#~ msgstr ""
+
+#~ msgid "Choose style for this theme"
+#~ msgstr "Dewis arddull ar gyfer y thema hon"
+
+#~ msgid "Style"
+#~ msgstr "Arddull"
+
+#~ msgid "Show advanced settings"
+#~ msgstr ""
+
+#~ msgid "Show advanced settings panel in the home page by default"
+#~ msgstr ""
+
+#~ msgid "Allow all"
+#~ msgstr ""
+
+#~ msgid "Disable all"
+#~ msgstr ""
+
+#~ msgid "Selected language"
+#~ msgstr "Iaith a ddewiswyd"
+
+#~ msgid "Query"
+#~ msgstr ""
+
+#~ msgid "save"
+#~ msgstr "cadw"
+
+#~ msgid "back"
+#~ msgstr "nôl"
+
+#~ msgid "Links"
+#~ msgstr "Dolenni"
+
+#~ msgid "RSS subscription"
+#~ msgstr ""
+
+#~ msgid "Search results"
+#~ msgstr "Canlyniadau chwilio"
+
+#~ msgid "next page"
+#~ msgstr "tudalen nesaf"
+
+#~ msgid "previous page"
+#~ msgstr "tudalen ddiwethaf"
+
+#~ msgid "Start search"
+#~ msgstr "Dechrau chwilio"
+
+#~ msgid "Clear search"
+#~ msgstr ""
+
+#~ msgid "Clear"
+#~ msgstr ""
+
+#~ msgid "stats"
+#~ msgstr "ystadegau"
+
+#~ msgid "Heads up!"
+#~ msgstr ""
+
+#~ msgid "It look like you are using Nashm Search first time."
+#~ msgstr ""
+
+#~ msgid "Well done!"
+#~ msgstr "Da iawn!"
+
+#~ msgid "Settings saved successfully."
+#~ msgstr "Cadwyd y gosodiadau yn iawn."
+
+#~ msgid "Oh snap!"
+#~ msgstr ""
+
+#~ msgid "Something went wrong."
+#~ msgstr "Aeth rhywbeth o'i le."
+
+#~ msgid "Date"
+#~ msgstr ""
+
+#~ msgid "Type"
+#~ msgstr ""
+
+#~ msgid "Get image"
+#~ msgstr "Cael y ddelwedd"
+
+#~ msgid "Center Alignment"
+#~ msgstr ""
+
+#~ msgid "Displays results in the center of the page (Oscar layout)."
+#~ msgstr "Dangos canlyniadau yng nghanol y dudalen (cynllun Oscar)."
+
+#~ msgid "preferences"
+#~ msgstr "dewisiadau"
+
+#~ msgid "Scores per result"
+#~ msgstr ""
+
+#~ msgid "a privacy-respecting, hackable metasearch engine"
+#~ msgstr ""
+
+#~ msgid "No abstract is available for this publication."
+#~ msgstr ""
+
+#~ msgid "Self Informations"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Change how forms are submited, <a "
+#~ "href=\"http://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol#Request_methods\""
+#~ " rel=\"external\">learn more about request "
+#~ "methods</a>"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "This plugin checks if the address "
+#~ "of the request is a TOR exit "
+#~ "node, and informs the user if it"
+#~ " is, like check.torproject.org but from "
+#~ "nashmsearch."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "The TOR exit node list "
+#~ "(https://check.torproject.org/exit-addresses) is "
+#~ "unreachable."
+#~ msgstr ""
+
+#~ msgid "You are using TOR. Your IP address seems to be: {ip_address}."
+#~ msgstr ""
+
+#~ msgid "You are not using TOR. Your IP address seems to be: {ip_address}."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "The could not download the list of"
+#~ " Tor exit-nodes from "
+#~ "https://check.torproject.org/exit-addresses."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "You are using Tor. It looks like"
+#~ " you have this external IP address:"
+#~ " {ip_address}."
+#~ msgstr ""
+
+#~ msgid "You are not using Tor. You have this external IP address: {ip_address}."
+#~ msgstr ""
+
+#~ msgid "Autodetect search language"
+#~ msgstr ""
+
+#~ msgid "Automatically detect the query search language and switch to it."
+#~ msgstr ""
+
+#~ msgid "others"
+#~ msgstr "eraill"
+
+#~ msgid ""
+#~ "This tab does not show up for "
+#~ "search results, but you can search "
+#~ "the engines listed here via bangs."
+#~ msgstr ""
+
+#~ msgid "Shortcut"
+#~ msgstr "Llwybr Byr"
+
+#~ msgid "!bang"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "This tab dues not exists in the"
+#~ " user interface, but you can search"
+#~ " in these engines by its !bangs."
+#~ msgstr ""
+
+#~ msgid "Engines cannot retrieve results."
+#~ msgstr "Ni all y peiriannau cael canlyniadau."
+
+#~ msgid "Please, try again later or find another Nashm Search instance."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Redirect to open-access versions of "
+#~ "publications when available (plugin required)"
+#~ msgstr ""
+
+#~ msgid "Bang"
+#~ msgstr "!bang"
+
+#~ msgid ""
+#~ "Change how forms are submitted, <a "
+#~ "href=\"http://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol#Request_methods\""
+#~ " rel=\"external\">learn more about request "
+#~ "methods</a>"
+#~ msgstr ""
+
+#~ msgid "On"
+#~ msgstr "Ymlaen"
+
+#~ msgid "Off"
+#~ msgstr "I ffwrdd"
+
+#~ msgid "Enabled"
+#~ msgstr "Galluogwyd"
+
+#~ msgid "Disabled"
+#~ msgstr "Analluogwyd"
+
+#~ msgid ""
+#~ "Perform search immediately if a category"
+#~ " selected. Disable to select multiple "
+#~ "categories. (JavaScript required)"
+#~ msgstr ""
+
+#~ msgid "Vim-like hotkeys"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Navigate search results with Vim-like"
+#~ " hotkeys (JavaScript required). Press \"h\""
+#~ " key on main or result page to"
+#~ " get help."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "we didn't find any results. Please "
+#~ "use another query or search in "
+#~ "more categories."
+#~ msgstr ""
+#~ "Ni ddaethpwyd o hyd i unrhyw "
+#~ "ganlyniadau. Defnyddiwch derm(au) chwilio "
+#~ "gwahanol neu ehangu'r chwilio i ragor"
+#~ " o gategorïau."
+
+#~ msgid "Rewrite result hostnames or remove results based on the hostname"
+#~ msgstr ""
+
+#~ msgid "Bytes"
+#~ msgstr "Beitiau"
+
+#~ msgid "kiB"
+#~ msgstr "kiB"
+
+#~ msgid "MiB"
+#~ msgstr "MiB"
+
+#~ msgid "GiB"
+#~ msgstr "GiB"
+
+#~ msgid "TiB"
+#~ msgstr "TiB"
+
+#~ msgid "Hostname replace"
+#~ msgstr "Disodli enwau gwesteiwyr"
+
+#~ msgid "Error!"
+#~ msgstr "Gwall!"
+
+#~ msgid "Engines cannot retrieve results"
+#~ msgstr "Ni all y peiriannau gyrchu canlyniadau"
+
+#~ msgid "Start submiting a new issue on GitHub"
+#~ msgstr "Dechrau cyflwyno problem newydd ar GitHub"
+
+#~ msgid "dummy"
+#~ msgstr ""
+
+#~ msgid "Random value generator"
+#~ msgstr "Cynhyrchydd hapwerthoedd"
+
+#~ msgid "Statistics functions"
+#~ msgstr "Swyddogaethau ystadegau"
+
+#~ msgid "Compute {functions} of the arguments"
+#~ msgstr "Compute {functions} o'r dadleuon"
+
+#~ msgid "Get directions"
+#~ msgstr "Cael cyfarwyddiadau"
+
+#~ msgid ""
+#~ "Displays your IP if the query is"
+#~ " \"ip\" and your user agent if "
+#~ "the query contains \"user agent\"."
+#~ msgstr ""
+#~ "Dangos eich cyfeiriad IP os defnyddir"
+#~ " yr ymholiad \"ip\" a'ch asiant "
+#~ "defnyddiwr os ydy'ch ymholiad yn cynnwys"
+#~ " \"user agent\"."
+
+#~ msgid ""
+#~ "Could not download the list of Tor"
+#~ " exit-nodes from: https://check.torproject.org"
+#~ "/exit-addresses"
+#~ msgstr ""
+#~ "Wedi methu islwytho'r rhestr o nodau "
+#~ "ymadael Tor o: https://check.torproject.org/exit-"
+#~ "addresses"
+
+#~ msgid ""
+#~ "You are using Tor and it looks "
+#~ "like you have this external IP "
+#~ "address: {ip_address}"
+#~ msgstr ""
+#~ "Rydych chi'n defnyddio Tor ac mae'n "
+#~ "ymddangos bod gennych y cyfeiriad IP "
+#~ "allanol canlynol: {ip_address}"
+
+#~ msgid ""
+#~ "You are not using Tor and you "
+#~ "have this external IP address: "
+#~ "{ip_address}"
+#~ msgstr ""
+#~ "Dydych chi ddim yn defnyddio Tor "
+#~ "ac mae gennych chi'r cyfeiriad IP "
+#~ "allanol canlynol: {ip_address}"
+
+#~ msgid "Keywords"
+#~ msgstr "Allweddeiriau"
+
+#~ msgid "/"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Specifying custom settings in the "
+#~ "preferences URL can be used to "
+#~ "sync preferences across devices."
+#~ msgstr ""
+#~ "Gallwch ddefnyddio'r URL dewisiadau i "
+#~ "gysoni eich dewisiadau ar draws "
+#~ "dyfeisiau."
+
+#~ msgid "proxied"
+#~ msgstr "wedi'i ddirprwyo"
+
+#~ msgid ""
+#~ "This tab does not exists in the"
+#~ " user interface, but you can search"
+#~ " in these engines by its !bangs."
+#~ msgstr ""
+
+#~ msgid "Results on new tabs"
+#~ msgstr "Canlyniadau mewn tabiau newydd"
+
+#~ msgid "Open result links on new browser tabs"
+#~ msgstr "Agor dolenni canlyniadau mewn tabiau newydd yn y porwr"
+
+#~ msgid "Find stuff as you type"
+#~ msgstr "Darganfod pethau wrth i chi deipio"
+
+#~ msgid "Converts strings to different hash digests."
+#~ msgstr "Trosi llinynnau i wahanol dreuliadau hash."
+
+#~ msgid ""
+#~ "Rewrite hostnames, remove results or "
+#~ "prioritize them based on the hostname"
+#~ msgstr ""
+#~ "Newid, tynnu neu flaenoriaethu canlyniadau "
+#~ "yn seiliedig ar yr enw gwesteiwr"
+
+#~ msgid "With that list, you can assess Nashm Search transparency."
+#~ msgstr "Gyda'r rhestr hon, gallwch asesu tryloywder Nashm Search."
+
+#~ msgid ""
+#~ "These settings are stored in your "
+#~ "cookies, this allows us not to "
+#~ "store this data about you."
+#~ msgstr ""
+#~ "Cedwir y gosodiadau hyn yn eich "
+#~ "briwsion. Golyga hyn nad oes rhaid "
+#~ "i ninnau gadw'r data hyn amdanoch."
+
+#~ msgid ""
+#~ "These cookies serve your sole "
+#~ "convenience, we don't use these cookies"
+#~ " to track you."
+#~ msgstr ""
+#~ "Er hwylustod i chi yn unig y "
+#~ "defnyddir y briwsion hyn. Nid ydym "
+#~ "eu defnyddio i'ch tracio."
+
+#~ msgid "Proxying image results through Nashm Search"
+#~ msgstr "Dirprwyo canlyniadau delweddau drwy Nashm Search"
+
+#~ msgid "Automatically load next page when scrolling to bottom of current page"
+#~ msgstr ""
+#~ "Llwytho'r dudalen nesaf yn awtomatig "
+#~ "wrth gyrraedd gwaelod y dudalen "
+#~ "bresennol"
+
+#~ msgid ""
+#~ "Perform search immediately if a category"
+#~ " selected. Disable to select multiple "
+#~ "categories"
+#~ msgstr ""
+#~ "Chwilio ar unwaith os dewisir categori."
+#~ " Analluogwch hyn i ddewis sawl "
+#~ "categori"
+
+#~ msgid "Change Nashm Search layout"
+#~ msgstr "Newid cynllun Nashm Search"
+
+#~ msgid "repo"
+#~ msgstr "storfa"
+
+#~ msgid "Basic Calculator"
+#~ msgstr ""
+
+#~ msgid "Calculate mathematical expressions via the search bar"
+#~ msgstr "Cyfrifo mynegiad mathemategol o'r bar chwilio"
+
+#~ msgid ""
+#~ "Automatically load the next page when"
+#~ " scrolling to the bottom of the "
+#~ "current page"
+#~ msgstr ""
+
+#~ msgid "Failed checker test(s): "
+#~ msgstr "Wedi methu profion gwirio: "
+
+#~ msgid "Checker"
+#~ msgstr "Gwiriwr"
+
+#~ msgid "Failed test"
+#~ msgstr "Wedi methu prawf"
+
+#~ msgid "Comment(s)"
+#~ msgstr "Sylwadau"
+
+#~ msgid "Start submitting a new issue on GitHub"
+#~ msgstr "Dechrau cyflwyno problem newydd ar GitHub"
+
+#~ msgid "Please check for existing bugs about this engine on GitHub"
+#~ msgstr "Gwiriwch am namau sy'n bodoli eisoes ynglŷn â'r peiriant hwn ar GitHub"
+
+#~ msgid "I confirm there is no existing bug about the issue I encounter"
+#~ msgstr ""
+#~ "Rwy'n cadarnhau nad oes nam yn "
+#~ "bodoli eisoes ynghylch y broblem rwy'n"
+#~ " ei phrofi"
+
+#~ msgid "If this is a public instance, please specify the URL in the bug report"
+#~ msgstr "Os ydy hwn yn weinydd cyhoeddus, rhowch yr URL yn yr adroddiad"
+
+#~ msgid "Submit a new issue on Github including the above information"
+#~ msgstr "Cyflwyno problem newydd ar GitHub gan gynnwys yr wybodaeth uchod"
+
+#~ msgid "Supports selected language"
+#~ msgstr "Cefnogir yr iaith a ddewiswyd"
+
+#~ msgid "Number of results"
+#~ msgstr "Nifer o ganlyniadau"
+
+#~ msgid "Format"
+#~ msgstr "Fformat"
+
+#~ msgid "Engine"
+#~ msgstr "Peiriant"
+

@@ -1,0 +1,2136 @@
+# szl translations for PROJECT.
+# Copyright (C) 2022 ORGANIZATION
+# This file is distributed under the same license as the PROJECT project.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2022.
+# gkkulik <gregorykkulik@gmail.com>, 2022.
+# return42 <markus.heiser@darmarit.de>, 2023.
+# return42 <return42@users.noreply.translate.codeberg.org>, 2024, 2025.
+# Anonymous <anonymous@users.noreply.translate.codeberg.org>, 2025.
+# gkkulik <gkkulik@noreply.codeberg.org>, 2025.
+# return42 <return42@noreply.codeberg.org>, 2025, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: PROJECT VERSION\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2026-07-15 15:45+0000\n"
+"PO-Revision-Date: 2026-05-19 12:08+0000\n"
+"Last-Translator: return42 <return42@noreply.codeberg.org>\n"
+"Language: szl\n"
+"Language-Team: Silesian "
+"<https://translate.codeberg.org/projects/nashmsearch/nashmsearch/szl/>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#. CONSTANT_NAMES['NO_SUBGROUPING']
+#: nashmsearch/nashmsearch.msg
+msgid "without further subgrouping"
+msgstr "bez dalszych podgrup"
+
+#. CONSTANT_NAMES['DEFAULT_CATEGORY']
+#: nashmsearch/nashmsearch.msg
+msgid "other"
+msgstr "inksze"
+
+#. CATEGORY_NAMES['FILES']
+#: nashmsearch/nashmsearch.msg
+msgid "files"
+msgstr "zbiory"
+
+#. CATEGORY_NAMES['GENERAL']
+#: nashmsearch/nashmsearch.msg
+msgid "general"
+msgstr "ôgōlne"
+
+#. CATEGORY_NAMES['MUSIC']
+#: nashmsearch/nashmsearch.msg
+msgid "music"
+msgstr "muzyka"
+
+#. CATEGORY_NAMES['SOCIAL_MEDIA']
+#: nashmsearch/nashmsearch.msg
+msgid "social media"
+msgstr "społeczności"
+
+#. CATEGORY_NAMES['IMAGES']
+#: nashmsearch/nashmsearch.msg
+msgid "images"
+msgstr "ôbrazy"
+
+#. CATEGORY_NAMES['VIDEOS']
+#: nashmsearch/nashmsearch.msg
+msgid "videos"
+msgstr "wideo"
+
+#. CATEGORY_NAMES['RADIO']
+#: nashmsearch/engines/radio_browser.py:160 nashmsearch/nashmsearch.msg
+msgid "radio"
+msgstr "radio"
+
+#. CATEGORY_NAMES['TV']
+#: nashmsearch/nashmsearch.msg
+msgid "tv"
+msgstr "tv"
+
+#. CATEGORY_NAMES['IT']
+#: nashmsearch/nashmsearch.msg
+msgid "it"
+msgstr "informatyka"
+
+#. CATEGORY_NAMES['NEWS']
+#: nashmsearch/nashmsearch.msg
+msgid "news"
+msgstr "wiadōmości"
+
+#. CATEGORY_NAMES['MAP']
+#: nashmsearch/nashmsearch.msg
+msgid "map"
+msgstr "karta"
+
+#. CATEGORY_NAMES['ONIONS']
+#: nashmsearch/nashmsearch.msg
+msgid "onions"
+msgstr "cebule"
+
+#. CATEGORY_NAMES['SCIENCE']
+#: nashmsearch/nashmsearch.msg
+msgid "science"
+msgstr "nauka"
+
+#. CATEGORY_GROUPS['APPS']
+#: nashmsearch/nashmsearch.msg
+msgid "apps"
+msgstr "apki"
+
+#. CATEGORY_GROUPS['DICTIONARIES']
+#: nashmsearch/nashmsearch.msg
+msgid "dictionaries"
+msgstr "słowniki"
+
+#. CATEGORY_GROUPS['LYRICS']
+#: nashmsearch/nashmsearch.msg
+msgid "lyrics"
+msgstr "teksty śpiywek"
+
+#. CATEGORY_GROUPS['PACKAGES']
+#: nashmsearch/nashmsearch.msg
+msgid "packages"
+msgstr "pakety"
+
+#. CATEGORY_GROUPS['Q_A']
+#: nashmsearch/nashmsearch.msg
+msgid "q&a"
+msgstr "pyt. i ôdp."
+
+#. CATEGORY_GROUPS['REPOS']
+#: nashmsearch/nashmsearch.msg
+msgid "repos"
+msgstr "repozytoryja"
+
+#. CATEGORY_GROUPS['SOFTWARE_WIKIS']
+#: nashmsearch/nashmsearch.msg
+msgid "software wikis"
+msgstr "wiki ôprogramowanio"
+
+#. CATEGORY_GROUPS['WEB']
+#: nashmsearch/nashmsearch.msg
+msgid "web"
+msgstr "nec"
+
+#. CATEGORY_GROUPS['SCIENTIFIC PUBLICATIONS']
+#: nashmsearch/nashmsearch.msg
+msgid "scientific publications"
+msgstr "naukowe publikacyje"
+
+#. STYLE_NAMES['AUTO']
+#: nashmsearch/nashmsearch.msg
+msgid "auto"
+msgstr "autōmatyczny"
+
+#. STYLE_NAMES['LIGHT']
+#: nashmsearch/nashmsearch.msg
+msgid "light"
+msgstr "jasny"
+
+#. STYLE_NAMES['DARK']
+#: nashmsearch/nashmsearch.msg
+msgid "dark"
+msgstr "ciymny"
+
+#. STYLE_NAMES['BLACK']
+#: nashmsearch/nashmsearch.msg
+msgid "black"
+msgstr "czorny"
+
+#. BRAND_CUSTOM_LINKS['UPTIME']
+#: nashmsearch/nashmsearch.msg
+msgid "Uptime"
+msgstr "Czas fungowanio"
+
+#. BRAND_CUSTOM_LINKS['ABOUT']
+#: nashmsearch/nashmsearch.msg nashmsearch/templates/simple/base.html:47
+msgid "About"
+msgstr "Informacyje"
+
+#. WEATHER_TERMS['AVERAGE TEMP.']
+#: nashmsearch/nashmsearch.msg
+msgid "Average temp."
+msgstr "Postrzednio tymperatura"
+
+#. WEATHER_TERMS['CLOUD COVER']
+#: nashmsearch/nashmsearch.msg
+msgid "Cloud cover"
+msgstr "Pokrycie chmurami"
+
+#. WEATHER_TERMS['CONDITION']
+#: nashmsearch/nashmsearch.msg
+msgid "Condition"
+msgstr "Stōn"
+
+#. WEATHER_TERMS['CURRENT CONDITION']
+#: nashmsearch/nashmsearch.msg
+msgid "Current condition"
+msgstr "Teroźny stōn"
+
+#. WEATHER_TERMS['EVENING']
+#: nashmsearch/nashmsearch.msg
+msgid "Evening"
+msgstr "Wieczōr"
+
+#. WEATHER_TERMS['FEELS LIKE']
+#: nashmsearch/nashmsearch.msg
+msgid "Feels like"
+msgstr "Czuć choćby"
+
+#. WEATHER_TERMS['HUMIDITY']
+#: nashmsearch/nashmsearch.msg nashmsearch/templates/simple/answer/weather.html:29
+msgid "Humidity"
+msgstr "Wilgłość"
+
+#. WEATHER_TERMS['MAX TEMP.']
+#: nashmsearch/nashmsearch.msg
+msgid "Max temp."
+msgstr "Maks. tymperatura"
+
+#. WEATHER_TERMS['MIN TEMP.']
+#: nashmsearch/nashmsearch.msg
+msgid "Min temp."
+msgstr "Min. tymperatura"
+
+#. WEATHER_TERMS['MORNING']
+#: nashmsearch/nashmsearch.msg
+msgid "Morning"
+msgstr "Rano"
+
+#. WEATHER_TERMS['NIGHT']
+#: nashmsearch/nashmsearch.msg
+msgid "Night"
+msgstr "Noc"
+
+#. WEATHER_TERMS['NOON']
+#: nashmsearch/nashmsearch.msg
+msgid "Noon"
+msgstr "Połednie"
+
+#. WEATHER_TERMS['PRESSURE']
+#: nashmsearch/nashmsearch.msg nashmsearch/templates/simple/answer/weather.html:25
+msgid "Pressure"
+msgstr "Ciśniynie"
+
+#. WEATHER_TERMS['SUNRISE']
+#: nashmsearch/nashmsearch.msg
+msgid "Sunrise"
+msgstr "Wschōd słōńca"
+
+#. WEATHER_TERMS['SUNSET']
+#: nashmsearch/nashmsearch.msg
+msgid "Sunset"
+msgstr "Zachōd słōńca"
+
+#. WEATHER_TERMS['TEMPERATURE']
+#: nashmsearch/nashmsearch.msg nashmsearch/templates/simple/answer/weather.html:17
+msgid "Temperature"
+msgstr "Tymperatura"
+
+#. WEATHER_TERMS['UV INDEX']
+#: nashmsearch/nashmsearch.msg
+msgid "UV index"
+msgstr "Indeks UV"
+
+#. WEATHER_TERMS['VISIBILITY']
+#: nashmsearch/nashmsearch.msg
+msgid "Visibility"
+msgstr "Widoczność"
+
+#. WEATHER_TERMS['WIND']
+#: nashmsearch/nashmsearch.msg nashmsearch/templates/simple/answer/weather.html:23
+msgid "Wind"
+msgstr "Wiater"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Clear sky"
+msgstr ""
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Partly cloudy"
+msgstr ""
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Cloudy"
+msgstr ""
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Fair"
+msgstr ""
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Fog"
+msgstr ""
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Light rain and thunder"
+msgstr ""
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Light rain showers and thunder"
+msgstr ""
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Light rain showers"
+msgstr ""
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Light rain"
+msgstr ""
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Rain and thunder"
+msgstr ""
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Rain showers and thunder"
+msgstr ""
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Rain showers"
+msgstr ""
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Rain"
+msgstr ""
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Heavy rain and thunder"
+msgstr ""
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Heavy rain showers and thunder"
+msgstr ""
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Heavy rain showers"
+msgstr ""
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Heavy rain"
+msgstr ""
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Light sleet and thunder"
+msgstr ""
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Light sleet showers and thunder"
+msgstr ""
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Light sleet showers"
+msgstr ""
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Light sleet"
+msgstr ""
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Sleet and thunder"
+msgstr ""
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Sleet showers and thunder"
+msgstr ""
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Sleet showers"
+msgstr ""
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Sleet"
+msgstr ""
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Heavy sleet and thunder"
+msgstr ""
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Heavy sleet showers and thunder"
+msgstr ""
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Heavy sleet showers"
+msgstr ""
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Heavy sleet"
+msgstr ""
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Light snow and thunder"
+msgstr ""
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Light snow showers and thunder"
+msgstr ""
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Light snow showers"
+msgstr ""
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Light snow"
+msgstr ""
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Snow and thunder"
+msgstr ""
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Snow showers and thunder"
+msgstr ""
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Snow showers"
+msgstr ""
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Snow"
+msgstr ""
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Heavy snow and thunder"
+msgstr ""
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Heavy snow showers and thunder"
+msgstr ""
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Heavy snow showers"
+msgstr ""
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Heavy snow"
+msgstr ""
+
+#. SOCIAL_MEDIA_TERMS['SUBSCRIBERS']
+#: nashmsearch/engines/lemmy.py:85 nashmsearch/nashmsearch.msg
+msgid "subscribers"
+msgstr "subskrybyńcio"
+
+#. SOCIAL_MEDIA_TERMS['POSTS']
+#: nashmsearch/engines/lemmy.py:86 nashmsearch/nashmsearch.msg
+msgid "posts"
+msgstr "wpisy"
+
+#. SOCIAL_MEDIA_TERMS['ACTIVE USERS']
+#: nashmsearch/engines/lemmy.py:87 nashmsearch/nashmsearch.msg
+msgid "active users"
+msgstr "aktywni używocze"
+
+#. SOCIAL_MEDIA_TERMS['COMMENTS']
+#: nashmsearch/engines/discourse.py:157 nashmsearch/engines/hackernews.py:83
+#: nashmsearch/engines/lemmy.py:130 nashmsearch/nashmsearch.msg
+msgid "comments"
+msgstr "kōmyntorze"
+
+#. SOCIAL_MEDIA_TERMS['USER']
+#: nashmsearch/engines/lemmy.py:129 nashmsearch/engines/lemmy.py:164 nashmsearch/nashmsearch.msg
+msgid "user"
+msgstr "używocz"
+
+#. SOCIAL_MEDIA_TERMS['COMMUNITY']
+#: nashmsearch/engines/lemmy.py:131 nashmsearch/engines/lemmy.py:165 nashmsearch/nashmsearch.msg
+msgid "community"
+msgstr "społeczność"
+
+#. SOCIAL_MEDIA_TERMS['POINTS']
+#: nashmsearch/engines/hackernews.py:83 nashmsearch/nashmsearch.msg
+msgid "points"
+msgstr "pōnkty"
+
+#. SOCIAL_MEDIA_TERMS['TITLE']
+#: nashmsearch/nashmsearch.msg
+msgid "title"
+msgstr "tytuł"
+
+#. SOCIAL_MEDIA_TERMS['AUTHOR']
+#: nashmsearch/engines/hackernews.py:86 nashmsearch/nashmsearch.msg
+msgid "author"
+msgstr "autōr"
+
+#. SOCIAL_MEDIA_TERMS['THREAD OPEN']
+#: nashmsearch/engines/discourse.py:149 nashmsearch/nashmsearch.msg
+msgid "open"
+msgstr "ôtwarty"
+
+#. SOCIAL_MEDIA_TERMS['THREAD CLOSED']
+#: nashmsearch/engines/discourse.py:149 nashmsearch/nashmsearch.msg
+msgid "closed"
+msgstr "zawarty"
+
+#. SOCIAL_MEDIA_TERMS['THREAD ANSWERED']
+#: nashmsearch/engines/discourse.py:160 nashmsearch/nashmsearch.msg
+msgid "answered"
+msgstr "ôdpedziany"
+
+#: nashmsearch/webapp.py:326
+msgid "No item found"
+msgstr "Żodyn elymynt niy znojdziōny"
+
+#: nashmsearch/engines/qwant.py:286
+#: nashmsearch/templates/simple/result_templates/images.html:62 nashmsearch/webapp.py:328
+msgid "Source"
+msgstr "Zdrzōdło"
+
+#: nashmsearch/webapp.py:330
+msgid "Error loading the next page"
+msgstr "Feler ladowanio nastympnyj strōny"
+
+#: nashmsearch/webapp.py:478 nashmsearch/webapp.py:876
+msgid "Invalid settings, please edit your preferences"
+msgstr "Niynoleżne sztalōnki, zmiyń swoje preferyncyje"
+
+#: nashmsearch/webapp.py:494
+msgid "Invalid settings"
+msgstr "Niynoleżne sztalōnki"
+
+#: nashmsearch/webapp.py:570 nashmsearch/webapp.py:660
+msgid "search error"
+msgstr "błōnd wyszukowanio"
+
+#: nashmsearch/webutils.py:36
+msgid "timeout"
+msgstr "kōniec czasu"
+
+#: nashmsearch/webutils.py:37
+msgid "parsing error"
+msgstr "feler przetworzanio"
+
+#: nashmsearch/webutils.py:38
+msgid "HTTP protocol error"
+msgstr "Feler protokołu HTTP"
+
+#: nashmsearch/webutils.py:39
+msgid "network error"
+msgstr "feler necu"
+
+#: nashmsearch/webutils.py:40
+msgid "SSL error: certificate validation has failed"
+msgstr "Feler SSL: niy podarziło sie poświadczynie certyfikatu"
+
+#: nashmsearch/webutils.py:42
+msgid "unexpected crash"
+msgstr "niyspodziano awaryjo"
+
+#: nashmsearch/webutils.py:49
+msgid "HTTP error"
+msgstr "Feler HTTP"
+
+#: nashmsearch/webutils.py:50
+msgid "HTTP connection error"
+msgstr "Feler połōnczynio HTTP"
+
+#: nashmsearch/webutils.py:56
+msgid "proxy error"
+msgstr "feler proxy"
+
+#: nashmsearch/webutils.py:57
+msgid "CAPTCHA"
+msgstr "CAPTCHA"
+
+#: nashmsearch/webutils.py:58
+msgid "too many requests"
+msgstr "za moc żōndań"
+
+#: nashmsearch/webutils.py:59
+msgid "access denied"
+msgstr "dostymp ôdkozany"
+
+#: nashmsearch/webutils.py:60
+msgid "server API error"
+msgstr "feler serwera API"
+
+#: nashmsearch/webutils.py:79
+msgid "Suspended"
+msgstr "Strzimane"
+
+#: nashmsearch/webutils.py:307
+#, python-brace-format
+msgid "{minutes} minute(s) ago"
+msgstr "{minutes} minut(y) tymu"
+
+#: nashmsearch/webutils.py:308
+#, python-brace-format
+msgid "{hours} hour(s), {minutes} minute(s) ago"
+msgstr "{hours} godzin(y), {minutes} minut(y) tymu"
+
+#: nashmsearch/answerers/random.py:68
+msgid "Generate different random values"
+msgstr "Wygyneruj insze werty losowe"
+
+#: nashmsearch/answerers/statistics.py:37
+#, python-brace-format
+msgid "Compute {func} of the arguments"
+msgstr "Porachuj {func} ôd argumyntōw"
+
+#: nashmsearch/engines/boardreader.py:108
+#, python-brace-format
+msgid "Posted by {author}"
+msgstr ""
+
+#: nashmsearch/engines/openstreetmap.py:155
+msgid "Show route in map .."
+msgstr "Pokoż trasa na karcie..."
+
+#: nashmsearch/engines/pdbe.py:96
+#, python-brace-format
+msgid "{title} (OBSOLETE)"
+msgstr "{title} (ZASTARZAŁE)"
+
+#: nashmsearch/engines/pdbe.py:103
+msgid "This entry has been superseded by"
+msgstr "Tyn wpis bōł zastōmpiōny ôd"
+
+#: nashmsearch/engines/qwant.py:288
+msgid "Channel"
+msgstr "Kanał"
+
+#: nashmsearch/engines/radio_browser.py:162
+msgid "bitrate"
+msgstr "cug bitōw"
+
+#: nashmsearch/engines/radio_browser.py:163
+msgid "votes"
+msgstr "głosy"
+
+#: nashmsearch/engines/radio_browser.py:164
+msgid "clicks"
+msgstr "kliki"
+
+#: nashmsearch/engines/semantic_scholar.py:141
+#, python-brace-format
+msgid ""
+"{numCitations} citations from the year {firstCitationVelocityYear} to "
+"{lastCitationVelocityYear}"
+msgstr ""
+"{numCitations} cytowań ôd roku {firstCitationVelocityYear} do "
+"{lastCitationVelocityYear}"
+
+#: nashmsearch/engines/tineye.py:42
+msgid ""
+"Could not read that image url. This may be due to an unsupported file "
+"format. TinEye only supports images that are JPEG, PNG, GIF, BMP, TIFF or"
+" WebP."
+msgstr ""
+"Niy szło przeczytać adresy ôd tego ôbrozka. To może wynikać ze "
+"niyspiyranego formatu zbioru. TinEye spiyro ino ôbrazy JPEG, PNG, GIF, "
+"BMP, TIFF i WebP."
+
+#: nashmsearch/engines/tineye.py:48
+msgid ""
+"The image is too simple to find matches. TinEye requires a basic level of"
+" visual detail to successfully identify matches."
+msgstr ""
+"Tyn ôbroz je za mały, żeby znojś coś, co pasuje. TinEye potrzebuje "
+"podstawowego poziōmu wizualnyj akuratności, żeby akuratnie idyntyfikować "
+"pasowne ôbrazy."
+
+#: nashmsearch/engines/tineye.py:53
+msgid "The image could not be downloaded."
+msgstr "Tego ôbrazu niy szło ściōngnōńć."
+
+#: nashmsearch/engines/zlibrary.py:80
+msgid "Language"
+msgstr "Jynzyk"
+
+#: nashmsearch/engines/zlibrary.py:81
+msgid "Book rating"
+msgstr "Ôcyna ksiōnżki"
+
+#: nashmsearch/engines/zlibrary.py:82
+msgid "File quality"
+msgstr "Jakość ôd zbioru"
+
+#: nashmsearch/plugins/ahmia_filter.py:33
+msgid "Ahmia blacklist"
+msgstr ""
+
+#: nashmsearch/plugins/ahmia_filter.py:34
+msgid "Filter out onion results that appear in Ahmia's blacklist."
+msgstr ""
+
+#: nashmsearch/plugins/calculator.py:25
+msgid "Calculator"
+msgstr ""
+
+#: nashmsearch/plugins/calculator.py:26
+msgid "Parses and solves mathematical expressions."
+msgstr ""
+
+#: nashmsearch/plugins/hash_plugin.py:33
+msgid "Hash plugin"
+msgstr "Przidowek hashōw"
+
+#: nashmsearch/plugins/hash_plugin.py:35
+msgid ""
+"Converts strings to different hash digests. Available functions: md5, "
+"sha1, sha224, sha256, sha384, sha512."
+msgstr ""
+
+#: nashmsearch/plugins/hash_plugin.py:63
+msgid "hash digest"
+msgstr "skrōt hash"
+
+#: nashmsearch/plugins/hostnames.py:119
+msgid "Hostnames plugin"
+msgstr "Przidowek hostnames"
+
+#: nashmsearch/plugins/hostnames.py:120
+msgid "Rewrite hostnames and remove or prioritize results based on the hostname"
+msgstr ""
+
+#: nashmsearch/plugins/infinite_scroll.py:25
+msgid "Infinite scroll"
+msgstr "Niyskōńczōne przewijanie"
+
+#: nashmsearch/plugins/infinite_scroll.py:26
+msgid ""
+"Automatically loads the next page when scrolling to bottom of the current"
+" page"
+msgstr ""
+"Autōmatycznie laduj nastympno strōna przi przewijaniu do spodka teroźnyj "
+"strōny"
+
+#: nashmsearch/plugins/oa_doi_rewrite.py:54
+msgid "Open Access DOI rewrite"
+msgstr "Nadpisowanie DOI z ôtwartym dostympym"
+
+#: nashmsearch/plugins/oa_doi_rewrite.py:55
+msgid ""
+"Avoid paywalls by redirecting to open-access versions of publications "
+"when available"
+msgstr ""
+"Unikej płacynio za dostymp bez przekerowowanie do ôtwartych wersyji "
+"publikacyji, kej sōm dostympne"
+
+#: nashmsearch/plugins/self_info.py:37
+msgid "Self Information"
+msgstr "Włosne informacyje"
+
+#: nashmsearch/plugins/self_info.py:39
+msgid ""
+"Displays your IP if the query is \"ip\" and your user agent if the query "
+"is \"user-agent\"."
+msgstr ""
+
+#: nashmsearch/plugins/self_info.py:53
+msgid "Your IP is: "
+msgstr ""
+
+#: nashmsearch/plugins/self_info.py:57
+msgid "Your user-agent is: "
+msgstr ""
+
+#: nashmsearch/plugins/time_zone.py:33
+msgid "Timezones plugin"
+msgstr ""
+
+#: nashmsearch/plugins/time_zone.py:34
+msgid "Display the current time on different time zones."
+msgstr ""
+
+#: nashmsearch/plugins/tor_check.py:41
+msgid "Tor check plugin"
+msgstr "Przidowek sprawdzanio necu Tor"
+
+#: nashmsearch/plugins/tor_check.py:43
+msgid ""
+"This plugin checks if the address of the request is a Tor exit-node, and "
+"informs the user if it is; like check.torproject.org, but from Nashm Search."
+msgstr ""
+"Tyn przidowek sprawdzo, jeźli adresa ôd żōndanio to je wynzoł wyjścio TOR"
+" i informuje używocza, jeźli tak je. To jak check.torproject.org ino ôd "
+"Nashm Search."
+
+#: nashmsearch/plugins/tor_check.py:64
+msgid "Could not download the list of Tor exit-nodes from"
+msgstr ""
+
+#: nashmsearch/plugins/tor_check.py:71
+msgid "You are using Tor and it looks like you have the external IP address"
+msgstr ""
+
+#: nashmsearch/plugins/tor_check.py:75
+msgid "You are not using Tor and you have the external IP address"
+msgstr ""
+
+#: nashmsearch/plugins/tracker_url_remover.py:35
+msgid "Tracker URL remover"
+msgstr "Wymazowanie trackrōw z URL-ōw"
+
+#: nashmsearch/plugins/tracker_url_remover.py:36
+msgid "Remove trackers arguments from the returned URL"
+msgstr "Wymaż argumynta trackrōw ze swrōcōnyj adresy URL"
+
+#: nashmsearch/plugins/unit_converter.py:42
+msgid "Unit converter plugin"
+msgstr ""
+
+#: nashmsearch/plugins/unit_converter.py:43
+msgid "Convert between units"
+msgstr ""
+
+#: nashmsearch/result_types/answer.py:223
+#, python-brace-format
+msgid "{location}: {temperature}, {condition}"
+msgstr "{location}: {temperature}, {condition}"
+
+#: nashmsearch/templates/simple/404.html:4
+msgid "Page not found"
+msgstr "Strōna niy znojdziōno"
+
+#: nashmsearch/templates/simple/404.html:6
+#, python-format
+msgid "Go to %(search_page)s."
+msgstr "Idź do %(search_page)s."
+
+#: nashmsearch/templates/simple/404.html:6
+msgid "search page"
+msgstr "strōny wyszukowanio"
+
+#: nashmsearch/templates/simple/base.html:51
+msgid "Donate"
+msgstr "Spōmōż"
+
+#: nashmsearch/templates/simple/base.html:56 nashmsearch/templates/simple/base.html:58
+#: nashmsearch/templates/simple/preferences.html:152
+msgid "Preferences"
+msgstr "Preferyncyje"
+
+#: nashmsearch/templates/simple/base.html:69
+msgid "Powered by"
+msgstr "Spiyrane ôd"
+
+#: nashmsearch/templates/simple/base.html:69
+msgid "a privacy-respecting, open metasearch engine"
+msgstr "ôtwarto metawyszukowarka, co szanuje prywatność"
+
+#: nashmsearch/templates/simple/base.html:70
+#: nashmsearch/templates/simple/result_templates/packages.html:59
+msgid "Source code"
+msgstr "Kod zdrzōdłowy"
+
+#: nashmsearch/templates/simple/base.html:71
+msgid "Issue tracker"
+msgstr "Dziynnik problymōw"
+
+#: nashmsearch/templates/simple/base.html:72 nashmsearch/templates/simple/stats.html:17
+msgid "Engine stats"
+msgstr "Statystyki wyszukowarki"
+
+#: nashmsearch/templates/simple/base.html:74
+msgid "Public instances"
+msgstr "Publiczne instancyje"
+
+#: nashmsearch/templates/simple/base.html:77
+msgid "Privacy policy"
+msgstr "Polityka prywatności"
+
+#: nashmsearch/templates/simple/base.html:80
+msgid "Contact instance maintainer"
+msgstr "Skōntaktuj sie ze administratorym instancyje"
+
+#: nashmsearch/templates/simple/categories.html:30
+msgid "Click on the magnifier to perform search"
+msgstr "Kliknij na lupa, coby wykōnać wyszukowanie"
+
+#: nashmsearch/templates/simple/macros.html:41
+msgid "Length"
+msgstr "Dugość"
+
+#: nashmsearch/templates/simple/macros.html:42
+#: nashmsearch/templates/simple/result_templates/paper.html:74
+msgid "Views"
+msgstr ""
+
+#: nashmsearch/templates/simple/macros.html:43
+#: nashmsearch/templates/simple/result_templates/file.html:18
+#: nashmsearch/templates/simple/result_templates/images.html:52
+#: nashmsearch/templates/simple/result_templates/paper.html:14
+msgid "Author"
+msgstr "Autōr"
+
+#: nashmsearch/templates/simple/macros.html:51
+msgid "cached"
+msgstr "buforowane"
+
+#: nashmsearch/templates/simple/preferences.html:65
+msgid "No HTTPS"
+msgstr "Brak HTTPS"
+
+#: nashmsearch/templates/simple/elements/engines_msg.html:14
+#: nashmsearch/templates/simple/preferences.html:69
+#: nashmsearch/templates/simple/preferences.html:70
+msgid "View error logs and submit a bug report"
+msgstr "Pokoż dziynniki felerōw i wyślij report ô felerze"
+
+#: nashmsearch/templates/simple/preferences.html:74
+msgid "!bang for this engine"
+msgstr ""
+
+#: nashmsearch/templates/simple/preferences.html:80
+msgid "!bang for its categories"
+msgstr ""
+
+#: nashmsearch/templates/simple/preferences.html:102
+#: nashmsearch/templates/simple/stats.html:63
+msgid "Median"
+msgstr "Mediana"
+
+#: nashmsearch/templates/simple/preferences.html:103
+#: nashmsearch/templates/simple/stats.html:69
+msgid "P80"
+msgstr "P80"
+
+#: nashmsearch/templates/simple/preferences.html:104
+#: nashmsearch/templates/simple/stats.html:75
+msgid "P95"
+msgstr "P95"
+
+#: nashmsearch/templates/simple/preferences.html:134
+msgid "Errors:"
+msgstr "Felery:"
+
+#: nashmsearch/templates/simple/preferences.html:156
+msgid ""
+"This is a preview of the settings used by the 'Search URL' you used to "
+"get here."
+msgstr ""
+
+#: nashmsearch/templates/simple/preferences.html:158
+msgid "Press save to copy these preferences to your browser."
+msgstr ""
+
+#: nashmsearch/templates/simple/preferences.html:159
+msgid "Click here to view your browser preferences instead:"
+msgstr ""
+
+#: nashmsearch/templates/simple/preferences.html:169
+msgid "General"
+msgstr "Ôgōlne"
+
+#: nashmsearch/templates/simple/preferences.html:172
+msgid "Default categories"
+msgstr "Wychodne kategoryje"
+
+#: nashmsearch/templates/simple/preferences.html:200
+msgid "User interface"
+msgstr "Interfejs używocza"
+
+#: nashmsearch/templates/simple/preferences.html:220
+msgid "Privacy"
+msgstr "Prywatność"
+
+#: nashmsearch/templates/simple/preferences.html:235
+#: nashmsearch/templates/simple/result_templates/images.html:63
+msgid "Engines"
+msgstr "Wyszukowarki"
+
+#: nashmsearch/templates/simple/preferences.html:237
+msgid "Currently used search engines"
+msgstr "Teroźnie używane wyszukowarki"
+
+#: nashmsearch/templates/simple/preferences.html:246
+msgid "Special Queries"
+msgstr "Ekstra zapytania"
+
+#: nashmsearch/templates/simple/preferences.html:254
+msgid "Cookies"
+msgstr "Cookies"
+
+#: nashmsearch/templates/simple/results.html:32
+msgid "Info"
+msgstr "Info"
+
+#: nashmsearch/templates/simple/results.html:73
+msgid "Back to top"
+msgstr "Nazod do wiyrchu"
+
+#: nashmsearch/templates/simple/results.html:91
+msgid "Previous page"
+msgstr "Piyrwyjszo strōna"
+
+#: nashmsearch/templates/simple/results.html:109
+msgid "Next page"
+msgstr "Dalszo strōna"
+
+#: nashmsearch/templates/simple/search.html:3
+msgid "Display the front page"
+msgstr "Pokoż przodnio strōna"
+
+#: nashmsearch/templates/simple/search.html:9
+#: nashmsearch/templates/simple/simple_search.html:5
+msgid "Search for..."
+msgstr "Szukej..."
+
+#: nashmsearch/templates/simple/search.html:10
+#: nashmsearch/templates/simple/simple_search.html:6
+msgid "clear"
+msgstr "wysnoż"
+
+#: nashmsearch/templates/simple/search.html:11
+#: nashmsearch/templates/simple/simple_search.html:7
+msgid "search"
+msgstr "szukanie"
+
+#: nashmsearch/templates/simple/stats.html:20
+msgid "There is currently no data available. "
+msgstr "Teroz niy ma dostympnych danych. "
+
+#: nashmsearch/templates/simple/preferences/engines.html:24
+#: nashmsearch/templates/simple/stats.html:24
+msgid "Engine name"
+msgstr "Miano ôd wyszukowarki"
+
+#: nashmsearch/templates/simple/stats.html:25
+msgid "Scores"
+msgstr "Wyniki"
+
+#: nashmsearch/templates/simple/stats.html:26
+msgid "Result count"
+msgstr "Wielość wynikōw"
+
+#: nashmsearch/templates/simple/elements/engines_msg.html:7
+#: nashmsearch/templates/simple/preferences/engines.html:30
+#: nashmsearch/templates/simple/stats.html:27
+msgid "Response time"
+msgstr "Czas ôdpowiedzi"
+
+#: nashmsearch/templates/simple/preferences/engines.html:34
+#: nashmsearch/templates/simple/stats.html:28
+msgid "Reliability"
+msgstr "Wiarogodność"
+
+#: nashmsearch/templates/simple/stats.html:58
+msgid "Total"
+msgstr "Społym"
+
+#: nashmsearch/templates/simple/stats.html:59
+msgid "HTTP"
+msgstr "HTTP"
+
+#: nashmsearch/templates/simple/stats.html:60
+msgid "Processing"
+msgstr "Przetworzanie"
+
+#: nashmsearch/templates/simple/stats.html:98
+msgid "Warnings"
+msgstr "Ôstrzeżynia"
+
+#: nashmsearch/templates/simple/stats.html:98
+msgid "Errors and exceptions"
+msgstr "Felery i wyjōntki"
+
+#: nashmsearch/templates/simple/stats.html:104
+msgid "Exception"
+msgstr "Wyjōntek"
+
+#: nashmsearch/templates/simple/stats.html:106
+msgid "Message"
+msgstr "Kōmunikat"
+
+#: nashmsearch/templates/simple/stats.html:108
+msgid "Percentage"
+msgstr "Procynt"
+
+#: nashmsearch/templates/simple/stats.html:110
+msgid "Parameter"
+msgstr "Parameter"
+
+#: nashmsearch/templates/simple/result_templates/code.html:29
+#: nashmsearch/templates/simple/result_templates/file.html:24
+#: nashmsearch/templates/simple/stats.html:118
+msgid "Filename"
+msgstr "Miano zbioru"
+
+#: nashmsearch/templates/simple/stats.html:119
+msgid "Function"
+msgstr "Funkcyjo"
+
+#: nashmsearch/templates/simple/stats.html:120
+msgid "Code"
+msgstr "Kod"
+
+#: nashmsearch/templates/simple/answer/translations.html:12
+#: nashmsearch/templates/simple/preferences/answerers.html:8
+msgid "Examples"
+msgstr "Przikłady"
+
+#: nashmsearch/templates/simple/answer/translations.html:21
+msgid "Definitions"
+msgstr ""
+
+#: nashmsearch/templates/simple/answer/translations.html:30
+msgid "Synonyms"
+msgstr ""
+
+#: nashmsearch/templates/simple/answer/weather.html:19
+msgid "Feels Like"
+msgstr ""
+
+#: nashmsearch/templates/simple/elements/answers.html:2
+msgid "Answers"
+msgstr "Ôdpowiedzi"
+
+#: nashmsearch/templates/simple/elements/apis.html:3
+msgid "Download results"
+msgstr "Ściōng wyniki"
+
+#: nashmsearch/templates/simple/elements/corrections.html:2
+msgid "Try searching for:"
+msgstr "Sprōbuj wyszukać:"
+
+#: nashmsearch/templates/simple/elements/engines_msg.html:4
+msgid "Messages from the search engines"
+msgstr ""
+
+#: nashmsearch/templates/simple/elements/engines_msg.html:7
+msgid "seconds"
+msgstr ""
+
+#: nashmsearch/templates/simple/elements/search_url.html:3
+msgid "Search URL"
+msgstr "URL wyszukowanio"
+
+#: nashmsearch/templates/simple/elements/search_url.html:4
+#: nashmsearch/templates/simple/preferences/cookies.html:54
+msgid "Copied"
+msgstr ""
+
+#: nashmsearch/templates/simple/elements/search_url.html:4
+#: nashmsearch/templates/simple/preferences/cookies.html:54
+msgid "Copy"
+msgstr ""
+
+#: nashmsearch/templates/simple/elements/suggestions.html:3
+msgid "Suggestions"
+msgstr "Dorady"
+
+#: nashmsearch/templates/simple/filters/languages.html:1
+#: nashmsearch/templates/simple/preferences/language.html:2
+msgid "Search language"
+msgstr "Jynzyk wyszukowanio"
+
+#: nashmsearch/templates/simple/filters/languages.html:4
+#: nashmsearch/templates/simple/preferences/language.html:7
+msgid "Default language"
+msgstr "Wychodny jynzyk"
+
+#: nashmsearch/templates/simple/filters/languages.html:8
+#: nashmsearch/templates/simple/preferences/language.html:11
+msgid "Auto-detect"
+msgstr ""
+
+#: nashmsearch/templates/simple/filters/safesearch.html:1
+#: nashmsearch/templates/simple/filters/safesearch.html:2
+#: nashmsearch/templates/simple/filters/safesearch.html:3
+#: nashmsearch/templates/simple/filters/safesearch.html:4
+#: nashmsearch/templates/simple/preferences/engines.html:26
+#: nashmsearch/templates/simple/preferences/safesearch.html:2
+msgid "SafeSearch"
+msgstr "Bezpieczne szukanie"
+
+#: nashmsearch/templates/simple/filters/safesearch.html:2
+#: nashmsearch/templates/simple/preferences/safesearch.html:7
+msgid "Strict"
+msgstr "Ścisłe"
+
+#: nashmsearch/templates/simple/filters/safesearch.html:3
+#: nashmsearch/templates/simple/preferences/safesearch.html:11
+msgid "Moderate"
+msgstr "Postrzednie"
+
+#: nashmsearch/templates/simple/filters/safesearch.html:4
+#: nashmsearch/templates/simple/preferences/safesearch.html:15
+msgid "None"
+msgstr "Brak"
+
+#: nashmsearch/templates/simple/filters/time_range.html:1
+#: nashmsearch/templates/simple/preferences/engines.html:27
+msgid "Time range"
+msgstr "Zakres czasu"
+
+#: nashmsearch/templates/simple/filters/time_range.html:3
+msgid "Anytime"
+msgstr "Z leda kedy"
+
+#: nashmsearch/templates/simple/filters/time_range.html:6
+msgid "Last day"
+msgstr "Z ôstatnigo dnia"
+
+#: nashmsearch/templates/simple/filters/time_range.html:9
+msgid "Last week"
+msgstr "Z ôstatnigo tydnia"
+
+#: nashmsearch/templates/simple/filters/time_range.html:12
+msgid "Last month"
+msgstr "Z ôstatnigo miesiōnca"
+
+#: nashmsearch/templates/simple/filters/time_range.html:15
+msgid "Last year"
+msgstr "Z ôstatnigo roku"
+
+#: nashmsearch/templates/simple/messages/no_cookies.html:3
+msgid "Information!"
+msgstr "Informacyjo!"
+
+#: nashmsearch/templates/simple/messages/no_cookies.html:4
+msgid "currently, there are no cookies defined."
+msgstr "teroźnie niy ma zdefiniowanych żodnych cookies."
+
+#: nashmsearch/templates/simple/messages/no_results.html:6
+msgid "Sorry!"
+msgstr "Niystety!"
+
+#: nashmsearch/templates/simple/messages/no_results.html:12
+msgid "No results were found. You can try to:"
+msgstr ""
+
+#: nashmsearch/templates/simple/messages/no_results.html:14
+msgid "There are no more results. You can try to:"
+msgstr ""
+
+#: nashmsearch/templates/simple/messages/no_results.html:19
+msgid "Refresh the page."
+msgstr ""
+
+#: nashmsearch/templates/simple/messages/no_results.html:20
+msgid "Search for another query or select another category (above)."
+msgstr ""
+
+#: nashmsearch/templates/simple/messages/no_results.html:21
+msgid "Change the search engine used in the preferences:"
+msgstr ""
+
+#: nashmsearch/templates/simple/messages/no_results.html:22
+msgid "Switch to another instance:"
+msgstr ""
+
+#: nashmsearch/templates/simple/messages/no_results.html:24
+msgid "Search for another query or select another category."
+msgstr ""
+
+#: nashmsearch/templates/simple/messages/no_results.html:25
+msgid "Go back to the previous page using the previous page button."
+msgstr ""
+
+#: nashmsearch/templates/simple/preferences/answerers.html:4
+#: nashmsearch/templates/simple/preferences/engines.html:23
+msgid "Allow"
+msgstr "Zwōl"
+
+#: nashmsearch/templates/simple/preferences/answerers.html:5
+msgid "Keywords (first word in query)"
+msgstr ""
+
+#: nashmsearch/templates/simple/preferences/answerers.html:6
+#: nashmsearch/templates/simple/result_templates/packages.html:7
+msgid "Name"
+msgstr "Miano"
+
+#: nashmsearch/templates/simple/preferences/answerers.html:7
+msgid "Description"
+msgstr "Ôpis"
+
+#: nashmsearch/templates/simple/preferences/answerers.html:13
+msgid "This is the list of Nashm Search's instant answering modules."
+msgstr "To je wykoz modułōw wartkij ôdpowiedzi we Nashm Search."
+
+#: nashmsearch/templates/simple/preferences/answerers.html:29
+msgid "This is the list of plugins."
+msgstr "To je wykoz przidowkōw."
+
+#: nashmsearch/templates/simple/preferences/autocomplete.html:2
+msgid "Autocomplete"
+msgstr "Autodopołnianie"
+
+#: nashmsearch/templates/simple/preferences/autocomplete.html:15
+msgid "Show possible queries as you type"
+msgstr ""
+
+#: nashmsearch/templates/simple/preferences/center_alignment.html:2
+msgid "Center Alignment"
+msgstr "Wypostrzodkowanie"
+
+#: nashmsearch/templates/simple/preferences/center_alignment.html:14
+msgid "Display results in the center of the page (Oscar layout)."
+msgstr "Pokoż wyniki we postrzodku strōny (ukłod Oscar)."
+
+#: nashmsearch/templates/simple/preferences/cookies.html:2
+msgid ""
+"This is the list of cookies and their values Nashm Search is storing on your "
+"computer."
+msgstr ""
+"To je wykoz cookies i jejich werty, co Nashm Search zapisuje na twojim "
+"kōmputrze."
+
+#: nashmsearch/templates/simple/preferences/cookies.html:3
+msgid "With this list, you can assess the transparency of Nashm Search."
+msgstr ""
+
+#: nashmsearch/templates/simple/preferences/cookies.html:9
+msgid "Cookie name"
+msgstr "Miano ôd cookie"
+
+#: nashmsearch/templates/simple/preferences/cookies.html:10
+msgid "Value"
+msgstr "Wert"
+
+#: nashmsearch/templates/simple/preferences/cookies.html:23
+msgid "Search URL of the currently saved preferences"
+msgstr "Wyszukej adresy URL aktualnie spamiyntanych preferyncyji"
+
+#: nashmsearch/templates/simple/preferences/cookies.html:32
+msgid ""
+"Note: specifying custom settings in the search URL can reduce privacy by "
+"leaking data to the clicked result sites."
+msgstr ""
+"Pozōr: ôkryślanie sztalōnkōw niysztandardowych w adresie URL wyszukowanio"
+" może zmyńszyć prywatność bez przenoszynie danych do klikniyntych strōn z"
+" wynikōw."
+
+#: nashmsearch/templates/simple/preferences/cookies.html:35
+msgid "URL to restore your preferences in another browser"
+msgstr "URL to prziwrōcynio twojich sztalōnkōw na inkszyj przeglōndarce"
+
+#: nashmsearch/templates/simple/preferences/cookies.html:43
+msgid ""
+"A URL containing your preferences. This URL can be used to restore your "
+"settings on a different device."
+msgstr ""
+
+#: nashmsearch/templates/simple/preferences/cookies.html:46
+msgid "Copy preferences hash"
+msgstr ""
+
+#: nashmsearch/templates/simple/preferences/cookies.html:57
+msgid "Insert copied preferences hash (without URL) to restore"
+msgstr ""
+
+#: nashmsearch/templates/simple/preferences/cookies.html:59
+msgid "Preferences hash"
+msgstr ""
+
+#: nashmsearch/templates/simple/preferences/doi_resolver.html:1
+msgid "Digital Object Identifier (DOI)"
+msgstr ""
+
+#: nashmsearch/templates/simple/preferences/doi_resolver.html:6
+msgid "Open Access DOI resolver"
+msgstr "Podsystym DOI z ôtwartym dostympym"
+
+#: nashmsearch/templates/simple/preferences/doi_resolver.html:18
+msgid "Select service used by DOI rewrite"
+msgstr ""
+
+#: nashmsearch/templates/simple/preferences/engines.html:9
+msgid ""
+"This tab does not exist in the user interface, but you can search with "
+"these engines via !bangs."
+msgstr ""
+
+#: nashmsearch/templates/simple/preferences/engines.html:15
+msgid "Enable all"
+msgstr ""
+
+#: nashmsearch/templates/simple/preferences/engines.html:16
+msgid "Disable all"
+msgstr ""
+
+#: nashmsearch/templates/simple/preferences/engines.html:25
+msgid "!bang"
+msgstr ""
+
+#: nashmsearch/templates/simple/preferences/engines.html:28
+msgid "Weight"
+msgstr ""
+
+#: nashmsearch/templates/simple/preferences/engines.html:32
+msgid "Max time"
+msgstr "Maks. czas"
+
+#: nashmsearch/templates/simple/preferences/favicon.html:2
+msgid "Favicon Resolver"
+msgstr ""
+
+#: nashmsearch/templates/simple/preferences/favicon.html:15
+msgid "Display favicons near search results"
+msgstr ""
+
+#: nashmsearch/templates/simple/preferences/footer.html:2
+msgid ""
+"These settings are stored in your cookies. This allows us not to store "
+"this data about you."
+msgstr ""
+"Te sztalōnki sōm trzimane we zbiorach cookies, tōż mogymy niy trzimać "
+"tych danych ô ciebie."
+
+#: nashmsearch/templates/simple/preferences/footer.html:3
+msgid "These cookies serve your sole convenience; we don't use them to track you."
+msgstr ""
+"Te zbiory cookies sużōm ino twojimu kōmfortowi, niy używōmy ich do "
+"śledzynio cie."
+
+#: nashmsearch/templates/simple/preferences/footer.html:6
+msgid "Save"
+msgstr "Spamiyntej"
+
+#: nashmsearch/templates/simple/preferences/footer.html:9
+msgid "Reset defaults"
+msgstr "Prziwrōć wychodne"
+
+#: nashmsearch/templates/simple/preferences/footer.html:13
+msgid "Back"
+msgstr "Nazod"
+
+#: nashmsearch/templates/simple/preferences/hotkeys.html:2
+msgid "Hotkeys"
+msgstr ""
+
+#: nashmsearch/templates/simple/preferences/hotkeys.html:13
+msgid "Vim-like"
+msgstr ""
+
+#: nashmsearch/templates/simple/preferences/hotkeys.html:18
+msgid ""
+"Navigate search results with hotkeys (JavaScript required). Press \"h\" "
+"key on main or result page to get help."
+msgstr ""
+
+#: nashmsearch/templates/simple/preferences/image_proxy.html:2
+msgid "Image proxy"
+msgstr "Proxy ôbrazōw"
+
+#: nashmsearch/templates/simple/preferences/image_proxy.html:14
+msgid "Proxy image results through Nashm Search"
+msgstr "Przesyłanie wynikōw ôbrazōw bez proxy Nashm Search"
+
+#: nashmsearch/templates/simple/preferences/language.html:24
+msgid "What language do you prefer for search?"
+msgstr "W jakim jynzyku wolisz wyszukować?"
+
+#: nashmsearch/templates/simple/preferences/language.html:25
+msgid "Choose Auto-detect to let Nashm Search detect the language of your query."
+msgstr ""
+
+#: nashmsearch/templates/simple/preferences/method.html:2
+msgid "HTTP Method"
+msgstr "Metoda HTTP"
+
+#: nashmsearch/templates/simple/preferences/method.html:14
+msgid "Change how forms are submitted"
+msgstr ""
+
+#: nashmsearch/templates/simple/preferences/query_in_title.html:2
+msgid "Query in the page's title"
+msgstr "Zapytanie we tytule ôd strōny"
+
+#: nashmsearch/templates/simple/preferences/query_in_title.html:14
+msgid ""
+"When enabled, the result page's title contains your query. Your browser "
+"can record this title"
+msgstr ""
+"Jak włōnczōne, to twoje zapytanie je we tytule ôd strōny wynikōw. Twoja "
+"przeglōndarka może spamiyntać tyn tytuł"
+
+#: nashmsearch/templates/simple/preferences/results_on_new_tab.html:2
+msgid "Results in new tabs"
+msgstr ""
+
+#: nashmsearch/templates/simple/preferences/results_on_new_tab.html:14
+msgid "Open result links in new browser tabs"
+msgstr ""
+
+#: nashmsearch/templates/simple/preferences/safesearch.html:20
+msgid "Filter content"
+msgstr "Filtruj treści"
+
+#: nashmsearch/templates/simple/preferences/search_on_category_select.html:2
+msgid "Search on category select"
+msgstr "Szukej po ôbraniu kategoryje"
+
+#: nashmsearch/templates/simple/preferences/search_on_category_select.html:14
+msgid ""
+"Perform a search immediately if a category is selected. Disable to select"
+" multiple categories"
+msgstr ""
+"Wykōnej wyszukowanie zaroz po ôbraniu kategoryje. Zastow, coby ôbrać "
+"wiyncyj kategoryji"
+
+#: nashmsearch/templates/simple/preferences/theme.html:2
+msgid "Theme"
+msgstr "Tymat"
+
+#: nashmsearch/templates/simple/preferences/theme.html:14
+msgid "Change the layout of Nashm Search"
+msgstr ""
+
+#: nashmsearch/templates/simple/preferences/theme.html:19
+msgid "Theme style"
+msgstr "Styl ôd tymatu"
+
+#: nashmsearch/templates/simple/preferences/theme.html:31
+msgid "Choose auto to follow your browser settings"
+msgstr "Wybier autōmatyczny, żeby sie szaltrowoł podug sztalōnkōw przeglōndarki"
+
+#: nashmsearch/templates/simple/preferences/tokens.html:2
+msgid "Engine tokens"
+msgstr "Tokyny ôd motora"
+
+#: nashmsearch/templates/simple/preferences/tokens.html:9
+msgid "Access tokens for private engines"
+msgstr "Tokyny dostympu do prywatnych motorōw"
+
+#: nashmsearch/templates/simple/preferences/ui_locale.html:2
+msgid "Interface language"
+msgstr "Jynzyk interfejsu"
+
+#: nashmsearch/templates/simple/preferences/ui_locale.html:14
+msgid "Change the language of the layout"
+msgstr "Zmiyń jynzyk układu"
+
+#: nashmsearch/templates/simple/preferences/urlformatting.html:2
+msgid "URL formatting"
+msgstr ""
+
+#: nashmsearch/templates/simple/preferences/urlformatting.html:8
+msgid "Pretty"
+msgstr ""
+
+#: nashmsearch/templates/simple/preferences/urlformatting.html:13
+msgid "Full"
+msgstr ""
+
+#: nashmsearch/templates/simple/preferences/urlformatting.html:18
+msgid "Host"
+msgstr ""
+
+#: nashmsearch/templates/simple/preferences/urlformatting.html:23
+msgid "Change result URL formatting"
+msgstr ""
+
+#: nashmsearch/templates/simple/result_templates/code.html:13
+msgid "Repository"
+msgstr ""
+
+#: nashmsearch/templates/simple/result_templates/default.html:6
+#: nashmsearch/templates/simple/result_templates/file.html:53
+#: nashmsearch/templates/simple/result_templates/file.html:56
+msgid "show media"
+msgstr "pokoż media"
+
+#: nashmsearch/templates/simple/result_templates/default.html:6
+#: nashmsearch/templates/simple/result_templates/file.html:54
+msgid "hide media"
+msgstr "skryj mydia"
+
+#: nashmsearch/templates/simple/result_templates/default.html:14
+#: nashmsearch/templates/simple/result_templates/videos.html:14
+msgid "This site did not provide any description."
+msgstr "Ta strōna niy podała żodnego ôpisu."
+
+#: nashmsearch/templates/simple/result_templates/file.html:30
+#: nashmsearch/templates/simple/result_templates/images.html:61
+#: nashmsearch/templates/simple/result_templates/torrent.html:18
+msgid "Filesize"
+msgstr "Miara zbioru"
+
+#: nashmsearch/templates/simple/result_templates/file.html:36
+msgid "Date"
+msgstr ""
+
+#: nashmsearch/templates/simple/result_templates/file.html:42
+#: nashmsearch/templates/simple/result_templates/paper.html:44
+msgid "Type"
+msgstr "Typ"
+
+#: nashmsearch/templates/simple/result_templates/file.html:67
+msgid "Download"
+msgstr ""
+
+#: nashmsearch/templates/simple/result_templates/images.html:53
+msgid "Resolution"
+msgstr ""
+
+#: nashmsearch/templates/simple/result_templates/images.html:55
+msgid "Image formats"
+msgstr ""
+
+#: nashmsearch/templates/simple/result_templates/images.html:56
+msgid "original format"
+msgstr ""
+
+#: nashmsearch/templates/simple/result_templates/images.html:64
+msgid "View source"
+msgstr "Pokoż zdrzōdło"
+
+#: nashmsearch/templates/simple/result_templates/map.html:12
+msgid "address"
+msgstr "adresa"
+
+#: nashmsearch/templates/simple/result_templates/map.html:43
+msgid "show map"
+msgstr "pokoż karta"
+
+#: nashmsearch/templates/simple/result_templates/map.html:43
+msgid "hide map"
+msgstr "skryj karta"
+
+#: nashmsearch/templates/simple/result_templates/packages.html:12
+msgid "Version"
+msgstr ""
+
+#: nashmsearch/templates/simple/result_templates/packages.html:18
+msgid "Maintainer"
+msgstr ""
+
+#: nashmsearch/templates/simple/result_templates/packages.html:24
+msgid "Updated at"
+msgstr ""
+
+#: nashmsearch/templates/simple/result_templates/packages.html:30
+#: nashmsearch/templates/simple/result_templates/paper.html:50
+msgid "Tags"
+msgstr "Etykety"
+
+#: nashmsearch/templates/simple/result_templates/packages.html:36
+msgid "Popularity"
+msgstr ""
+
+#: nashmsearch/templates/simple/result_templates/packages.html:42
+msgid "License"
+msgstr ""
+
+#: nashmsearch/templates/simple/result_templates/packages.html:52
+msgid "Project"
+msgstr ""
+
+#: nashmsearch/templates/simple/result_templates/packages.html:55
+msgid "Project homepage"
+msgstr ""
+
+#: nashmsearch/templates/simple/result_templates/paper.html:8
+msgid "Published date"
+msgstr "Data publikacyje"
+
+#: nashmsearch/templates/simple/result_templates/paper.html:20
+msgid "Journal"
+msgstr "Cajtōng"
+
+#: nashmsearch/templates/simple/result_templates/paper.html:32
+msgid "Editor"
+msgstr "Redachtōr"
+
+#: nashmsearch/templates/simple/result_templates/paper.html:38
+msgid "Publisher"
+msgstr "Wydowca"
+
+#: nashmsearch/templates/simple/result_templates/paper.html:56
+msgid "DOI"
+msgstr "DOI"
+
+#: nashmsearch/templates/simple/result_templates/paper.html:62
+msgid "ISSN"
+msgstr "ISSN"
+
+#: nashmsearch/templates/simple/result_templates/paper.html:68
+msgid "ISBN"
+msgstr "ISBN"
+
+#: nashmsearch/templates/simple/result_templates/paper.html:91
+msgid "PDF"
+msgstr "PDF"
+
+#: nashmsearch/templates/simple/result_templates/paper.html:92
+msgid "HTML"
+msgstr "HTML"
+
+#: nashmsearch/templates/simple/result_templates/torrent.html:7
+msgid "magnet link"
+msgstr "link magnet"
+
+#: nashmsearch/templates/simple/result_templates/torrent.html:8
+msgid "torrent file"
+msgstr "zbiōr torrent"
+
+#: nashmsearch/templates/simple/result_templates/torrent.html:13
+msgid "Seeder"
+msgstr "Wysyłocz"
+
+#: nashmsearch/templates/simple/result_templates/torrent.html:14
+msgid "Leecher"
+msgstr "Ściōngocz"
+
+#: nashmsearch/templates/simple/result_templates/torrent.html:19
+msgid "Number of Files"
+msgstr "Wielość zbiorōw"
+
+#: nashmsearch/templates/simple/result_templates/videos.html:6
+msgid "show video"
+msgstr "pokoż wideo"
+
+#: nashmsearch/templates/simple/result_templates/videos.html:6
+msgid "hide video"
+msgstr "skryj wideo"
+
+#~ msgid "Center Alignment"
+#~ msgstr ""
+
+#~ msgid "Displays results in the center of the page (Oscar layout)."
+#~ msgstr "Pokoż wyniki we postrzodku strōny (ukłod Oscar)."
+
+#~ msgid "preferences"
+#~ msgstr "preferyncyje"
+
+#~ msgid "Scores per result"
+#~ msgstr "Wyniki na rezultat"
+
+#~ msgid "a privacy-respecting, hackable metasearch engine"
+#~ msgstr "hakowalno metawyszukowarka, co szanuje prywatność"
+
+#~ msgid "No abstract is available for this publication."
+#~ msgstr "Skrōcynie niy ma dostympne dlo tyj publikacyje."
+
+#~ msgid "Self Informations"
+#~ msgstr "Informacyje ô siebie"
+
+#~ msgid ""
+#~ "Change how forms are submited, <a "
+#~ "href=\"http://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol#Request_methods\""
+#~ " rel=\"external\">learn more about request "
+#~ "methods</a>"
+#~ msgstr ""
+#~ "Zmiyń metoda przesyłanio formularōw, <a "
+#~ "href=\"http://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol#Request_methods\""
+#~ " rel=\"external\">przewiydz sie wiyncyj ô "
+#~ "metodach HTTP</a>"
+
+#~ msgid ""
+#~ "This plugin checks if the address "
+#~ "of the request is a TOR exit "
+#~ "node, and informs the user if it"
+#~ " is, like check.torproject.org but from "
+#~ "nashmsearch."
+#~ msgstr ""
+#~ "Tyn przidowek sprawdzo, jeźli adresa ôd"
+#~ " żōndanio to je wynzoł wyjścio TOR"
+#~ " i informuje używocza, jeźli tak je."
+#~ " To jak check.torproject.org ino ôd "
+#~ "nashmsearch."
+
+#~ msgid ""
+#~ "The TOR exit node list "
+#~ "(https://check.torproject.org/exit-addresses) is "
+#~ "unreachable."
+#~ msgstr ""
+#~ "Wykoz wynzłōw wyjścio TOR "
+#~ "(https://check.torproject.org/exit-addresses) niy "
+#~ "ôdpowiado."
+
+#~ msgid "You are using TOR. Your IP address seems to be: {ip_address}."
+#~ msgstr "Używosz TOR. Twoja adresa IP wyglōndo na: {ip_address}."
+
+#~ msgid "You are not using TOR. Your IP address seems to be: {ip_address}."
+#~ msgstr "Niy używosz TOR. Twoja adresa IP wyglōndo na: {ip_address}."
+
+#~ msgid ""
+#~ "The could not download the list of"
+#~ " Tor exit-nodes from "
+#~ "https://check.torproject.org/exit-addresses."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "You are using Tor. It looks like"
+#~ " you have this external IP address:"
+#~ " {ip_address}."
+#~ msgstr ""
+
+#~ msgid "You are not using Tor. You have this external IP address: {ip_address}."
+#~ msgstr ""
+
+#~ msgid "Autodetect search language"
+#~ msgstr "Autowykrywanie jynzyka wyszukowanio"
+
+#~ msgid "Automatically detect the query search language and switch to it."
+#~ msgstr "Autōmatycznie wykrywo jynzyk zapytanio i szaltruje na niego."
+
+#~ msgid "others"
+#~ msgstr "inksze"
+
+#~ msgid ""
+#~ "This tab does not show up for "
+#~ "search results, but you can search "
+#~ "the engines listed here via bangs."
+#~ msgstr ""
+#~ "Wyszukowarki z tyj zokłodki niy "
+#~ "pokazujōm sie we wynikach wyszukowanio, "
+#~ "ale możesz ich używać bez bangs."
+
+#~ msgid "Shortcut"
+#~ msgstr "Skrōt"
+
+#~ msgid "!bang"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "This tab dues not exists in the"
+#~ " user interface, but you can search"
+#~ " in these engines by its !bangs."
+#~ msgstr ""
+
+#~ msgid "Engines cannot retrieve results."
+#~ msgstr "Wyszukowarki niy mogōm pobrać wynikōw."
+
+#~ msgid "Please, try again later or find another Nashm Search instance."
+#~ msgstr "Sprōbuj zaś niyskorzij abo znojdź inkszo instancyjo Nashm Search."
+
+#~ msgid ""
+#~ "Redirect to open-access versions of "
+#~ "publications when available (plugin required)"
+#~ msgstr ""
+#~ "Przekeruj do ôtwartych wersyji publikacyji,"
+#~ " kej sōm dostympne (potrzebne rozszyrzynie)"
+
+#~ msgid "Bang"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Change how forms are submitted, <a "
+#~ "href=\"http://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol#Request_methods\""
+#~ " rel=\"external\">learn more about request "
+#~ "methods</a>"
+#~ msgstr ""
+#~ "Zmiyń to, jak sōm wysyłane formulary,"
+#~ " <a "
+#~ "href=\"http://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol#Request_methods\""
+#~ " rel=\"external\">przewiydz sie wiyncyj ô "
+#~ "metodach żōndań</a>"
+
+#~ msgid "On"
+#~ msgstr "Włōnczōny"
+
+#~ msgid "Off"
+#~ msgstr "Zastawiōne"
+
+#~ msgid "Enabled"
+#~ msgstr "Włōnczōne"
+
+#~ msgid "Disabled"
+#~ msgstr "Zastawiōne"
+
+#~ msgid ""
+#~ "Perform search immediately if a category"
+#~ " selected. Disable to select multiple "
+#~ "categories. (JavaScript required)"
+#~ msgstr ""
+#~ "Wykōnej wyszukowanie zaroz po ôbraniu "
+#~ "kategoryje. Zastow, coby ôbrać wiyncyj "
+#~ "kategoryji. (Potrzebny Javascript)"
+
+#~ msgid "Vim-like hotkeys"
+#~ msgstr "Skrōty jak we Vinie"
+
+#~ msgid ""
+#~ "Navigate search results with Vim-like"
+#~ " hotkeys (JavaScript required). Press \"h\""
+#~ " key on main or result page to"
+#~ " get help."
+#~ msgstr ""
+#~ "Ruszej sie po wynikach wyszukowanio ze"
+#~ " skrōtami jak we Vimie (potrzebny "
+#~ "Javascript). Naciś knefel „h” na strōnie"
+#~ " głōwnyj abo wynikōw, coby dostać "
+#~ "pōmoc."
+
+#~ msgid ""
+#~ "we didn't find any results. Please "
+#~ "use another query or search in "
+#~ "more categories."
+#~ msgstr ""
+#~ "niy szło znojś wynikōw. Użyj inkszego"
+#~ " zapytanio abo poszukej tyż we "
+#~ "inkszych kategoryjach."
+
+#~ msgid "Rewrite result hostnames or remove results based on the hostname"
+#~ msgstr ""
+#~ "Przerōb miana ôd hostōw we wynikach "
+#~ "abo ôdciep wyniki na podstawie miana "
+#~ "ôd hosta"
+
+#~ msgid "Bytes"
+#~ msgstr "Bajty"
+
+#~ msgid "kiB"
+#~ msgstr "kiB"
+
+#~ msgid "MiB"
+#~ msgstr "MiB"
+
+#~ msgid "GiB"
+#~ msgstr "GiB"
+
+#~ msgid "TiB"
+#~ msgstr "TiB"
+
+#~ msgid "Hostname replace"
+#~ msgstr "Zastōmpiynie miana ôd hosta"
+
+#~ msgid "Error!"
+#~ msgstr "Feler!"
+
+#~ msgid "Engines cannot retrieve results"
+#~ msgstr "Wyszukowarki niy mogōm pobrać wynikōw"
+
+#~ msgid "Start submiting a new issue on GitHub"
+#~ msgstr "Zacznij ôtwiyrać nowy problym na GitHubie"
+
+#~ msgid "dummy"
+#~ msgstr ""
+
+#~ msgid "Random value generator"
+#~ msgstr "Gyneratōr losowych wert"
+
+#~ msgid "Statistics functions"
+#~ msgstr "Funkcyje statystyczne"
+
+#~ msgid "Compute {functions} of the arguments"
+#~ msgstr "Porachuj {functions} ôd argumyntōw"
+
+#~ msgid "Get directions"
+#~ msgstr "Znojdź skazōwki"
+
+#~ msgid ""
+#~ "Displays your IP if the query is"
+#~ " \"ip\" and your user agent if "
+#~ "the query contains \"user agent\"."
+#~ msgstr ""
+#~ "Pokazuje twoja adresa IP, jeźli "
+#~ "zapytanie to „ip”, i twojigo agynta "
+#~ "używocza, jeźli zapytanie zawiyro „user "
+#~ "agent”."
+
+#~ msgid ""
+#~ "Could not download the list of Tor"
+#~ " exit-nodes from: https://check.torproject.org"
+#~ "/exit-addresses"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "You are using Tor and it looks "
+#~ "like you have this external IP "
+#~ "address: {ip_address}"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "You are not using Tor and you "
+#~ "have this external IP address: "
+#~ "{ip_address}"
+#~ msgstr ""
+
+#~ msgid "Keywords"
+#~ msgstr "Słowa kluczowe"
+
+#~ msgid "/"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Specifying custom settings in the "
+#~ "preferences URL can be used to "
+#~ "sync preferences across devices."
+#~ msgstr ""
+#~ "Skazowanie włosnych parametrōw we adresie "
+#~ "sztalōnkōw może być używane do "
+#~ "synchrōnizowanio sztalōnkōw miyndzy maszinami."
+
+#~ msgid "proxied"
+#~ msgstr "ze proxy"
+
+#~ msgid ""
+#~ "This tab does not exists in the"
+#~ " user interface, but you can search"
+#~ " in these engines by its !bangs."
+#~ msgstr ""
+
+#~ msgid "Results on new tabs"
+#~ msgstr "Wyniki na nowych kartach"
+
+#~ msgid "Open result links on new browser tabs"
+#~ msgstr "Ôtwōrz linki wynikōw we nowych kartach przeglōndarki"
+
+#~ msgid "Find stuff as you type"
+#~ msgstr "Szukej w czasie pisanio"
+
+#~ msgid "Converts strings to different hash digests."
+#~ msgstr "Kōnwertuje frazy na rozmajte skrōty hash."
+
+#~ msgid ""
+#~ "Rewrite hostnames, remove results or "
+#~ "prioritize them based on the hostname"
+#~ msgstr ""
+
+#~ msgid "With that list, you can assess Nashm Search transparency."
+#~ msgstr "Ze pōmocōm tego wykazu możesz ôcynić przejzdrzistość Nashm Search."
+
+#~ msgid ""
+#~ "These settings are stored in your "
+#~ "cookies, this allows us not to "
+#~ "store this data about you."
+#~ msgstr ""
+#~ "Te sztalōnki sōm trzimane we zbiorach"
+#~ " cookies, tōż mogymy niy trzimać tych"
+#~ " danych ô ciebie."
+
+#~ msgid ""
+#~ "These cookies serve your sole "
+#~ "convenience, we don't use these cookies"
+#~ " to track you."
+#~ msgstr ""
+#~ "Te zbiory cookies sużōm ino twojimu "
+#~ "kōmfortowi, niy używōmy ich do śledzynio"
+#~ " cie."
+
+#~ msgid "Proxying image results through Nashm Search"
+#~ msgstr "Przesyłanie wynikōw ôbrazōw bez proxy Nashm Search"
+
+#~ msgid "Automatically load next page when scrolling to bottom of current page"
+#~ msgstr ""
+#~ "Autōmatycznie laduj nastympno strōna przi "
+#~ "przewijaniu do spodka teroźnyj strōny"
+
+#~ msgid ""
+#~ "Perform search immediately if a category"
+#~ " selected. Disable to select multiple "
+#~ "categories"
+#~ msgstr ""
+
+#~ msgid "Change Nashm Search layout"
+#~ msgstr "Zmiyń ukłod ôd Nashm Search"
+
+#~ msgid "repo"
+#~ msgstr "repozytoryja"
+
+#~ msgid "Basic Calculator"
+#~ msgstr ""
+
+#~ msgid "Calculate mathematical expressions via the search bar"
+#~ msgstr "Rachuj matymatyczne wyrazy we posku szukanio"
+
+#~ msgid ""
+#~ "Automatically load the next page when"
+#~ " scrolling to the bottom of the "
+#~ "current page"
+#~ msgstr ""
+
+#~ msgid "Failed checker test(s): "
+#~ msgstr "Niypodarzōne testy weryfikacyjne: "
+
+#~ msgid "Checker"
+#~ msgstr "Weryfikacyjo"
+
+#~ msgid "Failed test"
+#~ msgstr "Niypodarzōny test"
+
+#~ msgid "Comment(s)"
+#~ msgstr "Kōmyntorz(e)"
+
+#~ msgid "Start submitting a new issue on GitHub"
+#~ msgstr "Zacznij ôtwiyrać nowy problym na GitHubie"
+
+#~ msgid "Please check for existing bugs about this engine on GitHub"
+#~ msgstr "Sprawdź teroźne felery ôd tego motoru na GitHubie"
+
+#~ msgid "I confirm there is no existing bug about the issue I encounter"
+#~ msgstr ""
+#~ "Potwiyrdzōm, że niy ma teroźnego feleru,"
+#~ " co by sie tykoł mojigo problymu"
+
+#~ msgid "If this is a public instance, please specify the URL in the bug report"
+#~ msgstr "Jeźli to je publiczno instancyjo, to podej URL we reporcie ô felerze"
+
+#~ msgid "Submit a new issue on Github including the above information"
+#~ msgstr "Wyślij nowe zgłoszynie problymu na Github ze informacyjōm wyżyj"
+
+#~ msgid "Supports selected language"
+#~ msgstr "Spiyro ôbrany jynzyk"
+
+#~ msgid "Number of results"
+#~ msgstr "Liczba wynikōw"
+
+#~ msgid "Format"
+#~ msgstr "Format"
+
+#~ msgid "Engine"
+#~ msgstr "Motōr"
+

@@ -1,0 +1,6 @@
+*
+
+!container/*.template.*
+!container/entrypoint.sh
+!nashmsearch/**
+!requirements*.txt

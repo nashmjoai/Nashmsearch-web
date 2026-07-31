@@ -1,0 +1,2441 @@
+# Greek (Greece) translations for .
+# Copyright (C) 2020 ORGANIZATION
+# This file is distributed under the same license as the  project.
+#
+# Translators:
+# xinomilo <dimitris@stinpriza.org>, 2017-2018
+# xinomilo <dimitris@stinpriza.org>, 2015
+# Markus Heiser <markus.heiser@darmarit.de>, 2022, 2023.
+# Constantine Giannopoulos <K.Giannopoulos@acg.edu>, 2022.
+# Alexandre Flament <alex@al-f.net>, 2022.
+# return42 <markus.heiser@darmarit.de>, 2023.
+# KDesp73 <kdesp2003@gmail.com>, 2023.
+# RaptaG <george-raptis@tutamail.com>, 2023.
+# return42 <return42@users.noreply.translate.codeberg.org>, 2024, 2025.
+# notlmutsaers <notlmutsaers@users.noreply.translate.codeberg.org>, 2024,
+# 2025.
+# silukyo <silukyo@users.noreply.translate.codeberg.org>, 2024, 2025.
+# Anonymous <anonymous@users.noreply.translate.codeberg.org>, 2025.
+# RaptaG <raptag@users.noreply.translate.codeberg.org>, 2025.
+# KDesp73 <kdesp73@users.noreply.translate.codeberg.org>, 2025.
+# return42 <return42@noreply.codeberg.org>, 2025, 2026.
+# sakistzimas <sakistzimas@noreply.codeberg.org>, 2025.
+# gkalathas <gkalathas@noreply.codeberg.org>, 2025.
+msgid ""
+msgstr ""
+"Project-Id-Version:  nashmsearch\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2026-07-15 15:45+0000\n"
+"PO-Revision-Date: 2026-06-17 20:19+0000\n"
+"Last-Translator: return42 <return42@noreply.codeberg.org>\n"
+"Language: el_GR\n"
+"Language-Team: Greek "
+"<https://translate.codeberg.org/projects/nashmsearch/nashmsearch/el/>\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#. CONSTANT_NAMES['NO_SUBGROUPING']
+#: nashmsearch/nashmsearch.msg
+msgid "without further subgrouping"
+msgstr "χωρίς περαιτέρω ομαδοποίηση"
+
+#. CONSTANT_NAMES['DEFAULT_CATEGORY']
+#: nashmsearch/nashmsearch.msg
+msgid "other"
+msgstr "λοιπά"
+
+#. CATEGORY_NAMES['FILES']
+#: nashmsearch/nashmsearch.msg
+msgid "files"
+msgstr "αρχεία"
+
+#. CATEGORY_NAMES['GENERAL']
+#: nashmsearch/nashmsearch.msg
+msgid "general"
+msgstr "γενικά"
+
+#. CATEGORY_NAMES['MUSIC']
+#: nashmsearch/nashmsearch.msg
+msgid "music"
+msgstr "μουσική"
+
+#. CATEGORY_NAMES['SOCIAL_MEDIA']
+#: nashmsearch/nashmsearch.msg
+msgid "social media"
+msgstr "κοινωνικά δίκτυα"
+
+#. CATEGORY_NAMES['IMAGES']
+#: nashmsearch/nashmsearch.msg
+msgid "images"
+msgstr "εικόνες"
+
+#. CATEGORY_NAMES['VIDEOS']
+#: nashmsearch/nashmsearch.msg
+msgid "videos"
+msgstr "Βίντεο"
+
+#. CATEGORY_NAMES['RADIO']
+#: nashmsearch/engines/radio_browser.py:160 nashmsearch/nashmsearch.msg
+msgid "radio"
+msgstr "ράδιο"
+
+#. CATEGORY_NAMES['TV']
+#: nashmsearch/nashmsearch.msg
+msgid "tv"
+msgstr "Τηλεόραση"
+
+#. CATEGORY_NAMES['IT']
+#: nashmsearch/nashmsearch.msg
+msgid "it"
+msgstr "Πληροφορική"
+
+#. CATEGORY_NAMES['NEWS']
+#: nashmsearch/nashmsearch.msg
+msgid "news"
+msgstr "νέα"
+
+#. CATEGORY_NAMES['MAP']
+#: nashmsearch/nashmsearch.msg
+msgid "map"
+msgstr "χάρτης"
+
+#. CATEGORY_NAMES['ONIONS']
+#: nashmsearch/nashmsearch.msg
+msgid "onions"
+msgstr "Σελίδες .onion (tor)"
+
+#. CATEGORY_NAMES['SCIENCE']
+#: nashmsearch/nashmsearch.msg
+msgid "science"
+msgstr "επιστήμη"
+
+#. CATEGORY_GROUPS['APPS']
+#: nashmsearch/nashmsearch.msg
+msgid "apps"
+msgstr "Εφαρμογές"
+
+#. CATEGORY_GROUPS['DICTIONARIES']
+#: nashmsearch/nashmsearch.msg
+msgid "dictionaries"
+msgstr "λεξικά"
+
+#. CATEGORY_GROUPS['LYRICS']
+#: nashmsearch/nashmsearch.msg
+msgid "lyrics"
+msgstr "Στίχοι"
+
+#. CATEGORY_GROUPS['PACKAGES']
+#: nashmsearch/nashmsearch.msg
+msgid "packages"
+msgstr "πακέτα"
+
+#. CATEGORY_GROUPS['Q_A']
+#: nashmsearch/nashmsearch.msg
+msgid "q&a"
+msgstr "ερωταπαντήσεις"
+
+#. CATEGORY_GROUPS['REPOS']
+#: nashmsearch/nashmsearch.msg
+msgid "repos"
+msgstr "αποθετήρια"
+
+#. CATEGORY_GROUPS['SOFTWARE_WIKIS']
+#: nashmsearch/nashmsearch.msg
+msgid "software wikis"
+msgstr "Wiki λογισμικού"
+
+#. CATEGORY_GROUPS['WEB']
+#: nashmsearch/nashmsearch.msg
+msgid "web"
+msgstr "Ιστός"
+
+#. CATEGORY_GROUPS['SCIENTIFIC PUBLICATIONS']
+#: nashmsearch/nashmsearch.msg
+msgid "scientific publications"
+msgstr "Επιστημονικά δημοσιεύματα"
+
+#. STYLE_NAMES['AUTO']
+#: nashmsearch/nashmsearch.msg
+msgid "auto"
+msgstr "Αυτόματα"
+
+#. STYLE_NAMES['LIGHT']
+#: nashmsearch/nashmsearch.msg
+msgid "light"
+msgstr "φωτεινό"
+
+#. STYLE_NAMES['DARK']
+#: nashmsearch/nashmsearch.msg
+msgid "dark"
+msgstr "σκοτεινό"
+
+#. STYLE_NAMES['BLACK']
+#: nashmsearch/nashmsearch.msg
+msgid "black"
+msgstr "μαύρο"
+
+#. BRAND_CUSTOM_LINKS['UPTIME']
+#: nashmsearch/nashmsearch.msg
+msgid "Uptime"
+msgstr "χρόνο λειτουργίας"
+
+#. BRAND_CUSTOM_LINKS['ABOUT']
+#: nashmsearch/nashmsearch.msg nashmsearch/templates/simple/base.html:47
+msgid "About"
+msgstr "Σχετικά με το Nashm Search"
+
+#. WEATHER_TERMS['AVERAGE TEMP.']
+#: nashmsearch/nashmsearch.msg
+msgid "Average temp."
+msgstr "Μέση θερμοκρασία."
+
+#. WEATHER_TERMS['CLOUD COVER']
+#: nashmsearch/nashmsearch.msg
+msgid "Cloud cover"
+msgstr "Νεφοκάλυψη"
+
+#. WEATHER_TERMS['CONDITION']
+#: nashmsearch/nashmsearch.msg
+msgid "Condition"
+msgstr "Κατάσταση"
+
+#. WEATHER_TERMS['CURRENT CONDITION']
+#: nashmsearch/nashmsearch.msg
+msgid "Current condition"
+msgstr "Τωρινή κατάσταση"
+
+#. WEATHER_TERMS['EVENING']
+#: nashmsearch/nashmsearch.msg
+msgid "Evening"
+msgstr "Βράδυ"
+
+#. WEATHER_TERMS['FEELS LIKE']
+#: nashmsearch/nashmsearch.msg
+msgid "Feels like"
+msgstr "Αίσθηση"
+
+#. WEATHER_TERMS['HUMIDITY']
+#: nashmsearch/nashmsearch.msg nashmsearch/templates/simple/answer/weather.html:29
+msgid "Humidity"
+msgstr "Υγρασία"
+
+#. WEATHER_TERMS['MAX TEMP.']
+#: nashmsearch/nashmsearch.msg
+msgid "Max temp."
+msgstr "Μέγιστη θερμοκρασία."
+
+#. WEATHER_TERMS['MIN TEMP.']
+#: nashmsearch/nashmsearch.msg
+msgid "Min temp."
+msgstr "Ελάχιστη Θερμοκρασία"
+
+#. WEATHER_TERMS['MORNING']
+#: nashmsearch/nashmsearch.msg
+msgid "Morning"
+msgstr "Πρωί"
+
+#. WEATHER_TERMS['NIGHT']
+#: nashmsearch/nashmsearch.msg
+msgid "Night"
+msgstr "Βράδι"
+
+#. WEATHER_TERMS['NOON']
+#: nashmsearch/nashmsearch.msg
+msgid "Noon"
+msgstr "Μεσημέρι"
+
+#. WEATHER_TERMS['PRESSURE']
+#: nashmsearch/nashmsearch.msg nashmsearch/templates/simple/answer/weather.html:25
+msgid "Pressure"
+msgstr "Πίεση"
+
+#. WEATHER_TERMS['SUNRISE']
+#: nashmsearch/nashmsearch.msg
+msgid "Sunrise"
+msgstr "Ανατολή ηλίου"
+
+#. WEATHER_TERMS['SUNSET']
+#: nashmsearch/nashmsearch.msg
+msgid "Sunset"
+msgstr "Η δυση του ηλιου"
+
+#. WEATHER_TERMS['TEMPERATURE']
+#: nashmsearch/nashmsearch.msg nashmsearch/templates/simple/answer/weather.html:17
+msgid "Temperature"
+msgstr "Θερμοκρασία"
+
+#. WEATHER_TERMS['UV INDEX']
+#: nashmsearch/nashmsearch.msg
+msgid "UV index"
+msgstr "Δείκτης UV"
+
+#. WEATHER_TERMS['VISIBILITY']
+#: nashmsearch/nashmsearch.msg
+msgid "Visibility"
+msgstr "Ορατότητα"
+
+#. WEATHER_TERMS['WIND']
+#: nashmsearch/nashmsearch.msg nashmsearch/templates/simple/answer/weather.html:23
+msgid "Wind"
+msgstr "Ανεμος"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Clear sky"
+msgstr "Καθαρός Ουρανός"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Partly cloudy"
+msgstr "Μερική Συννεφιά"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Cloudy"
+msgstr "Συννεφιασμένος"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Fair"
+msgstr "Δίκαιος"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Fog"
+msgstr "Ομίχλη"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Light rain and thunder"
+msgstr "ψιλή βροχή με κεραυνούς"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Light rain showers and thunder"
+msgstr "Ελαφριές βροχές και καταιγίδες"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Light rain showers"
+msgstr "Ασθενείς βροχές"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Light rain"
+msgstr "Ελαφριά βροχή"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Rain and thunder"
+msgstr "Βροχές και καταιγίδες"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Rain showers and thunder"
+msgstr "Βροχές και καταιγίδες"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Rain showers"
+msgstr "Μπόρες βροχής"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Rain"
+msgstr "Βροχή"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Heavy rain and thunder"
+msgstr "Ισχυρές βροχές και καταιγίδες"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Heavy rain showers and thunder"
+msgstr "Ισχυρές βροχοπτώσεις και καταιγίδες"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Heavy rain showers"
+msgstr "Ισχυρές βροχοπτώσεις"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Heavy rain"
+msgstr "Δυνατή βροχή"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Light sleet and thunder"
+msgstr "Ελαφρύ χιονόνερο και βροντές"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Light sleet showers and thunder"
+msgstr "Ελαφρύ χιονόνερο και καταιγίδες"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Light sleet showers"
+msgstr "Ελαφρύ χιονόνερο"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Light sleet"
+msgstr "Ελαφρύ χιονόνερο"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Sleet and thunder"
+msgstr "Χιονόνερο και βροντές"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Sleet showers and thunder"
+msgstr "Χιονόνερο και βροντές"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Sleet showers"
+msgstr "Χιονόνερο"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Sleet"
+msgstr "Χιονόνερο"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Heavy sleet and thunder"
+msgstr "Ισχυρό χιονόνερο και βροντές"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Heavy sleet showers and thunder"
+msgstr "Έντονες χαλαζοπτώσεις και καταιγίδα"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Heavy sleet showers"
+msgstr "Ισχυρές χιονόνερες"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Heavy sleet"
+msgstr "Ισχυρό χιονόνερο"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Light snow and thunder"
+msgstr "Ασθενής χιονόπτωση και βροντές"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Light snow showers and thunder"
+msgstr "Ασθενείς χιονοπτώσεις με συνοδεία βροντών"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Light snow showers"
+msgstr "Ασθενείς χιονοπτώσεις"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Light snow"
+msgstr "Ψιλό Χιόνι"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Snow and thunder"
+msgstr "Χιόνι και βροντές"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Snow showers and thunder"
+msgstr "χιονοπτώσεις και βροντές"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Snow showers"
+msgstr "χιονοπτώσεις"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Snow"
+msgstr "Χιόνι"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Heavy snow and thunder"
+msgstr "Ισχυρές χιονοπτώσεις και βροντές"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Heavy snow showers and thunder"
+msgstr "Ισχυρές χιονοπτώσεις και βροντές"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Heavy snow showers"
+msgstr "Ισχυρές χιονοπτώσεις"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Heavy snow"
+msgstr "Πυκνό χιόνι"
+
+#. SOCIAL_MEDIA_TERMS['SUBSCRIBERS']
+#: nashmsearch/engines/lemmy.py:85 nashmsearch/nashmsearch.msg
+msgid "subscribers"
+msgstr "συνδρομητές"
+
+#. SOCIAL_MEDIA_TERMS['POSTS']
+#: nashmsearch/engines/lemmy.py:86 nashmsearch/nashmsearch.msg
+msgid "posts"
+msgstr "αναρτήσεις"
+
+#. SOCIAL_MEDIA_TERMS['ACTIVE USERS']
+#: nashmsearch/engines/lemmy.py:87 nashmsearch/nashmsearch.msg
+msgid "active users"
+msgstr "ενεργούς χρήστες"
+
+#. SOCIAL_MEDIA_TERMS['COMMENTS']
+#: nashmsearch/engines/discourse.py:157 nashmsearch/engines/hackernews.py:83
+#: nashmsearch/engines/lemmy.py:130 nashmsearch/nashmsearch.msg
+msgid "comments"
+msgstr "σχόλια"
+
+#. SOCIAL_MEDIA_TERMS['USER']
+#: nashmsearch/engines/lemmy.py:129 nashmsearch/engines/lemmy.py:164 nashmsearch/nashmsearch.msg
+msgid "user"
+msgstr "χρήστης"
+
+#. SOCIAL_MEDIA_TERMS['COMMUNITY']
+#: nashmsearch/engines/lemmy.py:131 nashmsearch/engines/lemmy.py:165 nashmsearch/nashmsearch.msg
+msgid "community"
+msgstr "κοινότητα"
+
+#. SOCIAL_MEDIA_TERMS['POINTS']
+#: nashmsearch/engines/hackernews.py:83 nashmsearch/nashmsearch.msg
+msgid "points"
+msgstr "σημεία"
+
+#. SOCIAL_MEDIA_TERMS['TITLE']
+#: nashmsearch/nashmsearch.msg
+msgid "title"
+msgstr "τίτλος"
+
+#. SOCIAL_MEDIA_TERMS['AUTHOR']
+#: nashmsearch/engines/hackernews.py:86 nashmsearch/nashmsearch.msg
+msgid "author"
+msgstr "συγγραφέας"
+
+#. SOCIAL_MEDIA_TERMS['THREAD OPEN']
+#: nashmsearch/engines/discourse.py:149 nashmsearch/nashmsearch.msg
+msgid "open"
+msgstr "Άνοιξε"
+
+#. SOCIAL_MEDIA_TERMS['THREAD CLOSED']
+#: nashmsearch/engines/discourse.py:149 nashmsearch/nashmsearch.msg
+msgid "closed"
+msgstr "κλειστό"
+
+#. SOCIAL_MEDIA_TERMS['THREAD ANSWERED']
+#: nashmsearch/engines/discourse.py:160 nashmsearch/nashmsearch.msg
+msgid "answered"
+msgstr "απάντησε"
+
+#: nashmsearch/webapp.py:326
+msgid "No item found"
+msgstr "Δεν βρέθηκαν αντικείμενα"
+
+#: nashmsearch/engines/qwant.py:286
+#: nashmsearch/templates/simple/result_templates/images.html:62 nashmsearch/webapp.py:328
+msgid "Source"
+msgstr "Πηγή"
+
+#: nashmsearch/webapp.py:330
+msgid "Error loading the next page"
+msgstr "Σφάλμα φόρτωσης της επόμενης σελίδας"
+
+#: nashmsearch/webapp.py:478 nashmsearch/webapp.py:876
+msgid "Invalid settings, please edit your preferences"
+msgstr "Μη έγκυρες ρυθμίσεις, παρακαλούμε ελέγξτε τις προτιμήσεις σας"
+
+#: nashmsearch/webapp.py:494
+msgid "Invalid settings"
+msgstr "Μη έγκυρες ρυθμίσεις"
+
+#: nashmsearch/webapp.py:570 nashmsearch/webapp.py:660
+msgid "search error"
+msgstr "σφάλμα αναζήτησης"
+
+#: nashmsearch/webutils.py:36
+msgid "timeout"
+msgstr "Λήξη χρόνου"
+
+#: nashmsearch/webutils.py:37
+msgid "parsing error"
+msgstr "σφάλμα ανάλυσης"
+
+#: nashmsearch/webutils.py:38
+msgid "HTTP protocol error"
+msgstr "Σφάλμα πρωτοκόλλου HTTP"
+
+#: nashmsearch/webutils.py:39
+msgid "network error"
+msgstr "Σφάλμα δικτύου"
+
+#: nashmsearch/webutils.py:40
+msgid "SSL error: certificate validation has failed"
+msgstr "Σφάλμα SSL: η επικύρωση του πιστοποιητικού απέτυχε"
+
+#: nashmsearch/webutils.py:42
+msgid "unexpected crash"
+msgstr "Απροσδόκητο σφάλμα"
+
+#: nashmsearch/webutils.py:49
+msgid "HTTP error"
+msgstr "Σφάλμα HTTP"
+
+#: nashmsearch/webutils.py:50
+msgid "HTTP connection error"
+msgstr "Σφάλμα σύνδεσης HTTP"
+
+#: nashmsearch/webutils.py:56
+msgid "proxy error"
+msgstr "Σφάλμα διακομιστή μεσολάβησης"
+
+#: nashmsearch/webutils.py:57
+msgid "CAPTCHA"
+msgstr "CAPTCHA"
+
+#: nashmsearch/webutils.py:58
+msgid "too many requests"
+msgstr "υπέρβαση ορίου αιτημάτων"
+
+#: nashmsearch/webutils.py:59
+msgid "access denied"
+msgstr "Άρνηση πρόσβασης"
+
+#: nashmsearch/webutils.py:60
+msgid "server API error"
+msgstr "Σφάλμα API διακομιστή"
+
+#: nashmsearch/webutils.py:79
+msgid "Suspended"
+msgstr "Σε αναστολή"
+
+#: nashmsearch/webutils.py:307
+#, python-brace-format
+msgid "{minutes} minute(s) ago"
+msgstr "{minutes} λεπτά πριν"
+
+#: nashmsearch/webutils.py:308
+#, python-brace-format
+msgid "{hours} hour(s), {minutes} minute(s) ago"
+msgstr "{hours} ώρα(-ες), {minutes} λεπτό(-ά) πριν"
+
+#: nashmsearch/answerers/random.py:68
+msgid "Generate different random values"
+msgstr "Δημιουργία διαφορετικών τυχαίων τιμών"
+
+#: nashmsearch/answerers/statistics.py:37
+#, python-brace-format
+msgid "Compute {func} of the arguments"
+msgstr "Υπολογίστε τη {func} των ορισμάτων"
+
+#: nashmsearch/engines/boardreader.py:108
+#, python-brace-format
+msgid "Posted by {author}"
+msgstr "Δημοσιεύτηκε απο {author}"
+
+#: nashmsearch/engines/openstreetmap.py:155
+msgid "Show route in map .."
+msgstr "Εμφάνιση διαδρομής στον χάρτη .."
+
+#: nashmsearch/engines/pdbe.py:96
+#, python-brace-format
+msgid "{title} (OBSOLETE)"
+msgstr "{title} (ΠΑΡΩΧΗΜΕΝΟΣ)"
+
+#: nashmsearch/engines/pdbe.py:103
+msgid "This entry has been superseded by"
+msgstr "Αυτή η καταχώριση έχει αντικατασταθεί από"
+
+#: nashmsearch/engines/qwant.py:288
+msgid "Channel"
+msgstr "Κανάλι"
+
+#: nashmsearch/engines/radio_browser.py:162
+msgid "bitrate"
+msgstr "ρυθμός μετάδοσης"
+
+#: nashmsearch/engines/radio_browser.py:163
+msgid "votes"
+msgstr "ψήφους"
+
+#: nashmsearch/engines/radio_browser.py:164
+msgid "clicks"
+msgstr "κλικ"
+
+#: nashmsearch/engines/semantic_scholar.py:141
+#, python-brace-format
+msgid ""
+"{numCitations} citations from the year {firstCitationVelocityYear} to "
+"{lastCitationVelocityYear}"
+msgstr ""
+"{numCitations} αναφορές απο τα έτη {firstCitationVelocityYear} εώς "
+"{lastCitationVelocityYear}"
+
+#: nashmsearch/engines/tineye.py:42
+msgid ""
+"Could not read that image url. This may be due to an unsupported file "
+"format. TinEye only supports images that are JPEG, PNG, GIF, BMP, TIFF or"
+" WebP."
+msgstr ""
+"Αποτυχία ανάγνωσης του συνδέσμου της εικόνας. Αυτό μπορεί να οφείλεται σε"
+" μη υποστηριζόμενη μορφή αρχείου. Το TinEye υποστηρίζει μόνο εικόνες που "
+"είναι JPEG, PNG, GIF, BMP, TIFF ή WebP."
+
+#: nashmsearch/engines/tineye.py:48
+msgid ""
+"The image is too simple to find matches. TinEye requires a basic level of"
+" visual detail to successfully identify matches."
+msgstr ""
+"Η εικόνα είναι πολύ απλή για να βρεθούν αντιστοιχίες. Το TinEye απαιτεί "
+"ένα στοιχειώδης επίπεδο λεπτομέρειας για τον επιτυχή εντοπισμό "
+"αντιστοιχιών."
+
+#: nashmsearch/engines/tineye.py:53
+msgid "The image could not be downloaded."
+msgstr "Αποτυχία μεταφόρτωσης εικόνας."
+
+#: nashmsearch/engines/zlibrary.py:80
+msgid "Language"
+msgstr "Γλώσσα"
+
+#: nashmsearch/engines/zlibrary.py:81
+msgid "Book rating"
+msgstr "Βαθμολογία βιβλίου"
+
+#: nashmsearch/engines/zlibrary.py:82
+msgid "File quality"
+msgstr "Ποιότητα αρχείου"
+
+#: nashmsearch/plugins/ahmia_filter.py:33
+msgid "Ahmia blacklist"
+msgstr "Η μαύρη λίστα της Ahmia"
+
+#: nashmsearch/plugins/ahmia_filter.py:34
+msgid "Filter out onion results that appear in Ahmia's blacklist."
+msgstr ""
+"Φιλτράρισμα των αποτελεσμάτων onion που εμφανίζονται στη μάυρη λίστα της "
+"Ahmia."
+
+#: nashmsearch/plugins/calculator.py:25
+msgid "Calculator"
+msgstr "Αριθμομηχανή"
+
+#: nashmsearch/plugins/calculator.py:26
+msgid "Parses and solves mathematical expressions."
+msgstr "Κάνει συντακτική ανάλυση και λύνει μαθηματικές εκφράσεις"
+
+#: nashmsearch/plugins/hash_plugin.py:33
+msgid "Hash plugin"
+msgstr "Hash plugin"
+
+#: nashmsearch/plugins/hash_plugin.py:35
+msgid ""
+"Converts strings to different hash digests. Available functions: md5, "
+"sha1, sha224, sha256, sha384, sha512."
+msgstr ""
+"Μετατρέπει συμβολοσειρές σε διαφορετικά hash digests. Διαθέσιμες "
+"συναρτήσεις: md5, sha1, sha224, sha256, sha384, sha512."
+
+#: nashmsearch/plugins/hash_plugin.py:63
+msgid "hash digest"
+msgstr "συνάρτηση κατατεμαχισμού"
+
+#: nashmsearch/plugins/hostnames.py:119
+msgid "Hostnames plugin"
+msgstr "Προσθήκη ονομάτων κεντρικού υπολογιστή"
+
+#: nashmsearch/plugins/hostnames.py:120
+msgid "Rewrite hostnames and remove or prioritize results based on the hostname"
+msgstr ""
+"Ξαναγράψτε τα ονόματα κεντρικών υπολογιστών και καταργήστε ή ιεραρχήστε "
+"τα αποτελέσματα με βάση το όνομα κεντρικού υπολογιστή"
+
+#: nashmsearch/plugins/infinite_scroll.py:25
+msgid "Infinite scroll"
+msgstr "Άπειρη κύλιση"
+
+#: nashmsearch/plugins/infinite_scroll.py:26
+msgid ""
+"Automatically loads the next page when scrolling to bottom of the current"
+" page"
+msgstr ""
+"Αυτόματη φόρτωση της επόμενης σελίδας κατά την κύλιση στο κάτω μέρος της "
+"τρέχουσας σελίδας"
+
+#: nashmsearch/plugins/oa_doi_rewrite.py:54
+msgid "Open Access DOI rewrite"
+msgstr "Ανοίξτε την επανεγγραφή DOI της Access"
+
+#: nashmsearch/plugins/oa_doi_rewrite.py:55
+msgid ""
+"Avoid paywalls by redirecting to open-access versions of publications "
+"when available"
+msgstr ""
+"Αποφυγή τοίχων πληρωμής με ανακατεύθυνση σε ανοικτές εκδόσεις των "
+"δημοσιεύσεων όταν είναι διαθέσιμες"
+
+#: nashmsearch/plugins/self_info.py:37
+msgid "Self Information"
+msgstr "Αυτοπληροφορίες"
+
+#: nashmsearch/plugins/self_info.py:39
+msgid ""
+"Displays your IP if the query is \"ip\" and your user agent if the query "
+"is \"user-agent\"."
+msgstr ""
+"Εμφανίζει την IP σας εάν το ερώτημα είναι \"ip\" και τον παράγοντα χρήστη"
+" σας εάν το ερώτημα είναι \"user-agent\"."
+
+#: nashmsearch/plugins/self_info.py:53
+msgid "Your IP is: "
+msgstr "Η IP σας είναι: "
+
+#: nashmsearch/plugins/self_info.py:57
+msgid "Your user-agent is: "
+msgstr "Ο χρήστης-πράκτοράς σας είναι: "
+
+#: nashmsearch/plugins/time_zone.py:33
+msgid "Timezones plugin"
+msgstr ""
+
+#: nashmsearch/plugins/time_zone.py:34
+msgid "Display the current time on different time zones."
+msgstr ""
+
+#: nashmsearch/plugins/tor_check.py:41
+msgid "Tor check plugin"
+msgstr "Πρόσθετο ελέγχου Tor"
+
+#: nashmsearch/plugins/tor_check.py:43
+msgid ""
+"This plugin checks if the address of the request is a Tor exit-node, and "
+"informs the user if it is; like check.torproject.org, but from Nashm Search."
+msgstr ""
+"Αυτό το πρόσθετο ελέγχει εάν η διεύθυνση του χρήστη είναι διεύθυνση "
+"εξόδου του δικτύου Tor και ενημερώνει τον χρήστη εάν είναι έτσι. Όπως στο"
+" check.torproject.org, αλλά από το Nashm Search."
+
+#: nashmsearch/plugins/tor_check.py:64
+msgid "Could not download the list of Tor exit-nodes from"
+msgstr "Δεν ήταν δυνατή η λήψη της λίστας των κόμβων εξόδου Tor από"
+
+#: nashmsearch/plugins/tor_check.py:71
+msgid "You are using Tor and it looks like you have the external IP address"
+msgstr "Χρησιμοποιείτε Tor και φαίνεται ότι έχετε την εξωτερική διεύθυνση IP"
+
+#: nashmsearch/plugins/tor_check.py:75
+msgid "You are not using Tor and you have the external IP address"
+msgstr "Δεν χρησιμοποιείτε Tor και έχετε την εξωτερική διεύθυνση IP"
+
+#: nashmsearch/plugins/tracker_url_remover.py:35
+msgid "Tracker URL remover"
+msgstr "Αφαίρεση ιχνηλατών από συνδέσμους"
+
+#: nashmsearch/plugins/tracker_url_remover.py:36
+msgid "Remove trackers arguments from the returned URL"
+msgstr "Αφαίρεση ιχνηλατών από τους επιστρεφόμενους συνδέσμους"
+
+#: nashmsearch/plugins/unit_converter.py:42
+msgid "Unit converter plugin"
+msgstr "Πρόσθετο μετατροπέας μονάδων"
+
+#: nashmsearch/plugins/unit_converter.py:43
+msgid "Convert between units"
+msgstr "Μετατροπή μεταξύ μονάδων"
+
+#: nashmsearch/result_types/answer.py:223
+#, python-brace-format
+msgid "{location}: {temperature}, {condition}"
+msgstr "{location}: {temperature}, {condition}"
+
+#: nashmsearch/templates/simple/404.html:4
+msgid "Page not found"
+msgstr "Η σελίδα δεν βρέθηκε"
+
+#: nashmsearch/templates/simple/404.html:6
+#, python-format
+msgid "Go to %(search_page)s."
+msgstr "Μετάβαση στο %(search_page)s."
+
+#: nashmsearch/templates/simple/404.html:6
+msgid "search page"
+msgstr "σελίδα αναζήτησης"
+
+#: nashmsearch/templates/simple/base.html:51
+msgid "Donate"
+msgstr "Κάνε δωρεά"
+
+#: nashmsearch/templates/simple/base.html:56 nashmsearch/templates/simple/base.html:58
+#: nashmsearch/templates/simple/preferences.html:152
+msgid "Preferences"
+msgstr "Προτιμήσεις"
+
+#: nashmsearch/templates/simple/base.html:69
+msgid "Powered by"
+msgstr "Με την υποστήριξη του"
+
+#: nashmsearch/templates/simple/base.html:69
+msgid "a privacy-respecting, open metasearch engine"
+msgstr "μια ανοικτή μηχανή μετα-αναζήτησης που σέβεται την ιδιωτικότητα"
+
+#: nashmsearch/templates/simple/base.html:70
+#: nashmsearch/templates/simple/result_templates/packages.html:59
+msgid "Source code"
+msgstr "Πηγαίος κώδικας"
+
+#: nashmsearch/templates/simple/base.html:71
+msgid "Issue tracker"
+msgstr "Παρακολούθηση ζητημάτων"
+
+#: nashmsearch/templates/simple/base.html:72 nashmsearch/templates/simple/stats.html:17
+msgid "Engine stats"
+msgstr "Στατιστικά μηχανής"
+
+#: nashmsearch/templates/simple/base.html:74
+msgid "Public instances"
+msgstr "Δημόσιες εκφάνσεις"
+
+#: nashmsearch/templates/simple/base.html:77
+msgid "Privacy policy"
+msgstr "Πολιτική απορρήτου"
+
+#: nashmsearch/templates/simple/base.html:80
+msgid "Contact instance maintainer"
+msgstr "Επικοινωνήστε με τον συντηρητή αυτής της σελίδας"
+
+#: nashmsearch/templates/simple/categories.html:30
+msgid "Click on the magnifier to perform search"
+msgstr "Κάντε κλικ στο μεγεθυντικό φακό για να πραγματοποιήσετε αναζήτηση"
+
+#: nashmsearch/templates/simple/macros.html:41
+msgid "Length"
+msgstr "Μήκος"
+
+#: nashmsearch/templates/simple/macros.html:42
+#: nashmsearch/templates/simple/result_templates/paper.html:74
+msgid "Views"
+msgstr "Προβολές"
+
+#: nashmsearch/templates/simple/macros.html:43
+#: nashmsearch/templates/simple/result_templates/file.html:18
+#: nashmsearch/templates/simple/result_templates/images.html:52
+#: nashmsearch/templates/simple/result_templates/paper.html:14
+msgid "Author"
+msgstr "Συγγραφέας"
+
+#: nashmsearch/templates/simple/macros.html:51
+msgid "cached"
+msgstr "προσωρινά αποθηκευμένο"
+
+#: nashmsearch/templates/simple/preferences.html:65
+msgid "No HTTPS"
+msgstr "Όχι HTTPS"
+
+#: nashmsearch/templates/simple/elements/engines_msg.html:14
+#: nashmsearch/templates/simple/preferences.html:69
+#: nashmsearch/templates/simple/preferences.html:70
+msgid "View error logs and submit a bug report"
+msgstr "Προβολή αρχείων καταγραφής σφαλμάτων και υποβολή αναφοράς σφάλματος"
+
+#: nashmsearch/templates/simple/preferences.html:74
+msgid "!bang for this engine"
+msgstr "!bang γι' αυτή τη μαχανή αναζήτησης"
+
+#: nashmsearch/templates/simple/preferences.html:80
+msgid "!bang for its categories"
+msgstr "!bang για τις κατηγορίες της"
+
+#: nashmsearch/templates/simple/preferences.html:102
+#: nashmsearch/templates/simple/stats.html:63
+msgid "Median"
+msgstr "Διάμεσος"
+
+#: nashmsearch/templates/simple/preferences.html:103
+#: nashmsearch/templates/simple/stats.html:69
+msgid "P80"
+msgstr "P80"
+
+#: nashmsearch/templates/simple/preferences.html:104
+#: nashmsearch/templates/simple/stats.html:75
+msgid "P95"
+msgstr "P95"
+
+#: nashmsearch/templates/simple/preferences.html:134
+msgid "Errors:"
+msgstr "Σφάλματα:"
+
+#: nashmsearch/templates/simple/preferences.html:156
+msgid ""
+"This is a preview of the settings used by the 'Search URL' you used to "
+"get here."
+msgstr ""
+
+#: nashmsearch/templates/simple/preferences.html:158
+msgid "Press save to copy these preferences to your browser."
+msgstr ""
+
+#: nashmsearch/templates/simple/preferences.html:159
+msgid "Click here to view your browser preferences instead:"
+msgstr ""
+
+#: nashmsearch/templates/simple/preferences.html:169
+msgid "General"
+msgstr "Γενικά"
+
+#: nashmsearch/templates/simple/preferences.html:172
+msgid "Default categories"
+msgstr "Προεπιλεγμένες κατηγορίες"
+
+#: nashmsearch/templates/simple/preferences.html:200
+msgid "User interface"
+msgstr "Διεπαφή χρήστη"
+
+#: nashmsearch/templates/simple/preferences.html:220
+msgid "Privacy"
+msgstr "Ιδιωτικότητα"
+
+#: nashmsearch/templates/simple/preferences.html:235
+#: nashmsearch/templates/simple/result_templates/images.html:63
+msgid "Engines"
+msgstr "Μηχανές"
+
+#: nashmsearch/templates/simple/preferences.html:237
+msgid "Currently used search engines"
+msgstr "Μηχανές αναζήτησης που χρησιμοποιούνται"
+
+#: nashmsearch/templates/simple/preferences.html:246
+msgid "Special Queries"
+msgstr "Ειδικά Ερωτήματα"
+
+#: nashmsearch/templates/simple/preferences.html:254
+msgid "Cookies"
+msgstr "Cookies"
+
+#: nashmsearch/templates/simple/results.html:32
+msgid "Info"
+msgstr "Πληροφορίες"
+
+#: nashmsearch/templates/simple/results.html:73
+msgid "Back to top"
+msgstr "Επιστροφή στην κορυφή"
+
+#: nashmsearch/templates/simple/results.html:91
+msgid "Previous page"
+msgstr "Προηγούμενη σελίδα"
+
+#: nashmsearch/templates/simple/results.html:109
+msgid "Next page"
+msgstr "Επόμενη σελίδα"
+
+#: nashmsearch/templates/simple/search.html:3
+msgid "Display the front page"
+msgstr "Εμφάνιση της αρχικής σελίδας"
+
+#: nashmsearch/templates/simple/search.html:9
+#: nashmsearch/templates/simple/simple_search.html:5
+msgid "Search for..."
+msgstr "Αναζήτηση για..."
+
+#: nashmsearch/templates/simple/search.html:10
+#: nashmsearch/templates/simple/simple_search.html:6
+msgid "clear"
+msgstr "καθαρισμός"
+
+#: nashmsearch/templates/simple/search.html:11
+#: nashmsearch/templates/simple/simple_search.html:7
+msgid "search"
+msgstr "αναζήτηση"
+
+#: nashmsearch/templates/simple/stats.html:20
+msgid "There is currently no data available. "
+msgstr "Δεν υπάρχουν διαθέσιμα δεδομένα. "
+
+#: nashmsearch/templates/simple/preferences/engines.html:24
+#: nashmsearch/templates/simple/stats.html:24
+msgid "Engine name"
+msgstr "Όνομα μηχανής"
+
+#: nashmsearch/templates/simple/stats.html:25
+msgid "Scores"
+msgstr "Βαθμολογίες"
+
+#: nashmsearch/templates/simple/stats.html:26
+msgid "Result count"
+msgstr "Αριθμός αποτελεσμάτων"
+
+#: nashmsearch/templates/simple/elements/engines_msg.html:7
+#: nashmsearch/templates/simple/preferences/engines.html:30
+#: nashmsearch/templates/simple/stats.html:27
+msgid "Response time"
+msgstr "Χρόνος απόκρισης"
+
+#: nashmsearch/templates/simple/preferences/engines.html:34
+#: nashmsearch/templates/simple/stats.html:28
+msgid "Reliability"
+msgstr "Αξιοπιστία"
+
+#: nashmsearch/templates/simple/stats.html:58
+msgid "Total"
+msgstr "Σύνολο"
+
+#: nashmsearch/templates/simple/stats.html:59
+msgid "HTTP"
+msgstr "HTTP"
+
+#: nashmsearch/templates/simple/stats.html:60
+msgid "Processing"
+msgstr "Επεξεργασία"
+
+#: nashmsearch/templates/simple/stats.html:98
+msgid "Warnings"
+msgstr "Προειδοποιήσεις"
+
+#: nashmsearch/templates/simple/stats.html:98
+msgid "Errors and exceptions"
+msgstr "Σφάλματα και εξαιρέσεις"
+
+#: nashmsearch/templates/simple/stats.html:104
+msgid "Exception"
+msgstr "Εξαίρεση"
+
+#: nashmsearch/templates/simple/stats.html:106
+msgid "Message"
+msgstr "Μήνυμα"
+
+#: nashmsearch/templates/simple/stats.html:108
+msgid "Percentage"
+msgstr "Ποσοστό"
+
+#: nashmsearch/templates/simple/stats.html:110
+msgid "Parameter"
+msgstr "Παράμετρος"
+
+#: nashmsearch/templates/simple/result_templates/code.html:29
+#: nashmsearch/templates/simple/result_templates/file.html:24
+#: nashmsearch/templates/simple/stats.html:118
+msgid "Filename"
+msgstr "Όνομα αρχείου"
+
+#: nashmsearch/templates/simple/stats.html:119
+msgid "Function"
+msgstr "Συνάρτηση"
+
+#: nashmsearch/templates/simple/stats.html:120
+msgid "Code"
+msgstr "Κώδικας"
+
+#: nashmsearch/templates/simple/answer/translations.html:12
+#: nashmsearch/templates/simple/preferences/answerers.html:8
+msgid "Examples"
+msgstr "Παραδείγματα"
+
+#: nashmsearch/templates/simple/answer/translations.html:21
+msgid "Definitions"
+msgstr "Ορισμοί"
+
+#: nashmsearch/templates/simple/answer/translations.html:30
+msgid "Synonyms"
+msgstr "Συνώνυμα"
+
+#: nashmsearch/templates/simple/answer/weather.html:19
+msgid "Feels Like"
+msgstr "Αίσθηση σαν"
+
+#: nashmsearch/templates/simple/elements/answers.html:2
+msgid "Answers"
+msgstr "Απαντήσεις"
+
+#: nashmsearch/templates/simple/elements/apis.html:3
+msgid "Download results"
+msgstr "Λήψη αποτελεσμάτων"
+
+#: nashmsearch/templates/simple/elements/corrections.html:2
+msgid "Try searching for:"
+msgstr "Δοκιμάστε αναζήτηση για:"
+
+#: nashmsearch/templates/simple/elements/engines_msg.html:4
+msgid "Messages from the search engines"
+msgstr "Μηνύματα από μηχανές αναζήτησης"
+
+#: nashmsearch/templates/simple/elements/engines_msg.html:7
+msgid "seconds"
+msgstr "s"
+
+#: nashmsearch/templates/simple/elements/search_url.html:3
+msgid "Search URL"
+msgstr "Σύνδεσμος αναζήτησης"
+
+#: nashmsearch/templates/simple/elements/search_url.html:4
+#: nashmsearch/templates/simple/preferences/cookies.html:54
+msgid "Copied"
+msgstr "Αντιγράφηκε"
+
+#: nashmsearch/templates/simple/elements/search_url.html:4
+#: nashmsearch/templates/simple/preferences/cookies.html:54
+msgid "Copy"
+msgstr "Αντιγραφή"
+
+#: nashmsearch/templates/simple/elements/suggestions.html:3
+msgid "Suggestions"
+msgstr "Προτάσεις"
+
+#: nashmsearch/templates/simple/filters/languages.html:1
+#: nashmsearch/templates/simple/preferences/language.html:2
+msgid "Search language"
+msgstr "Γλώσσα αναζήτησης"
+
+#: nashmsearch/templates/simple/filters/languages.html:4
+#: nashmsearch/templates/simple/preferences/language.html:7
+msgid "Default language"
+msgstr "Προεπιλεγμένη γλώσσα"
+
+#: nashmsearch/templates/simple/filters/languages.html:8
+#: nashmsearch/templates/simple/preferences/language.html:11
+msgid "Auto-detect"
+msgstr "Αυτόματη αναγνώριση της γλώσσας"
+
+#: nashmsearch/templates/simple/filters/safesearch.html:1
+#: nashmsearch/templates/simple/filters/safesearch.html:2
+#: nashmsearch/templates/simple/filters/safesearch.html:3
+#: nashmsearch/templates/simple/filters/safesearch.html:4
+#: nashmsearch/templates/simple/preferences/engines.html:26
+#: nashmsearch/templates/simple/preferences/safesearch.html:2
+msgid "SafeSearch"
+msgstr "Ασφαλής Αναζήτηση"
+
+#: nashmsearch/templates/simple/filters/safesearch.html:2
+#: nashmsearch/templates/simple/preferences/safesearch.html:7
+msgid "Strict"
+msgstr "Αυστηρό"
+
+#: nashmsearch/templates/simple/filters/safesearch.html:3
+#: nashmsearch/templates/simple/preferences/safesearch.html:11
+msgid "Moderate"
+msgstr "Μέτριο"
+
+#: nashmsearch/templates/simple/filters/safesearch.html:4
+#: nashmsearch/templates/simple/preferences/safesearch.html:15
+msgid "None"
+msgstr "Κανένα"
+
+#: nashmsearch/templates/simple/filters/time_range.html:1
+#: nashmsearch/templates/simple/preferences/engines.html:27
+msgid "Time range"
+msgstr "Εύρος χρόνου"
+
+#: nashmsearch/templates/simple/filters/time_range.html:3
+msgid "Anytime"
+msgstr "Οποιαδήποτε στιγμή"
+
+#: nashmsearch/templates/simple/filters/time_range.html:6
+msgid "Last day"
+msgstr "Τελευταία μέρα"
+
+#: nashmsearch/templates/simple/filters/time_range.html:9
+msgid "Last week"
+msgstr "Τελευταία βδομάδα"
+
+#: nashmsearch/templates/simple/filters/time_range.html:12
+msgid "Last month"
+msgstr "Τελευταίος μήνας"
+
+#: nashmsearch/templates/simple/filters/time_range.html:15
+msgid "Last year"
+msgstr "Τελευταίο έτος"
+
+#: nashmsearch/templates/simple/messages/no_cookies.html:3
+msgid "Information!"
+msgstr "Πληροφορίες!"
+
+#: nashmsearch/templates/simple/messages/no_cookies.html:4
+msgid "currently, there are no cookies defined."
+msgstr "προς το παρόν, δεν έχουν οριστεί cookies."
+
+#: nashmsearch/templates/simple/messages/no_results.html:6
+msgid "Sorry!"
+msgstr "Συγνώμη!"
+
+#: nashmsearch/templates/simple/messages/no_results.html:12
+msgid "No results were found. You can try to:"
+msgstr "Δεν βρέθηκαν αποτελέσματα. Μπορείτε να δοκιμάσετε:"
+
+#: nashmsearch/templates/simple/messages/no_results.html:14
+msgid "There are no more results. You can try to:"
+msgstr "Δεν υπάρχουν άλλα αποτελέσματα. Μπορείτε να προσπαθήσετε να:"
+
+#: nashmsearch/templates/simple/messages/no_results.html:19
+msgid "Refresh the page."
+msgstr "Ανανέωση σελίδας."
+
+#: nashmsearch/templates/simple/messages/no_results.html:20
+msgid "Search for another query or select another category (above)."
+msgstr "Υποβάλετε νέα αναζήτηση ή επιλέξτε άλλη κατηγορία (επάνω)."
+
+#: nashmsearch/templates/simple/messages/no_results.html:21
+msgid "Change the search engine used in the preferences:"
+msgstr "Αλλάξτε την μηχανή αναζήτησης που χρησιμοποιείται στις ρυθμίσεις:"
+
+#: nashmsearch/templates/simple/messages/no_results.html:22
+msgid "Switch to another instance:"
+msgstr "Αλλαγή σε άλλη έκδοση:"
+
+#: nashmsearch/templates/simple/messages/no_results.html:24
+msgid "Search for another query or select another category."
+msgstr "Αναζητήστε άλλο ερώτημα ή επιλέξτε άλλη κατηγορία."
+
+#: nashmsearch/templates/simple/messages/no_results.html:25
+msgid "Go back to the previous page using the previous page button."
+msgstr ""
+"Επιστρέψτε στην προηγούμενη σελίδα χρησιμοποιώντας το κουμπί της "
+"προηγούμενης σελίδας."
+
+#: nashmsearch/templates/simple/preferences/answerers.html:4
+#: nashmsearch/templates/simple/preferences/engines.html:23
+msgid "Allow"
+msgstr "Επέτρεψε"
+
+#: nashmsearch/templates/simple/preferences/answerers.html:5
+msgid "Keywords (first word in query)"
+msgstr "Λέξεις-κλειδιά (πρώτη λέξη στο ερώτημα)"
+
+#: nashmsearch/templates/simple/preferences/answerers.html:6
+#: nashmsearch/templates/simple/result_templates/packages.html:7
+msgid "Name"
+msgstr "Όνομα"
+
+#: nashmsearch/templates/simple/preferences/answerers.html:7
+msgid "Description"
+msgstr "Περιγραφή"
+
+#: nashmsearch/templates/simple/preferences/answerers.html:13
+msgid "This is the list of Nashm Search's instant answering modules."
+msgstr "Αυτός είναι ο κατάλογος των ενοτήτων άμεσης απάντησης του Nashm Search."
+
+#: nashmsearch/templates/simple/preferences/answerers.html:29
+msgid "This is the list of plugins."
+msgstr "Αυτός είναι ο κατάλογος των πρόσθετων."
+
+#: nashmsearch/templates/simple/preferences/autocomplete.html:2
+msgid "Autocomplete"
+msgstr "Αυτόματη συμπλήρωση"
+
+#: nashmsearch/templates/simple/preferences/autocomplete.html:15
+msgid "Show possible queries as you type"
+msgstr "Εμφάνιση πιθανών ερωτημάτων καθώς πληκτρολογείτε"
+
+#: nashmsearch/templates/simple/preferences/center_alignment.html:2
+msgid "Center Alignment"
+msgstr "Κεντρική ευθυγράμμιση"
+
+#: nashmsearch/templates/simple/preferences/center_alignment.html:14
+msgid "Display results in the center of the page (Oscar layout)."
+msgstr "Εμφάνιση αποτελεσμάτων στο κέντρο της σελίδας (διάταξη Oscar)."
+
+#: nashmsearch/templates/simple/preferences/cookies.html:2
+msgid ""
+"This is the list of cookies and their values Nashm Search is storing on your "
+"computer."
+msgstr ""
+"Αυτός είναι ο κατάλογος των cookies και των τιμών τους που αποθηκεύει η "
+"Nashm Search στον υπολογιστή σας."
+
+#: nashmsearch/templates/simple/preferences/cookies.html:3
+msgid "With this list, you can assess the transparency of Nashm Search."
+msgstr "Με αυτήν τη λίστα, μπορείτε να αξιολογήσετε τη διαφάνεια του Nashm Search."
+
+#: nashmsearch/templates/simple/preferences/cookies.html:9
+msgid "Cookie name"
+msgstr "Όνομα cookie"
+
+#: nashmsearch/templates/simple/preferences/cookies.html:10
+msgid "Value"
+msgstr "Τιμή"
+
+#: nashmsearch/templates/simple/preferences/cookies.html:23
+msgid "Search URL of the currently saved preferences"
+msgstr "Σύνδεσμος αναζήτησης των αποθηκευμένων προτιμήσεων"
+
+#: nashmsearch/templates/simple/preferences/cookies.html:32
+msgid ""
+"Note: specifying custom settings in the search URL can reduce privacy by "
+"leaking data to the clicked result sites."
+msgstr ""
+"Σημείωση: ο καθορισμός προσαρμοσμένων ρυθμίσεων στη διεύθυνση URL "
+"αναζήτησης μπορεί να μειώσει την ιδιωτικότητα διαρρέοντας δεδομένα στους "
+"ιστότοπους των αποτελεσμάτων που εσείς κάνετε κλίκ."
+
+#: nashmsearch/templates/simple/preferences/cookies.html:35
+msgid "URL to restore your preferences in another browser"
+msgstr "Σύνδεσμος για επαναφορά προτιμήσεων σε διαφορετικό περιηγητή"
+
+#: nashmsearch/templates/simple/preferences/cookies.html:43
+msgid ""
+"A URL containing your preferences. This URL can be used to restore your "
+"settings on a different device."
+msgstr ""
+"Ένα URL που περιέχει τις προτιμήσεις σας. Αυτό το URL μπορεί να "
+"χρησιμοποιηθεί για να επαναφέρει τις ρυθμίσεις σας σε διαφορετική "
+"συσκευή."
+
+#: nashmsearch/templates/simple/preferences/cookies.html:46
+msgid "Copy preferences hash"
+msgstr "Αντιγραφή κατακερματισμού προτιμήσεων"
+
+#: nashmsearch/templates/simple/preferences/cookies.html:57
+msgid "Insert copied preferences hash (without URL) to restore"
+msgstr ""
+"Εισαγάγετε αντιγραμμένο κατακερματισμό προτιμήσεων (χωρίς URL) για "
+"επαναφορά"
+
+#: nashmsearch/templates/simple/preferences/cookies.html:59
+msgid "Preferences hash"
+msgstr "Κατακερματισμός προτιμήσεων"
+
+#: nashmsearch/templates/simple/preferences/doi_resolver.html:1
+msgid "Digital Object Identifier (DOI)"
+msgstr "Ψηφιακό αναγνωριστικό αντικειμένου (DOI)"
+
+#: nashmsearch/templates/simple/preferences/doi_resolver.html:6
+msgid "Open Access DOI resolver"
+msgstr "Επιλυτής DOI ανοικτής πρόσβασης"
+
+#: nashmsearch/templates/simple/preferences/doi_resolver.html:18
+msgid "Select service used by DOI rewrite"
+msgstr "Επιλέξτε την υπηρεσία που θα χρησιμοποιηθεί απ' το DOI rewrite"
+
+#: nashmsearch/templates/simple/preferences/engines.html:9
+msgid ""
+"This tab does not exist in the user interface, but you can search with "
+"these engines via !bangs."
+msgstr ""
+"Αυτή η καρτέλα δεν υπάρχει στο περιβάλλον χρήστη, αλλά μπορείτε να κάνετε"
+" αναζήτηση με αυτές τις μηχανές αναζήτησης μέσω του !bangs."
+
+#: nashmsearch/templates/simple/preferences/engines.html:15
+msgid "Enable all"
+msgstr "Ενεργοποίηση όλων"
+
+#: nashmsearch/templates/simple/preferences/engines.html:16
+msgid "Disable all"
+msgstr "Απενεργοποίηση όλων"
+
+#: nashmsearch/templates/simple/preferences/engines.html:25
+msgid "!bang"
+msgstr "!bang"
+
+#: nashmsearch/templates/simple/preferences/engines.html:28
+msgid "Weight"
+msgstr "Βάρος"
+
+#: nashmsearch/templates/simple/preferences/engines.html:32
+msgid "Max time"
+msgstr "Μέγιστος χρόνος"
+
+#: nashmsearch/templates/simple/preferences/favicon.html:2
+msgid "Favicon Resolver"
+msgstr "Ευρετής Εικόνων Σελιδών"
+
+#: nashmsearch/templates/simple/preferences/favicon.html:15
+msgid "Display favicons near search results"
+msgstr "Εμφάνιση εικονιδίων σελιδών δίπλα από τα αποτελέσματα αναζήτησης"
+
+#: nashmsearch/templates/simple/preferences/footer.html:2
+msgid ""
+"These settings are stored in your cookies. This allows us not to store "
+"this data about you."
+msgstr ""
+"Αυτές οι ρυθμίσεις αποθηκεύονται στα cookies σας. Αυτό μας επιτρέπει να "
+"μην αποθηκεύουμε αυτά τα δεδομένα που σας αφορούν."
+
+#: nashmsearch/templates/simple/preferences/footer.html:3
+msgid "These cookies serve your sole convenience; we don't use them to track you."
+msgstr ""
+"Αυτά τα cookies εξυπηρετούν αποκλειστικά την δική σας ευκολία. Δεν τα "
+"χρησιμοποιούμε για να σας παρακολουθούμε"
+
+#: nashmsearch/templates/simple/preferences/footer.html:6
+msgid "Save"
+msgstr "Αποθήκευση"
+
+#: nashmsearch/templates/simple/preferences/footer.html:9
+msgid "Reset defaults"
+msgstr "Επαναφορά προεπιλογών"
+
+#: nashmsearch/templates/simple/preferences/footer.html:13
+msgid "Back"
+msgstr "Πίσω"
+
+#: nashmsearch/templates/simple/preferences/hotkeys.html:2
+msgid "Hotkeys"
+msgstr "Πλήκτρα συντόμευσης"
+
+#: nashmsearch/templates/simple/preferences/hotkeys.html:13
+msgid "Vim-like"
+msgstr "Σαν του Vim"
+
+#: nashmsearch/templates/simple/preferences/hotkeys.html:18
+msgid ""
+"Navigate search results with hotkeys (JavaScript required). Press \"h\" "
+"key on main or result page to get help."
+msgstr ""
+"Πλοήγηση αποτελεσμάτων με πλήκτρα συντόμευσης (αναγκαία η χρήση "
+"Javascript). Πατήστε το πλήκτρο\"h\" στην κύρια σελίδα ή την σελίδα "
+"αποτελεσμάτων για οδηγίες."
+
+#: nashmsearch/templates/simple/preferences/image_proxy.html:2
+msgid "Image proxy"
+msgstr "Διακομιστής μεσολάβησης εικόνων"
+
+#: nashmsearch/templates/simple/preferences/image_proxy.html:14
+msgid "Proxy image results through Nashm Search"
+msgstr "Αποτελέσματα εικόνας proxy μέσω του Nashm Search"
+
+#: nashmsearch/templates/simple/preferences/language.html:24
+msgid "What language do you prefer for search?"
+msgstr "Τι γλώσσα προτιμάτε για αναζήτηση;"
+
+#: nashmsearch/templates/simple/preferences/language.html:25
+msgid "Choose Auto-detect to let Nashm Search detect the language of your query."
+msgstr ""
+"Επιλέξτε αυτόματη αναγνώριση για να αφήσετε το Nashm Search να αναγνωρίσει την"
+" γλώσσα του ερωτήματος σας αυτόματα."
+
+#: nashmsearch/templates/simple/preferences/method.html:2
+msgid "HTTP Method"
+msgstr "Μέθοδος HTTP"
+
+#: nashmsearch/templates/simple/preferences/method.html:14
+msgid "Change how forms are submitted"
+msgstr "Αλλαγή τρόπου υποβολής φόρμας"
+
+#: nashmsearch/templates/simple/preferences/query_in_title.html:2
+msgid "Query in the page's title"
+msgstr "Ερώτημα στον τίτλο της σελίδας"
+
+#: nashmsearch/templates/simple/preferences/query_in_title.html:14
+msgid ""
+"When enabled, the result page's title contains your query. Your browser "
+"can record this title"
+msgstr ""
+"Όταν ενεργό, ο τίτλος της σελίδας αποτελεσμάτων περιέχει το ερώτημά σας. "
+"Το πρόγραμμα περιήγησής σας μπορεί να καταγράψει αυτόν τον τίτλο"
+
+#: nashmsearch/templates/simple/preferences/results_on_new_tab.html:2
+msgid "Results in new tabs"
+msgstr "Αποτελέσματα σε νέες καρτέλες"
+
+#: nashmsearch/templates/simple/preferences/results_on_new_tab.html:14
+msgid "Open result links in new browser tabs"
+msgstr "Άνοιγμα συνδέσμων αποτελεσμάτων σε νέες καρτέλες προγράμματος περιήγησης"
+
+#: nashmsearch/templates/simple/preferences/safesearch.html:20
+msgid "Filter content"
+msgstr "Φιλτράρισμα περιεχομένου"
+
+#: nashmsearch/templates/simple/preferences/search_on_category_select.html:2
+msgid "Search on category select"
+msgstr "Αναζήτηση κατά την επιλογή κατηγορίας"
+
+#: nashmsearch/templates/simple/preferences/search_on_category_select.html:14
+msgid ""
+"Perform a search immediately if a category is selected. Disable to select"
+" multiple categories"
+msgstr ""
+"Εκτελέστε αμέσως αναζήτηση εάν επιλεγεί μια κατηγορία. Απενεργοποιήστε "
+"την επιλογή πολλαπλών κατηγοριών"
+
+#: nashmsearch/templates/simple/preferences/theme.html:2
+msgid "Theme"
+msgstr "Θέμα"
+
+#: nashmsearch/templates/simple/preferences/theme.html:14
+msgid "Change the layout of Nashm Search"
+msgstr "Αλλαγή της διάταξης του Nashm Search"
+
+#: nashmsearch/templates/simple/preferences/theme.html:19
+msgid "Theme style"
+msgstr "Στυλ θέματος"
+
+#: nashmsearch/templates/simple/preferences/theme.html:31
+msgid "Choose auto to follow your browser settings"
+msgstr ""
+"Επιλέξτε αυτόματο για να τηρήσετε τις ρυθμίσεις του προγράμματος "
+"περιήγησης"
+
+#: nashmsearch/templates/simple/preferences/tokens.html:2
+msgid "Engine tokens"
+msgstr "Tokens μηχανών αναζήτησης"
+
+#: nashmsearch/templates/simple/preferences/tokens.html:9
+msgid "Access tokens for private engines"
+msgstr "Tokens πρόσβασης για ιδιωτικές μηχανές"
+
+#: nashmsearch/templates/simple/preferences/ui_locale.html:2
+msgid "Interface language"
+msgstr "Γλώσσα διεπαφής"
+
+#: nashmsearch/templates/simple/preferences/ui_locale.html:14
+msgid "Change the language of the layout"
+msgstr "Αλλαγή γλώσσας της διάταξης"
+
+#: nashmsearch/templates/simple/preferences/urlformatting.html:2
+msgid "URL formatting"
+msgstr "Τρόπος εμφάνισης ηλεκτρονικού συνδέσμου"
+
+#: nashmsearch/templates/simple/preferences/urlformatting.html:8
+msgid "Pretty"
+msgstr "Όμορφο"
+
+#: nashmsearch/templates/simple/preferences/urlformatting.html:13
+msgid "Full"
+msgstr "Πλήρες"
+
+#: nashmsearch/templates/simple/preferences/urlformatting.html:18
+msgid "Host"
+msgstr "Διακομιστής"
+
+#: nashmsearch/templates/simple/preferences/urlformatting.html:23
+msgid "Change result URL formatting"
+msgstr "Αλλαγή τρόπου εμφάνισης ηλεκτρονικών συνδέσμων"
+
+#: nashmsearch/templates/simple/result_templates/code.html:13
+msgid "Repository"
+msgstr "Repository"
+
+#: nashmsearch/templates/simple/result_templates/default.html:6
+#: nashmsearch/templates/simple/result_templates/file.html:53
+#: nashmsearch/templates/simple/result_templates/file.html:56
+msgid "show media"
+msgstr "προβολή πολυμέσων"
+
+#: nashmsearch/templates/simple/result_templates/default.html:6
+#: nashmsearch/templates/simple/result_templates/file.html:54
+msgid "hide media"
+msgstr "απόκρυψη πολυμέσων"
+
+#: nashmsearch/templates/simple/result_templates/default.html:14
+#: nashmsearch/templates/simple/result_templates/videos.html:14
+msgid "This site did not provide any description."
+msgstr "Αυτός ο ιστότοπος δεν παρείχε καμία περιγραφή."
+
+#: nashmsearch/templates/simple/result_templates/file.html:30
+#: nashmsearch/templates/simple/result_templates/images.html:61
+#: nashmsearch/templates/simple/result_templates/torrent.html:18
+msgid "Filesize"
+msgstr "Μέγεθος αρχείου"
+
+#: nashmsearch/templates/simple/result_templates/file.html:36
+msgid "Date"
+msgstr "Ημερομηνία"
+
+#: nashmsearch/templates/simple/result_templates/file.html:42
+#: nashmsearch/templates/simple/result_templates/paper.html:44
+msgid "Type"
+msgstr "Τύπος"
+
+#: nashmsearch/templates/simple/result_templates/file.html:67
+msgid "Download"
+msgstr "Λήψη"
+
+#: nashmsearch/templates/simple/result_templates/images.html:53
+msgid "Resolution"
+msgstr "Ανάλυση"
+
+#: nashmsearch/templates/simple/result_templates/images.html:55
+msgid "Image formats"
+msgstr ""
+
+#: nashmsearch/templates/simple/result_templates/images.html:56
+msgid "original format"
+msgstr ""
+
+#: nashmsearch/templates/simple/result_templates/images.html:64
+msgid "View source"
+msgstr "Προβολή πηγής"
+
+#: nashmsearch/templates/simple/result_templates/map.html:12
+msgid "address"
+msgstr "διεύθυνση"
+
+#: nashmsearch/templates/simple/result_templates/map.html:43
+msgid "show map"
+msgstr "προβολή χάρτη"
+
+#: nashmsearch/templates/simple/result_templates/map.html:43
+msgid "hide map"
+msgstr "απόκρυψη χάρτη"
+
+#: nashmsearch/templates/simple/result_templates/packages.html:12
+msgid "Version"
+msgstr "Έκδοση"
+
+#: nashmsearch/templates/simple/result_templates/packages.html:18
+msgid "Maintainer"
+msgstr "Συντηρητής"
+
+#: nashmsearch/templates/simple/result_templates/packages.html:24
+msgid "Updated at"
+msgstr "Ενημερώθηκε στις"
+
+#: nashmsearch/templates/simple/result_templates/packages.html:30
+#: nashmsearch/templates/simple/result_templates/paper.html:50
+msgid "Tags"
+msgstr "Σημάνσεις"
+
+#: nashmsearch/templates/simple/result_templates/packages.html:36
+msgid "Popularity"
+msgstr "Δημοτικότητα"
+
+#: nashmsearch/templates/simple/result_templates/packages.html:42
+msgid "License"
+msgstr "Άδεια"
+
+#: nashmsearch/templates/simple/result_templates/packages.html:52
+msgid "Project"
+msgstr "Έργο"
+
+#: nashmsearch/templates/simple/result_templates/packages.html:55
+msgid "Project homepage"
+msgstr "Αρχική σελίδα του έργου"
+
+#: nashmsearch/templates/simple/result_templates/paper.html:8
+msgid "Published date"
+msgstr "Ημερομηνία δημοσίευσης"
+
+#: nashmsearch/templates/simple/result_templates/paper.html:20
+msgid "Journal"
+msgstr "Περιοδικό"
+
+#: nashmsearch/templates/simple/result_templates/paper.html:32
+msgid "Editor"
+msgstr "Συντάκτης"
+
+#: nashmsearch/templates/simple/result_templates/paper.html:38
+msgid "Publisher"
+msgstr "Εκδότης"
+
+#: nashmsearch/templates/simple/result_templates/paper.html:56
+msgid "DOI"
+msgstr "DOI"
+
+#: nashmsearch/templates/simple/result_templates/paper.html:62
+msgid "ISSN"
+msgstr "ISSN"
+
+#: nashmsearch/templates/simple/result_templates/paper.html:68
+msgid "ISBN"
+msgstr "ISBN"
+
+#: nashmsearch/templates/simple/result_templates/paper.html:91
+msgid "PDF"
+msgstr "PDF"
+
+#: nashmsearch/templates/simple/result_templates/paper.html:92
+msgid "HTML"
+msgstr "HTML"
+
+#: nashmsearch/templates/simple/result_templates/torrent.html:7
+msgid "magnet link"
+msgstr "Σύνδεσμος magnet"
+
+#: nashmsearch/templates/simple/result_templates/torrent.html:8
+msgid "torrent file"
+msgstr "Αρχείο torrent"
+
+#: nashmsearch/templates/simple/result_templates/torrent.html:13
+msgid "Seeder"
+msgstr "Seeder"
+
+#: nashmsearch/templates/simple/result_templates/torrent.html:14
+msgid "Leecher"
+msgstr "Leecher"
+
+#: nashmsearch/templates/simple/result_templates/torrent.html:19
+msgid "Number of Files"
+msgstr "Αριθμός Αρχείων"
+
+#: nashmsearch/templates/simple/result_templates/videos.html:6
+msgid "show video"
+msgstr "προβολή βίντεο"
+
+#: nashmsearch/templates/simple/result_templates/videos.html:6
+msgid "hide video"
+msgstr "απόκρυψη βίντεο"
+
+#~ msgid "Engine time (sec)"
+#~ msgstr "Χρόνος μηχανής (δευτ)"
+
+#~ msgid "Page loads (sec)"
+#~ msgstr "Φόρτωση σελίδας (δευτ)"
+
+#~ msgid "Errors"
+#~ msgstr "Λάθη"
+
+#~ msgid "CAPTCHA required"
+#~ msgstr ""
+
+#~ msgid "Rewrite HTTP links to HTTPS if possible"
+#~ msgstr "Επανεγγραφή συνδέσμων HTTP σε HTTPS αν είναι δυνατό"
+
+#~ msgid ""
+#~ "Results are opened in the same "
+#~ "window by default. This plugin "
+#~ "overwrites the default behaviour to open"
+#~ " links on new tabs/windows. (JavaScript "
+#~ "required)"
+#~ msgstr ""
+
+#~ msgid "Color"
+#~ msgstr "Χρώμα"
+
+#~ msgid "Blue (default)"
+#~ msgstr "Μπλε (προεπιλεγμένο)"
+
+#~ msgid "Violet"
+#~ msgstr "Βιολετί"
+
+#~ msgid "Green"
+#~ msgstr "Πράσινο"
+
+#~ msgid "Cyan"
+#~ msgstr "Κυανό"
+
+#~ msgid "Orange"
+#~ msgstr "Πορτοκαλί"
+
+#~ msgid "Red"
+#~ msgstr "Κόκκινο"
+
+#~ msgid "Category"
+#~ msgstr "Κατηγορία"
+
+#~ msgid "Block"
+#~ msgstr "Αποκλεισμός"
+
+#~ msgid "original context"
+#~ msgstr ""
+
+#~ msgid "Plugins"
+#~ msgstr "Πρόσθετα"
+
+#~ msgid "Answerers"
+#~ msgstr ""
+
+#~ msgid "Avg. time"
+#~ msgstr ""
+
+#~ msgid "show details"
+#~ msgstr "προβολή λεπτομερειών"
+
+#~ msgid "hide details"
+#~ msgstr "απόκρυψη λεπτομερειών"
+
+#~ msgid "Load more..."
+#~ msgstr "Φόρτωση περισσότερων..."
+
+#~ msgid "Loading..."
+#~ msgstr ""
+
+#~ msgid "Change nashmsearch layout"
+#~ msgstr ""
+
+#~ msgid "Proxying image results through nashmsearch"
+#~ msgstr ""
+
+#~ msgid "This is the list of nashmsearch's instant answering modules."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "This is the list of cookies and"
+#~ " their values nashmsearch is storing on "
+#~ "your computer."
+#~ msgstr ""
+
+#~ msgid "With that list, you can assess nashmsearch transparency."
+#~ msgstr ""
+
+#~ msgid "It look like you are using nashmsearch first time."
+#~ msgstr "Φαίνεται ότι χρησιμοποιείται το nashmsearch για πρώτη φορά."
+
+#~ msgid "Please, try again later or find another nashmsearch instance."
+#~ msgstr ""
+
+#~ msgid "Themes"
+#~ msgstr "Θέματα"
+
+#~ msgid "Reliablity"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "When enabled, the result page's title"
+#~ " contains your query. Your browser "
+#~ "can record this title."
+#~ msgstr ""
+
+#~ msgid "Method"
+#~ msgstr "Μέθοδος"
+
+#~ msgid ""
+#~ "This tab does not show up for "
+#~ "search results but you can search "
+#~ "the engines listed here via bangs."
+#~ msgstr ""
+
+#~ msgid "Advanced settings"
+#~ msgstr "Ρυθμίσεις για προχωρημένους"
+
+#~ msgid "Close"
+#~ msgstr "Κλείσιμο"
+
+#~ msgid "Language"
+#~ msgstr "Γλώσσα"
+
+#~ msgid "broken"
+#~ msgstr "Κατεστραμένο"
+
+#~ msgid "supported"
+#~ msgstr "Υποστηρίζεται"
+
+#~ msgid "not supported"
+#~ msgstr "Δεν υποστηρίζεται"
+
+#~ msgid "about"
+#~ msgstr "Σχετικά"
+
+#~ msgid "Avg."
+#~ msgstr ""
+
+#~ msgid "User Interface"
+#~ msgstr ""
+
+#~ msgid "Choose style for this theme"
+#~ msgstr ""
+
+#~ msgid "Style"
+#~ msgstr ""
+
+#~ msgid "Show advanced settings"
+#~ msgstr ""
+
+#~ msgid "Show advanced settings panel in the home page by default"
+#~ msgstr ""
+
+#~ msgid "Allow all"
+#~ msgstr ""
+
+#~ msgid "Disable all"
+#~ msgstr ""
+
+#~ msgid "Selected language"
+#~ msgstr "Επιλεγμένη γλώσσα"
+
+#~ msgid "Query"
+#~ msgstr ""
+
+#~ msgid "save"
+#~ msgstr "αποθήκευση"
+
+#~ msgid "back"
+#~ msgstr "πίσω"
+
+#~ msgid "Links"
+#~ msgstr "Σύνδεσμοι"
+
+#~ msgid "RSS subscription"
+#~ msgstr ""
+
+#~ msgid "Search results"
+#~ msgstr "Αποτελέσματα αναζήτησης"
+
+#~ msgid "next page"
+#~ msgstr "επόμενη σελίδα"
+
+#~ msgid "previous page"
+#~ msgstr "προηγούμενη σελίδα"
+
+#~ msgid "Start search"
+#~ msgstr "Έναρξη αναζήτησης"
+
+#~ msgid "Clear search"
+#~ msgstr ""
+
+#~ msgid "Clear"
+#~ msgstr ""
+
+#~ msgid "stats"
+#~ msgstr "στατιστικά"
+
+#~ msgid "Heads up!"
+#~ msgstr ""
+
+#~ msgid "It look like you are using Nashm Search first time."
+#~ msgstr ""
+
+#~ msgid "Well done!"
+#~ msgstr "Πολύ καλά!"
+
+#~ msgid "Settings saved successfully."
+#~ msgstr "Οι ρυθμίσεις αποθηκεύτηκαν επιτυχώς."
+
+#~ msgid "Oh snap!"
+#~ msgstr "Φτου!"
+
+#~ msgid "Something went wrong."
+#~ msgstr "Κάτι πήγε στραβά."
+
+#~ msgid "Date"
+#~ msgstr ""
+
+#~ msgid "Type"
+#~ msgstr ""
+
+#~ msgid "Get image"
+#~ msgstr ""
+
+#~ msgid "Center Alignment"
+#~ msgstr ""
+
+#~ msgid "Displays results in the center of the page (Oscar layout)."
+#~ msgstr "Εμφάνιση αποτελεσμάτων στο κέντρο της σελίδας (διάταξη Oscar)."
+
+#~ msgid "preferences"
+#~ msgstr "Προτιμήσεις"
+
+#~ msgid "Scores per result"
+#~ msgstr ""
+
+#~ msgid "a privacy-respecting, hackable metasearch engine"
+#~ msgstr "Μια χακέψιμη μεταμηχανή αναζήτησης , που σέβεται την ιδιωτικότητα"
+
+#~ msgid "No abstract is available for this publication."
+#~ msgstr "Δεν υπάρχει διαθέσιμη σύνοψη για αυτήν την έκδοση."
+
+#~ msgid "Self Informations"
+#~ msgstr "Αυτοπληροφορίες"
+
+#~ msgid ""
+#~ "Change how forms are submited, <a "
+#~ "href=\"http://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol#Request_methods\""
+#~ " rel=\"external\">learn more about request "
+#~ "methods</a>"
+#~ msgstr ""
+#~ "Αλλαγή του τρόπου υποβολής φορμών, <a"
+#~ " "
+#~ "href=\"https://el.wikipedia.org/wiki/%CE%A0%CF%81%CF%89%CF%84%CF%8C%CE%BA%CE%BF%CE%BB%CE%BB%CE%BF_%CE%9C%CE%B5%CF%84%CE%B1%CF%86%CE%BF%CF%81%CE%AC%CF%82_%CE%A5%CF%80%CE%B5%CF%81%CE%BA%CE%B5%CE%B9%CE%BC%CE%AD%CE%BD%CE%BF%CF%85#%CE%9C%CE%AD%CE%B8%CE%BF%CE%B4%CE%BF%CE%B9_%CE%B1%CE%AF%CF%84%CE%B7%CF%83%CE%B7%CF%82_%CF%84%CE%BF%CF%85_HTTP\""
+#~ " rel=\"external\">μάθετε περισσότερα για τις "
+#~ "μεθόδους αίτησης</a>"
+
+#~ msgid ""
+#~ "This plugin checks if the address "
+#~ "of the request is a TOR exit "
+#~ "node, and informs the user if it"
+#~ " is, like check.torproject.org but from "
+#~ "nashmsearch."
+#~ msgstr ""
+#~ "Αυτό το πρόσθετο ελέγχει αν η "
+#~ "διεύθυνση της αίτησης είναι ένας κόμβος"
+#~ " εξόδου TOR και ενημερώνει τον χρήστη"
+#~ " αν είναι, όπως το check.torproject.org "
+#~ "αλλά από το nashmsearch."
+
+#~ msgid ""
+#~ "The TOR exit node list "
+#~ "(https://check.torproject.org/exit-addresses) is "
+#~ "unreachable."
+#~ msgstr ""
+#~ "Η λίστα κόμβων εξόδου TOR "
+#~ "(https://check.torproject.org/exit-addresses) δεν "
+#~ "είναι διαθέσιμη."
+
+#~ msgid "You are using TOR. Your IP address seems to be: {ip_address}."
+#~ msgstr "Χρησιμοποιείτε το TOR. Η διεύθυνση IP σας είναι: {ip_address}."
+
+#~ msgid "You are not using TOR. Your IP address seems to be: {ip_address}."
+#~ msgstr "Δεν χρησιμοποιείτε το TOR. Η διεύθυνση IP σας είναι: {ip_address}."
+
+#~ msgid ""
+#~ "The could not download the list of"
+#~ " Tor exit-nodes from "
+#~ "https://check.torproject.org/exit-addresses."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "You are using Tor. It looks like"
+#~ " you have this external IP address:"
+#~ " {ip_address}."
+#~ msgstr ""
+
+#~ msgid "You are not using Tor. You have this external IP address: {ip_address}."
+#~ msgstr ""
+
+#~ msgid "Autodetect search language"
+#~ msgstr ""
+
+#~ msgid "Automatically detect the query search language and switch to it."
+#~ msgstr ""
+
+#~ msgid "others"
+#~ msgstr "άλλα"
+
+#~ msgid ""
+#~ "This tab does not show up for "
+#~ "search results, but you can search "
+#~ "the engines listed here via bangs."
+#~ msgstr ""
+#~ "Αυτή η καρτέλα δεν εμφανίζεται για "
+#~ "τα αποτελέσματα αναζήτησης, αλλά μπορείτε "
+#~ "να αναζητήσετε τις μηχανές που "
+#~ "παρατίθενται εδώ μέσω bangs."
+
+#~ msgid "Shortcut"
+#~ msgstr "Συντόμευση"
+
+#~ msgid "!bang"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "This tab dues not exists in the"
+#~ " user interface, but you can search"
+#~ " in these engines by its !bangs."
+#~ msgstr ""
+
+#~ msgid "Engines cannot retrieve results."
+#~ msgstr "Οι μηχανές δε μπορούν να φέρουν αποτελέσματα."
+
+#~ msgid "Please, try again later or find another Nashm Search instance."
+#~ msgstr ""
+#~ "Παρακαλώ, προσπαθήστε ξανά αργότερα ή "
+#~ "βρείτε ένα άλλο instance του Nashm Search."
+
+#~ msgid ""
+#~ "Redirect to open-access versions of "
+#~ "publications when available (plugin required)"
+#~ msgstr ""
+#~ "Ανακατεύθυνση σε εκδόσεις ανοικτής πρόσβασης"
+#~ " των δημοσιεύσεων όταν είναι διαθέσιμες "
+#~ "(απαιτείται πρόσθετο)"
+
+#~ msgid "Bang"
+#~ msgstr "!bang"
+
+#~ msgid ""
+#~ "Change how forms are submitted, <a "
+#~ "href=\"http://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol#Request_methods\""
+#~ " rel=\"external\">learn more about request "
+#~ "methods</a>"
+#~ msgstr ""
+#~ "Αλλαγή του τρόπου υποβολής φορμών, <a"
+#~ " "
+#~ "href=\"https://el.wikipedia.org/wiki/%CE%A0%CF%81%CF%89%CF%84%CF%8C%CE%BA%CE%BF%CE%BB%CE%BB%CE%BF_%CE%9C%CE%B5%CF%84%CE%B1%CF%86%CE%BF%CF%81%CE%AC%CF%82_%CE%A5%CF%80%CE%B5%CF%81%CE%BA%CE%B5%CE%B9%CE%BC%CE%AD%CE%BD%CE%BF%CF%85#%CE%9C%CE%AD%CE%B8%CE%BF%CE%B4%CE%BF%CE%B9_%CE%B1%CE%AF%CF%84%CE%B7%CF%83%CE%B7%CF%82_%CF%84%CE%BF%CF%85_HTTP\""
+#~ " rel=\"external\">μάθετε περισσότερα για τις "
+#~ "μεθόδους αίτησης</a>"
+
+#~ msgid "On"
+#~ msgstr "Ενεργό"
+
+#~ msgid "Off"
+#~ msgstr "Ανενεργό"
+
+#~ msgid "Enabled"
+#~ msgstr "Ενεργοποιημένο"
+
+#~ msgid "Disabled"
+#~ msgstr "Απενεργοποιημένο"
+
+#~ msgid ""
+#~ "Perform search immediately if a category"
+#~ " selected. Disable to select multiple "
+#~ "categories. (JavaScript required)"
+#~ msgstr ""
+#~ "Άμεση αναζήτηση κατά την επιλογή "
+#~ "κατηγορίας. Απενεργοποιήστε για να διαλέξετε"
+#~ " πολλαπλές κατηγορίες. (απαιτείται JavaScript)"
+
+#~ msgid "Vim-like hotkeys"
+#~ msgstr "Πλήκτρα συντόμευσης τύπου Vim"
+
+#~ msgid ""
+#~ "Navigate search results with Vim-like"
+#~ " hotkeys (JavaScript required). Press \"h\""
+#~ " key on main or result page to"
+#~ " get help."
+#~ msgstr ""
+#~ "Πλοήγηση στα αποτελέσματα αναζήτησης με "
+#~ "πλήκτρα συντόμευσης τύπου Vim (απαιτείται "
+#~ "JavaScript). Πατήστε το πλήκτρο \"h\" "
+#~ "στην κύρια σελίδα ή στη σελίδα "
+#~ "αποτελεσμάτων για να λάβετε βοήθεια."
+
+#~ msgid ""
+#~ "we didn't find any results. Please "
+#~ "use another query or search in "
+#~ "more categories."
+#~ msgstr ""
+#~ "δε βρέθηκαν αποτελέσματα. Παρακαλούμε "
+#~ "χρησιμοποιήστε άλλη αναζήτηση ή ψάξτε σε"
+#~ " περισσότερες κατηγορίες."
+
+#~ msgid "Rewrite result hostnames or remove results based on the hostname"
+#~ msgstr ""
+#~ "Αντικατάσταση hostname των αποτελεσμάτων ή "
+#~ "αφαίρεση των αποτελεσμάτων με βάση το"
+#~ " hostname"
+
+#~ msgid "Bytes"
+#~ msgstr "Bytes"
+
+#~ msgid "kiB"
+#~ msgstr "kiB"
+
+#~ msgid "MiB"
+#~ msgstr "MiB"
+
+#~ msgid "GiB"
+#~ msgstr "GiB"
+
+#~ msgid "TiB"
+#~ msgstr "TiB"
+
+#~ msgid "Hostname replace"
+#~ msgstr "Αντικατάσταση hostname"
+
+#~ msgid "Error!"
+#~ msgstr "Λάθος!"
+
+#~ msgid "Engines cannot retrieve results"
+#~ msgstr "Οι μηχανές δε μπορούν να φέρουν αποτελέσματα"
+
+#~ msgid "Start submiting a new issue on GitHub"
+#~ msgstr "Ξεκινήστε την υποβολή ενός νέου ζητήματος στο GitHub"
+
+#~ msgid "dummy"
+#~ msgstr ""
+
+#~ msgid "Random value generator"
+#~ msgstr "Γεννήτρια τυχαίων τιμών"
+
+#~ msgid "Statistics functions"
+#~ msgstr "Λειτουργίες στατιστικής"
+
+#~ msgid "Compute {functions} of the arguments"
+#~ msgstr "Υπολογισμός {functions} των παραμέτρων"
+
+#~ msgid "Get directions"
+#~ msgstr "Πάρτε οδηγίες"
+
+#~ msgid ""
+#~ "Displays your IP if the query is"
+#~ " \"ip\" and your user agent if "
+#~ "the query contains \"user agent\"."
+#~ msgstr ""
+#~ "Προβολή της IP διεύθυνσης αν η "
+#~ "αναζήτηση είναι \"ip\" και το user "
+#~ "agent αν η αναζήτηση περιέχει \"user "
+#~ "agent\"."
+
+#~ msgid ""
+#~ "Could not download the list of Tor"
+#~ " exit-nodes from: https://check.torproject.org"
+#~ "/exit-addresses"
+#~ msgstr ""
+#~ "Δεν ήταν δυνατή η λήψη της λίστας"
+#~ " διευθύνσεων εξόδου του δικτύου Tor "
+#~ "από το: https://check.torproject.org/exit-addresses"
+
+#~ msgid ""
+#~ "You are using Tor and it looks "
+#~ "like you have this external IP "
+#~ "address: {ip_address}"
+#~ msgstr ""
+#~ "Χρησιμοποιείτε το δίκτυο Tor και "
+#~ "φαίνεται πως η εξωτερική σας διεύθυνση"
+#~ " είναι η: {ip_address}"
+
+#~ msgid ""
+#~ "You are not using Tor and you "
+#~ "have this external IP address: "
+#~ "{ip_address}"
+#~ msgstr ""
+#~ "Δεν χρησιμοποιείτε το δίκτυο Tor. Η "
+#~ "εξωτερική σας διεύθυνση είναι: {ip_address}"
+
+#~ msgid "Keywords"
+#~ msgstr "Λέξεις κλειδιά"
+
+#~ msgid "/"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Specifying custom settings in the "
+#~ "preferences URL can be used to "
+#~ "sync preferences across devices."
+#~ msgstr ""
+#~ "Ο καθορισμός προσαρμοσμένων ρυθμίσεων στον "
+#~ "σύνδεσμο προτιμήσεων μπορεί να χρησιμοποιηθεί"
+#~ " για το συγχρονισμό των προτιμήσεων "
+#~ "σας σε όλες τις συσκευές."
+
+#~ msgid "proxied"
+#~ msgstr "Διαμεσολαβημένα"
+
+#~ msgid ""
+#~ "This tab does not exists in the"
+#~ " user interface, but you can search"
+#~ " in these engines by its !bangs."
+#~ msgstr ""
+#~ "Αυτή η καρτέλα δεν υπάρχει για την"
+#~ " ιστοσελίδα, αλλά μπορείτε να αναζητήσετε"
+#~ " απ' τις !bangs της."
+
+#~ msgid "Results on new tabs"
+#~ msgstr "Αποτελέσματα σε νέες καρτέλες"
+
+#~ msgid "Open result links on new browser tabs"
+#~ msgstr "Άνοιξε τους συνδέσμους των αποτελεσμάτων σε νέα καρτέλα περιηγητή"
+
+#~ msgid "Find stuff as you type"
+#~ msgstr "Εύρεση όρων κατά την πληκτρολόγηση"
+
+#~ msgid "Converts strings to different hash digests."
+#~ msgstr "Μετατρέπει κείμενο σε διαφορετικές συναρτήσεις κατατεμαχισμού."
+
+#~ msgid ""
+#~ "Rewrite hostnames, remove results or "
+#~ "prioritize them based on the hostname"
+#~ msgstr ""
+#~ "Ξαναγράψτε ονόματα κεντρικών υπολογιστών, "
+#~ "αφαιρέστε τα αποτελέσματα ή δώστε "
+#~ "προτεραιότητα σε αυτά με βάση το "
+#~ "όνομα κεντρικού υπολογιστή"
+
+#~ msgid "With that list, you can assess Nashm Search transparency."
+#~ msgstr ""
+#~ "Με αυτόν τον κατάλογο, μπορείτε να "
+#~ "αξιολογήσετε τη διαφάνεια του Nashm Search."
+
+#~ msgid ""
+#~ "These settings are stored in your "
+#~ "cookies, this allows us not to "
+#~ "store this data about you."
+#~ msgstr ""
+#~ "Αυτές οι ρυθμίσεις αποθηκεύονται στα "
+#~ "cookies σας, με αυτόν τον τρόπο "
+#~ "δεν χρειάζεται να αποθηκέυονται στους "
+#~ "δικούς μας διακομιστές."
+
+#~ msgid ""
+#~ "These cookies serve your sole "
+#~ "convenience, we don't use these cookies"
+#~ " to track you."
+#~ msgstr ""
+#~ "Αυτά τα cookies υπάρχουν αποκλειστικά "
+#~ "για την εξυπηρέτησή σας, δεν τα "
+#~ "χρησιμοποιούμε για να σας παρακολουθούμε."
+
+#~ msgid "Proxying image results through Nashm Search"
+#~ msgstr "Διαμεσολάβιση φόρτωσης αποτελεσμάτων εικόνων μέσω του Nashm Search"
+
+#~ msgid "Automatically load next page when scrolling to bottom of current page"
+#~ msgstr ""
+#~ "Αυτόματη φόρτωση της επόμενης σελίδας "
+#~ "κατά την κύλιση στο κάτω μέρος της"
+#~ " τρέχουσας σελίδας"
+
+#~ msgid ""
+#~ "Perform search immediately if a category"
+#~ " selected. Disable to select multiple "
+#~ "categories"
+#~ msgstr ""
+#~ "Άμεση αναζήτηση κατά την επιλογή "
+#~ "κατηγορίας. Απενεργοποιήστε για να διαλέξετε"
+#~ " πολλαπλές κατηγορίες"
+
+#~ msgid "Change Nashm Search layout"
+#~ msgstr "Τροποποίηση διάταξης του Nashm Search"
+
+#~ msgid "repo"
+#~ msgstr "αποθετήρια"
+
+#~ msgid "Basic Calculator"
+#~ msgstr "Βασική Αριθμομηχανή"
+
+#~ msgid "Calculate mathematical expressions via the search bar"
+#~ msgstr "Υπολογίστε μαθηματικές εκφράσεις μέσω της γραμμής αναζήτησης"
+
+#~ msgid ""
+#~ "Automatically load the next page when"
+#~ " scrolling to the bottom of the "
+#~ "current page"
+#~ msgstr ""
+#~ "Αυτόματη φόρτωση της επόμενης σελίδας "
+#~ "κατά την κύλιση στο κάτω μέρος της"
+#~ " τρέχουσας σελίδας"
+
+#~ msgid "Failed checker test(s): "
+#~ msgstr "Αποτυχημένα δοκιμαστικά τεστ: "
+
+#~ msgid "Checker"
+#~ msgstr "Ελεγκτής"
+
+#~ msgid "Failed test"
+#~ msgstr "Αποτυχημένη δοκιμή"
+
+#~ msgid "Comment(s)"
+#~ msgstr "Σχόλιο(α)"
+
+#~ msgid "Start submitting a new issue on GitHub"
+#~ msgstr "Ξεκινήστε την υποβολή ενός νέου ζητήματος στο GitHub"
+
+#~ msgid "Please check for existing bugs about this engine on GitHub"
+#~ msgstr ""
+#~ "Παρακαλούμε ελέγξτε για υπάρχοντα σφάλματα "
+#~ "σχετικά με αυτή τη μηχανή αναζήτησης "
+#~ "στο GitHub"
+
+#~ msgid "I confirm there is no existing bug about the issue I encounter"
+#~ msgstr ""
+#~ "Επιβεβαιώνω ότι δεν υπάρχει υπάρχον "
+#~ "σφάλμα σχετικά με το πρόβλημα που "
+#~ "αντιμετωπίζω"
+
+#~ msgid "If this is a public instance, please specify the URL in the bug report"
+#~ msgstr ""
+#~ "Εάν πρόκειται για μια δημόσια σελίδα "
+#~ "(Nashm Search instance), παρακαλούμε αναφέρετε τη"
+#~ " διεύθυνση URL στην αναφορά σφάλματος"
+
+#~ msgid "Submit a new issue on Github including the above information"
+#~ msgstr "Υποβολή νέου ζητήματος στο Github με τις παραπάνω πληροφορίες"
+
+#~ msgid "Supports selected language"
+#~ msgstr "Υποστηρίζει την επιλεγμένη γλώσσα"
+
+#~ msgid "Number of results"
+#~ msgstr "Αριθμός αποτελεσμάτων"
+
+#~ msgid "Format"
+#~ msgstr "Μορφή"
+
+#~ msgid "Engine"
+#~ msgstr "Μηχανή"
+

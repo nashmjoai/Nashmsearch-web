@@ -1,0 +1,2412 @@
+# Czech translations for .
+# Copyright (C) 2020 ORGANIZATION
+# This file is distributed under the same license as the  project.
+#
+# Translators:
+# Clon <fillip1@seznam.cz>, 2017
+# Lukáš Kucharczyk <lukas@kucharczyk.xyz>, 2020
+# Venca24 <Vaclav.Zouzalik@seznam.cz>, 2020
+# Venca24 <Vaclav.Zouzalik@seznam.cz>, 2018
+# Markus Heiser <markus.heiser@darmarit.de>, 2022.
+# Masterix <masterix@duck.com>, 2022.
+# LagManCZ <lagmen@post.cz>, 2022.
+# zenobit <zen@osowoso.xyz>, 2023.
+# return42 <markus.heiser@darmarit.de>, 2023, 2024.
+# Fjuro <ifjuro@proton.me>, 2023, 2024.
+# Fjuro <fjuro@alius.cz>, 2024, 2025.
+# return42 <return42@users.noreply.translate.codeberg.org>, 2024, 2025.
+# Anonymous <anonymous@users.noreply.translate.codeberg.org>, 2025.
+# zenobit <zenobit@users.noreply.translate.codeberg.org>, 2025.
+# Fjuro <fjuro@users.noreply.translate.codeberg.org>, 2025.
+# return42 <return42@noreply.codeberg.org>, 2025.
+# Fjuro <fjuro@noreply.codeberg.org>, 2025, 2026.
+# Fjuro <git@alius.cz>, 2025.
+# L33P <l33p@noreply.codeberg.org>, 2025.
+# radekjuthner <radekjuthner@noreply.codeberg.org>, 2025.
+msgid ""
+msgstr ""
+"Project-Id-Version:  nashmsearch\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2026-07-15 15:45+0000\n"
+"PO-Revision-Date: 2026-06-16 07:07+0000\n"
+"Last-Translator: Fjuro <fjuro@noreply.codeberg.org>\n"
+"Language: cs\n"
+"Language-Team: Czech "
+"<https://translate.codeberg.org/projects/nashmsearch/nashmsearch/cs/>\n"
+"Plural-Forms: nplurals=4; plural=(n == 1 && n % 1 == 0) ? 0 : (n >= 2 && "
+"n <= 4 && n % 1 == 0) ? 1: (n % 1 != 0 ) ? 2 : 3;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#. CONSTANT_NAMES['NO_SUBGROUPING']
+#: nashmsearch/nashmsearch.msg
+msgid "without further subgrouping"
+msgstr "bez dalších podskupin"
+
+#. CONSTANT_NAMES['DEFAULT_CATEGORY']
+#: nashmsearch/nashmsearch.msg
+msgid "other"
+msgstr "ostatní"
+
+#. CATEGORY_NAMES['FILES']
+#: nashmsearch/nashmsearch.msg
+msgid "files"
+msgstr "soubory"
+
+#. CATEGORY_NAMES['GENERAL']
+#: nashmsearch/nashmsearch.msg
+msgid "general"
+msgstr "obecné"
+
+#. CATEGORY_NAMES['MUSIC']
+#: nashmsearch/nashmsearch.msg
+msgid "music"
+msgstr "hudba"
+
+#. CATEGORY_NAMES['SOCIAL_MEDIA']
+#: nashmsearch/nashmsearch.msg
+msgid "social media"
+msgstr "sociální sítě"
+
+#. CATEGORY_NAMES['IMAGES']
+#: nashmsearch/nashmsearch.msg
+msgid "images"
+msgstr "obrázky"
+
+#. CATEGORY_NAMES['VIDEOS']
+#: nashmsearch/nashmsearch.msg
+msgid "videos"
+msgstr "videa"
+
+#. CATEGORY_NAMES['RADIO']
+#: nashmsearch/engines/radio_browser.py:160 nashmsearch/nashmsearch.msg
+msgid "radio"
+msgstr "rádio"
+
+#. CATEGORY_NAMES['TV']
+#: nashmsearch/nashmsearch.msg
+msgid "tv"
+msgstr "tv"
+
+#. CATEGORY_NAMES['IT']
+#: nashmsearch/nashmsearch.msg
+msgid "it"
+msgstr "it"
+
+#. CATEGORY_NAMES['NEWS']
+#: nashmsearch/nashmsearch.msg
+msgid "news"
+msgstr "zprávy"
+
+#. CATEGORY_NAMES['MAP']
+#: nashmsearch/nashmsearch.msg
+msgid "map"
+msgstr "mapy"
+
+#. CATEGORY_NAMES['ONIONS']
+#: nashmsearch/nashmsearch.msg
+msgid "onions"
+msgstr "cibule"
+
+#. CATEGORY_NAMES['SCIENCE']
+#: nashmsearch/nashmsearch.msg
+msgid "science"
+msgstr "věda"
+
+#. CATEGORY_GROUPS['APPS']
+#: nashmsearch/nashmsearch.msg
+msgid "apps"
+msgstr "aplikace"
+
+#. CATEGORY_GROUPS['DICTIONARIES']
+#: nashmsearch/nashmsearch.msg
+msgid "dictionaries"
+msgstr "slovníky"
+
+#. CATEGORY_GROUPS['LYRICS']
+#: nashmsearch/nashmsearch.msg
+msgid "lyrics"
+msgstr "texty písní"
+
+#. CATEGORY_GROUPS['PACKAGES']
+#: nashmsearch/nashmsearch.msg
+msgid "packages"
+msgstr "balíčky"
+
+#. CATEGORY_GROUPS['Q_A']
+#: nashmsearch/nashmsearch.msg
+msgid "q&a"
+msgstr "otázky a odpovědi"
+
+#. CATEGORY_GROUPS['REPOS']
+#: nashmsearch/nashmsearch.msg
+msgid "repos"
+msgstr "repozitáře"
+
+#. CATEGORY_GROUPS['SOFTWARE_WIKIS']
+#: nashmsearch/nashmsearch.msg
+msgid "software wikis"
+msgstr "softwarové wikipédie"
+
+#. CATEGORY_GROUPS['WEB']
+#: nashmsearch/nashmsearch.msg
+msgid "web"
+msgstr "web"
+
+#. CATEGORY_GROUPS['SCIENTIFIC PUBLICATIONS']
+#: nashmsearch/nashmsearch.msg
+msgid "scientific publications"
+msgstr "vědecké publikace"
+
+#. STYLE_NAMES['AUTO']
+#: nashmsearch/nashmsearch.msg
+msgid "auto"
+msgstr "automaticky"
+
+#. STYLE_NAMES['LIGHT']
+#: nashmsearch/nashmsearch.msg
+msgid "light"
+msgstr "světlý"
+
+#. STYLE_NAMES['DARK']
+#: nashmsearch/nashmsearch.msg
+msgid "dark"
+msgstr "tmavý"
+
+#. STYLE_NAMES['BLACK']
+#: nashmsearch/nashmsearch.msg
+msgid "black"
+msgstr "černý"
+
+#. BRAND_CUSTOM_LINKS['UPTIME']
+#: nashmsearch/nashmsearch.msg
+msgid "Uptime"
+msgstr "Doba provozu"
+
+#. BRAND_CUSTOM_LINKS['ABOUT']
+#: nashmsearch/nashmsearch.msg nashmsearch/templates/simple/base.html:47
+msgid "About"
+msgstr "O Nashm Search"
+
+#. WEATHER_TERMS['AVERAGE TEMP.']
+#: nashmsearch/nashmsearch.msg
+msgid "Average temp."
+msgstr "Prům. teplota"
+
+#. WEATHER_TERMS['CLOUD COVER']
+#: nashmsearch/nashmsearch.msg
+msgid "Cloud cover"
+msgstr "Pokrytí mraky"
+
+#. WEATHER_TERMS['CONDITION']
+#: nashmsearch/nashmsearch.msg
+msgid "Condition"
+msgstr "Stav"
+
+#. WEATHER_TERMS['CURRENT CONDITION']
+#: nashmsearch/nashmsearch.msg
+msgid "Current condition"
+msgstr "Aktuální stav"
+
+#. WEATHER_TERMS['EVENING']
+#: nashmsearch/nashmsearch.msg
+msgid "Evening"
+msgstr "Večer"
+
+#. WEATHER_TERMS['FEELS LIKE']
+#: nashmsearch/nashmsearch.msg
+msgid "Feels like"
+msgstr "Pocitová teplota"
+
+#. WEATHER_TERMS['HUMIDITY']
+#: nashmsearch/nashmsearch.msg nashmsearch/templates/simple/answer/weather.html:29
+msgid "Humidity"
+msgstr "Vlhkost"
+
+#. WEATHER_TERMS['MAX TEMP.']
+#: nashmsearch/nashmsearch.msg
+msgid "Max temp."
+msgstr "Max. teplota"
+
+#. WEATHER_TERMS['MIN TEMP.']
+#: nashmsearch/nashmsearch.msg
+msgid "Min temp."
+msgstr "Min. teplota"
+
+#. WEATHER_TERMS['MORNING']
+#: nashmsearch/nashmsearch.msg
+msgid "Morning"
+msgstr "Ráno"
+
+#. WEATHER_TERMS['NIGHT']
+#: nashmsearch/nashmsearch.msg
+msgid "Night"
+msgstr "Noc"
+
+#. WEATHER_TERMS['NOON']
+#: nashmsearch/nashmsearch.msg
+msgid "Noon"
+msgstr "Poledne"
+
+#. WEATHER_TERMS['PRESSURE']
+#: nashmsearch/nashmsearch.msg nashmsearch/templates/simple/answer/weather.html:25
+msgid "Pressure"
+msgstr "Tlak"
+
+#. WEATHER_TERMS['SUNRISE']
+#: nashmsearch/nashmsearch.msg
+msgid "Sunrise"
+msgstr "Východ slunce"
+
+#. WEATHER_TERMS['SUNSET']
+#: nashmsearch/nashmsearch.msg
+msgid "Sunset"
+msgstr "Západ slunce"
+
+#. WEATHER_TERMS['TEMPERATURE']
+#: nashmsearch/nashmsearch.msg nashmsearch/templates/simple/answer/weather.html:17
+msgid "Temperature"
+msgstr "Teplota"
+
+#. WEATHER_TERMS['UV INDEX']
+#: nashmsearch/nashmsearch.msg
+msgid "UV index"
+msgstr "UV index"
+
+#. WEATHER_TERMS['VISIBILITY']
+#: nashmsearch/nashmsearch.msg
+msgid "Visibility"
+msgstr "Viditelnost"
+
+#. WEATHER_TERMS['WIND']
+#: nashmsearch/nashmsearch.msg nashmsearch/templates/simple/answer/weather.html:23
+msgid "Wind"
+msgstr "Vítr"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Clear sky"
+msgstr "Jasno"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Partly cloudy"
+msgstr "Částečně zataženo"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Cloudy"
+msgstr "Oblačno"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Fair"
+msgstr "Polojasno"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Fog"
+msgstr "Mlha"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Light rain and thunder"
+msgstr "Slabý déšť a bouřky"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Light rain showers and thunder"
+msgstr "Slabé dešťové přeháňky a bouřky"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Light rain showers"
+msgstr "Slabé dešťové přeháňky"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Light rain"
+msgstr "Slabý déšť"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Rain and thunder"
+msgstr "Déšť a bouřky"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Rain showers and thunder"
+msgstr "Dešťové přeháňky a bouřky"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Rain showers"
+msgstr "Dešťové přeháňky"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Rain"
+msgstr "Déšť"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Heavy rain and thunder"
+msgstr "Silný déšť s bouří"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Heavy rain showers and thunder"
+msgstr "Silné dešťové přeháňky a bouřky"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Heavy rain showers"
+msgstr "Silné dešťové přeháňky"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Heavy rain"
+msgstr "Silný déšť"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Light sleet and thunder"
+msgstr "Slabý déšť se sněhem a bouřky"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Light sleet showers and thunder"
+msgstr "Slabé přeháňky deště se sněhem a bouřky"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Light sleet showers"
+msgstr "Slabé přeháňky deště se sněhem"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Light sleet"
+msgstr "Lehké sněžení"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Sleet and thunder"
+msgstr "Déšť se sněhem a bouřky"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Sleet showers and thunder"
+msgstr "Přeháňky deště se sněhem a bouřky"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Sleet showers"
+msgstr "Přeháňky deště se sněhem"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Sleet"
+msgstr "Plískanice"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Heavy sleet and thunder"
+msgstr "Silný déšť se sněhem a bouřky"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Heavy sleet showers and thunder"
+msgstr "Silné přeháňky deště se sněhem a bouřky"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Heavy sleet showers"
+msgstr "Silné přeháňky deště se sněhem"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Heavy sleet"
+msgstr "Silný déšť se sněhem"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Light snow and thunder"
+msgstr "Slabé sněžení a bouřky"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Light snow showers and thunder"
+msgstr "Slabé sněhové přeháňky a bouřky"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Light snow showers"
+msgstr "Slabé sněhové přeháňky"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Light snow"
+msgstr "Slabé sněžení"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Snow and thunder"
+msgstr "Sníh a bouřky"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Snow showers and thunder"
+msgstr "Sněhové přeháňky a bouřky"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Snow showers"
+msgstr "Sněhové přeháňky"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Snow"
+msgstr "Sníh"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Heavy snow and thunder"
+msgstr "Silné sněžení a bouřky"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Heavy snow showers and thunder"
+msgstr "Silné sněhové přeháňky a bouřky"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Heavy snow showers"
+msgstr "Silné sněhové přeháňky"
+
+#. WEATHER_CONDITIONS
+#: nashmsearch/nashmsearch.msg
+msgid "Heavy snow"
+msgstr "Silné sněžení"
+
+#. SOCIAL_MEDIA_TERMS['SUBSCRIBERS']
+#: nashmsearch/engines/lemmy.py:85 nashmsearch/nashmsearch.msg
+msgid "subscribers"
+msgstr "odběratelé"
+
+#. SOCIAL_MEDIA_TERMS['POSTS']
+#: nashmsearch/engines/lemmy.py:86 nashmsearch/nashmsearch.msg
+msgid "posts"
+msgstr "příspěvky"
+
+#. SOCIAL_MEDIA_TERMS['ACTIVE USERS']
+#: nashmsearch/engines/lemmy.py:87 nashmsearch/nashmsearch.msg
+msgid "active users"
+msgstr "aktivní uživatelé"
+
+#. SOCIAL_MEDIA_TERMS['COMMENTS']
+#: nashmsearch/engines/discourse.py:157 nashmsearch/engines/hackernews.py:83
+#: nashmsearch/engines/lemmy.py:130 nashmsearch/nashmsearch.msg
+msgid "comments"
+msgstr "komentáře"
+
+#. SOCIAL_MEDIA_TERMS['USER']
+#: nashmsearch/engines/lemmy.py:129 nashmsearch/engines/lemmy.py:164 nashmsearch/nashmsearch.msg
+msgid "user"
+msgstr "uživatel"
+
+#. SOCIAL_MEDIA_TERMS['COMMUNITY']
+#: nashmsearch/engines/lemmy.py:131 nashmsearch/engines/lemmy.py:165 nashmsearch/nashmsearch.msg
+msgid "community"
+msgstr "komunita"
+
+#. SOCIAL_MEDIA_TERMS['POINTS']
+#: nashmsearch/engines/hackernews.py:83 nashmsearch/nashmsearch.msg
+msgid "points"
+msgstr "body"
+
+#. SOCIAL_MEDIA_TERMS['TITLE']
+#: nashmsearch/nashmsearch.msg
+msgid "title"
+msgstr "název"
+
+#. SOCIAL_MEDIA_TERMS['AUTHOR']
+#: nashmsearch/engines/hackernews.py:86 nashmsearch/nashmsearch.msg
+msgid "author"
+msgstr "autor"
+
+#. SOCIAL_MEDIA_TERMS['THREAD OPEN']
+#: nashmsearch/engines/discourse.py:149 nashmsearch/nashmsearch.msg
+msgid "open"
+msgstr "otevřené"
+
+#. SOCIAL_MEDIA_TERMS['THREAD CLOSED']
+#: nashmsearch/engines/discourse.py:149 nashmsearch/nashmsearch.msg
+msgid "closed"
+msgstr "zavřené"
+
+#. SOCIAL_MEDIA_TERMS['THREAD ANSWERED']
+#: nashmsearch/engines/discourse.py:160 nashmsearch/nashmsearch.msg
+msgid "answered"
+msgstr "zodpovězené"
+
+#: nashmsearch/webapp.py:326
+msgid "No item found"
+msgstr "Nic nenalezeno"
+
+#: nashmsearch/engines/qwant.py:286
+#: nashmsearch/templates/simple/result_templates/images.html:62 nashmsearch/webapp.py:328
+msgid "Source"
+msgstr "zdroj"
+
+#: nashmsearch/webapp.py:330
+msgid "Error loading the next page"
+msgstr "Chyba při načítání další stránky"
+
+#: nashmsearch/webapp.py:478 nashmsearch/webapp.py:876
+msgid "Invalid settings, please edit your preferences"
+msgstr "Neplatné nastavení, upravte své předvolby"
+
+#: nashmsearch/webapp.py:494
+msgid "Invalid settings"
+msgstr "Neplatné nastavení"
+
+#: nashmsearch/webapp.py:570 nashmsearch/webapp.py:660
+msgid "search error"
+msgstr "chyba vyhledávání"
+
+#: nashmsearch/webutils.py:36
+msgid "timeout"
+msgstr "čas vypršel"
+
+#: nashmsearch/webutils.py:37
+msgid "parsing error"
+msgstr "chyba parsování"
+
+#: nashmsearch/webutils.py:38
+msgid "HTTP protocol error"
+msgstr "chyba HTTP protokolu"
+
+#: nashmsearch/webutils.py:39
+msgid "network error"
+msgstr "síťová chyba"
+
+#: nashmsearch/webutils.py:40
+msgid "SSL error: certificate validation has failed"
+msgstr "chyba SSL: ověření certifikátu selhalo"
+
+#: nashmsearch/webutils.py:42
+msgid "unexpected crash"
+msgstr "nečekaná chyba"
+
+#: nashmsearch/webutils.py:49
+msgid "HTTP error"
+msgstr "chyba HTTP"
+
+#: nashmsearch/webutils.py:50
+msgid "HTTP connection error"
+msgstr "Chyba spojení HTTP"
+
+#: nashmsearch/webutils.py:56
+msgid "proxy error"
+msgstr "chyba proxy"
+
+#: nashmsearch/webutils.py:57
+msgid "CAPTCHA"
+msgstr "CAPTCHA"
+
+#: nashmsearch/webutils.py:58
+msgid "too many requests"
+msgstr "příliš mnoho požadavků"
+
+#: nashmsearch/webutils.py:59
+msgid "access denied"
+msgstr "přístup odepřen"
+
+#: nashmsearch/webutils.py:60
+msgid "server API error"
+msgstr "chyba API serveru"
+
+#: nashmsearch/webutils.py:79
+msgid "Suspended"
+msgstr "Pozastaveno"
+
+#: nashmsearch/webutils.py:307
+#, python-brace-format
+msgid "{minutes} minute(s) ago"
+msgstr "před {minutes} minutami"
+
+#: nashmsearch/webutils.py:308
+#, python-brace-format
+msgid "{hours} hour(s), {minutes} minute(s) ago"
+msgstr "před {hours} hodinami, {minutes} minutami"
+
+#: nashmsearch/answerers/random.py:68
+msgid "Generate different random values"
+msgstr "Generování náhodných hodnot"
+
+#: nashmsearch/answerers/statistics.py:37
+#, python-brace-format
+msgid "Compute {func} of the arguments"
+msgstr "Vypočítat {func} argumentů"
+
+#: nashmsearch/engines/boardreader.py:108
+#, python-brace-format
+msgid "Posted by {author}"
+msgstr "Autor: {author}"
+
+#: nashmsearch/engines/openstreetmap.py:155
+msgid "Show route in map .."
+msgstr "Zobrazit trasu na mapě .."
+
+#: nashmsearch/engines/pdbe.py:96
+#, python-brace-format
+msgid "{title} (OBSOLETE)"
+msgstr "{title} (ZASTARALÉ)"
+
+#: nashmsearch/engines/pdbe.py:103
+msgid "This entry has been superseded by"
+msgstr "Tato položka byla nahrazena položkou"
+
+#: nashmsearch/engines/qwant.py:288
+msgid "Channel"
+msgstr "Kanál"
+
+#: nashmsearch/engines/radio_browser.py:162
+msgid "bitrate"
+msgstr "datový tok"
+
+#: nashmsearch/engines/radio_browser.py:163
+msgid "votes"
+msgstr "hlasy"
+
+#: nashmsearch/engines/radio_browser.py:164
+msgid "clicks"
+msgstr "kliknutí"
+
+#: nashmsearch/engines/semantic_scholar.py:141
+#, python-brace-format
+msgid ""
+"{numCitations} citations from the year {firstCitationVelocityYear} to "
+"{lastCitationVelocityYear}"
+msgstr ""
+"{numCitations} citace z roku {firstCitationVelocityYear} do "
+"{lastCitationVelocityYear}"
+
+#: nashmsearch/engines/tineye.py:42
+msgid ""
+"Could not read that image url. This may be due to an unsupported file "
+"format. TinEye only supports images that are JPEG, PNG, GIF, BMP, TIFF or"
+" WebP."
+msgstr ""
+"Nelze načíst url adresu obrázku. Příčinou může být nepodporovaný formát "
+"souboru. TinEye podporuje pouze obrázky ve formátu JPEG, PNG, GIF, BMP, "
+"TIFF nebo WebP."
+
+#: nashmsearch/engines/tineye.py:48
+msgid ""
+"The image is too simple to find matches. TinEye requires a basic level of"
+" visual detail to successfully identify matches."
+msgstr ""
+"Obrázek je příliš jednoduchý na to, aby bylo možné najít shody. TinEye "
+"vyžaduje základní úroveň vizuálních detailů pro úspěšnou identifikaci."
+
+#: nashmsearch/engines/tineye.py:53
+msgid "The image could not be downloaded."
+msgstr "Obrázek se nepodařilo stáhnout."
+
+#: nashmsearch/engines/zlibrary.py:80
+msgid "Language"
+msgstr "Jazyk"
+
+#: nashmsearch/engines/zlibrary.py:81
+msgid "Book rating"
+msgstr "Hodnocení knih"
+
+#: nashmsearch/engines/zlibrary.py:82
+msgid "File quality"
+msgstr "Množství souborů"
+
+#: nashmsearch/plugins/ahmia_filter.py:33
+msgid "Ahmia blacklist"
+msgstr "Seznam blokování Ahmia"
+
+#: nashmsearch/plugins/ahmia_filter.py:34
+msgid "Filter out onion results that appear in Ahmia's blacklist."
+msgstr "Filtrovat výsledky onion, které se objeví na seznamu zakázaných Ahmia."
+
+#: nashmsearch/plugins/calculator.py:25
+msgid "Calculator"
+msgstr "Kalkulačka"
+
+#: nashmsearch/plugins/calculator.py:26
+msgid "Parses and solves mathematical expressions."
+msgstr "Zpracovává a řeší matematické výrazy."
+
+#: nashmsearch/plugins/hash_plugin.py:33
+msgid "Hash plugin"
+msgstr "Doplněk hashe"
+
+#: nashmsearch/plugins/hash_plugin.py:35
+msgid ""
+"Converts strings to different hash digests. Available functions: md5, "
+"sha1, sha224, sha256, sha384, sha512."
+msgstr ""
+"Převést řetězce na různé hash digesty. Dostupné funkce: md5, sha1, "
+"sha224, sha256, sha384, sha512."
+
+#: nashmsearch/plugins/hash_plugin.py:63
+msgid "hash digest"
+msgstr "hash hodnota"
+
+#: nashmsearch/plugins/hostnames.py:119
+msgid "Hostnames plugin"
+msgstr "Doplněk hostitelských jmen"
+
+#: nashmsearch/plugins/hostnames.py:120
+msgid "Rewrite hostnames and remove or prioritize results based on the hostname"
+msgstr ""
+"Přepsat názvy hostitelů a odstranit nebo upřednostnit výsledky v "
+"závislosti na názvu hostitele"
+
+#: nashmsearch/plugins/infinite_scroll.py:25
+msgid "Infinite scroll"
+msgstr "Nekonečné výsledky"
+
+#: nashmsearch/plugins/infinite_scroll.py:26
+msgid ""
+"Automatically loads the next page when scrolling to bottom of the current"
+" page"
+msgstr "Automaticky načte další stránku při posunutí na konec aktuální stránky"
+
+#: nashmsearch/plugins/oa_doi_rewrite.py:54
+msgid "Open Access DOI rewrite"
+msgstr "Přesměrování na Open Access DOI"
+
+#: nashmsearch/plugins/oa_doi_rewrite.py:55
+msgid ""
+"Avoid paywalls by redirecting to open-access versions of publications "
+"when available"
+msgstr ""
+"Automaticky přesměrovat na volně přístupné verze publikací místo "
+"placených, pokud je to možné"
+
+#: nashmsearch/plugins/self_info.py:37
+msgid "Self Information"
+msgstr "Informace o sobě"
+
+#: nashmsearch/plugins/self_info.py:39
+msgid ""
+"Displays your IP if the query is \"ip\" and your user agent if the query "
+"is \"user-agent\"."
+msgstr ""
+"Zobrazí vaší IP, pokud je dotaz „ip“ a váš uživatelský agent, pokud je "
+"dotaz „user-agent“."
+
+#: nashmsearch/plugins/self_info.py:53
+msgid "Your IP is: "
+msgstr "Vaše IP: "
+
+#: nashmsearch/plugins/self_info.py:57
+msgid "Your user-agent is: "
+msgstr "Váš uživatelský agent: "
+
+#: nashmsearch/plugins/time_zone.py:33
+msgid "Timezones plugin"
+msgstr "Doplněk časových pásem"
+
+#: nashmsearch/plugins/time_zone.py:34
+msgid "Display the current time on different time zones."
+msgstr "Zobrazit aktuální čas v různých časových pásmech."
+
+#: nashmsearch/plugins/tor_check.py:41
+msgid "Tor check plugin"
+msgstr "Doplněk kontroly Toru"
+
+#: nashmsearch/plugins/tor_check.py:43
+msgid ""
+"This plugin checks if the address of the request is a Tor exit-node, and "
+"informs the user if it is; like check.torproject.org, but from Nashm Search."
+msgstr ""
+"Tento doplněk kontroluje, zda je adresa požadavku výstupním uzlem sítě "
+"Tor, a informuje uživatele, pokud tomu tak je; jako check.torproject.org,"
+" ale od Nashm Search."
+
+#: nashmsearch/plugins/tor_check.py:64
+msgid "Could not download the list of Tor exit-nodes from"
+msgstr "Nepodařilo se stáhnout seznam výstupních uzlů sítě Tor z"
+
+#: nashmsearch/plugins/tor_check.py:71
+msgid "You are using Tor and it looks like you have the external IP address"
+msgstr "Používáte Tor a zdá se, že máte externí IP adresu"
+
+#: nashmsearch/plugins/tor_check.py:75
+msgid "You are not using Tor and you have the external IP address"
+msgstr "Nepoužíváte Tor a máte externí IP adresu"
+
+#: nashmsearch/plugins/tracker_url_remover.py:35
+msgid "Tracker URL remover"
+msgstr "Odstranit sledovací URL"
+
+#: nashmsearch/plugins/tracker_url_remover.py:36
+msgid "Remove trackers arguments from the returned URL"
+msgstr "Odstranit sledovací parametry z načtených URL"
+
+#: nashmsearch/plugins/unit_converter.py:42
+msgid "Unit converter plugin"
+msgstr "Doplněk převodu jednotek"
+
+#: nashmsearch/plugins/unit_converter.py:43
+msgid "Convert between units"
+msgstr "Převod mezi jednotkami"
+
+#: nashmsearch/result_types/answer.py:223
+#, python-brace-format
+msgid "{location}: {temperature}, {condition}"
+msgstr "{location}: {temperature}, {condition}"
+
+#: nashmsearch/templates/simple/404.html:4
+msgid "Page not found"
+msgstr "Stránka nenalezena"
+
+#: nashmsearch/templates/simple/404.html:6
+#, python-format
+msgid "Go to %(search_page)s."
+msgstr "Přejít na %(search_page)s."
+
+#: nashmsearch/templates/simple/404.html:6
+msgid "search page"
+msgstr "stránka vyhledávání"
+
+#: nashmsearch/templates/simple/base.html:51
+msgid "Donate"
+msgstr "Dar"
+
+#: nashmsearch/templates/simple/base.html:56 nashmsearch/templates/simple/base.html:58
+#: nashmsearch/templates/simple/preferences.html:152
+msgid "Preferences"
+msgstr "Nastavení"
+
+#: nashmsearch/templates/simple/base.html:69
+msgid "Powered by"
+msgstr "Poháněno softwarem"
+
+#: nashmsearch/templates/simple/base.html:69
+msgid "a privacy-respecting, open metasearch engine"
+msgstr "otevřený, metavyhledávající engine, respektující soukromí"
+
+#: nashmsearch/templates/simple/base.html:70
+#: nashmsearch/templates/simple/result_templates/packages.html:59
+msgid "Source code"
+msgstr "Zdrojový kód"
+
+#: nashmsearch/templates/simple/base.html:71
+msgid "Issue tracker"
+msgstr "Hlášení chyb"
+
+#: nashmsearch/templates/simple/base.html:72 nashmsearch/templates/simple/stats.html:17
+msgid "Engine stats"
+msgstr "Statistiky vyhledávače"
+
+#: nashmsearch/templates/simple/base.html:74
+msgid "Public instances"
+msgstr "Veřejné instance"
+
+#: nashmsearch/templates/simple/base.html:77
+msgid "Privacy policy"
+msgstr "Zásady soukromí"
+
+#: nashmsearch/templates/simple/base.html:80
+msgid "Contact instance maintainer"
+msgstr "Kontaktujte správce instance"
+
+#: nashmsearch/templates/simple/categories.html:30
+msgid "Click on the magnifier to perform search"
+msgstr "Vyhledávání provedete kliknutím na lupu"
+
+#: nashmsearch/templates/simple/macros.html:41
+msgid "Length"
+msgstr "Délka"
+
+#: nashmsearch/templates/simple/macros.html:42
+#: nashmsearch/templates/simple/result_templates/paper.html:74
+msgid "Views"
+msgstr "Zhlédnutí"
+
+#: nashmsearch/templates/simple/macros.html:43
+#: nashmsearch/templates/simple/result_templates/file.html:18
+#: nashmsearch/templates/simple/result_templates/images.html:52
+#: nashmsearch/templates/simple/result_templates/paper.html:14
+msgid "Author"
+msgstr "Autor"
+
+#: nashmsearch/templates/simple/macros.html:51
+msgid "cached"
+msgstr "archivovaná verze"
+
+#: nashmsearch/templates/simple/preferences.html:65
+msgid "No HTTPS"
+msgstr "Žádné HTTPS"
+
+#: nashmsearch/templates/simple/elements/engines_msg.html:14
+#: nashmsearch/templates/simple/preferences.html:69
+#: nashmsearch/templates/simple/preferences.html:70
+msgid "View error logs and submit a bug report"
+msgstr "Zobrazit ladící záznamy a poslat hlášení o chybě"
+
+#: nashmsearch/templates/simple/preferences.html:74
+msgid "!bang for this engine"
+msgstr "!bang pro tento vyhledávač"
+
+#: nashmsearch/templates/simple/preferences.html:80
+msgid "!bang for its categories"
+msgstr "!bang pro své kategorie"
+
+#: nashmsearch/templates/simple/preferences.html:102
+#: nashmsearch/templates/simple/stats.html:63
+msgid "Median"
+msgstr "Medián"
+
+#: nashmsearch/templates/simple/preferences.html:103
+#: nashmsearch/templates/simple/stats.html:69
+msgid "P80"
+msgstr "P80"
+
+#: nashmsearch/templates/simple/preferences.html:104
+#: nashmsearch/templates/simple/stats.html:75
+msgid "P95"
+msgstr "P95"
+
+#: nashmsearch/templates/simple/preferences.html:134
+msgid "Errors:"
+msgstr "Chyby:"
+
+#: nashmsearch/templates/simple/preferences.html:156
+msgid ""
+"This is a preview of the settings used by the 'Search URL' you used to "
+"get here."
+msgstr ""
+"Toto je náhled nastavení použitých „URL vyhledávání“, pomocí které jste "
+"se sem dostali."
+
+#: nashmsearch/templates/simple/preferences.html:158
+msgid "Press save to copy these preferences to your browser."
+msgstr "Stiskněte uložit pro zkopírování těchto předvoleb do vašeho prohlížeče."
+
+#: nashmsearch/templates/simple/preferences.html:159
+msgid "Click here to view your browser preferences instead:"
+msgstr "Kliknutím sem namísto toho zobrazíte předvolby z vašeho prohlížeče:"
+
+#: nashmsearch/templates/simple/preferences.html:169
+msgid "General"
+msgstr "Obecné"
+
+#: nashmsearch/templates/simple/preferences.html:172
+msgid "Default categories"
+msgstr "Základní kategorie"
+
+#: nashmsearch/templates/simple/preferences.html:200
+msgid "User interface"
+msgstr "Uživatelské rozhraní"
+
+#: nashmsearch/templates/simple/preferences.html:220
+msgid "Privacy"
+msgstr "Soukromí"
+
+#: nashmsearch/templates/simple/preferences.html:235
+#: nashmsearch/templates/simple/result_templates/images.html:63
+msgid "Engines"
+msgstr "Vyhledávače"
+
+#: nashmsearch/templates/simple/preferences.html:237
+msgid "Currently used search engines"
+msgstr "Aktuálně používané vyhledávače"
+
+#: nashmsearch/templates/simple/preferences.html:246
+msgid "Special Queries"
+msgstr "Zvláštní dotazy"
+
+#: nashmsearch/templates/simple/preferences.html:254
+msgid "Cookies"
+msgstr "Cookies"
+
+#: nashmsearch/templates/simple/results.html:32
+msgid "Info"
+msgstr "Informace"
+
+#: nashmsearch/templates/simple/results.html:73
+msgid "Back to top"
+msgstr "Nahoru"
+
+#: nashmsearch/templates/simple/results.html:91
+msgid "Previous page"
+msgstr "Předchozí stránka"
+
+#: nashmsearch/templates/simple/results.html:109
+msgid "Next page"
+msgstr "Další stránka"
+
+#: nashmsearch/templates/simple/search.html:3
+msgid "Display the front page"
+msgstr "Zobrazit úvodní stránku"
+
+#: nashmsearch/templates/simple/search.html:9
+#: nashmsearch/templates/simple/simple_search.html:5
+msgid "Search for..."
+msgstr "Hledat…"
+
+#: nashmsearch/templates/simple/search.html:10
+#: nashmsearch/templates/simple/simple_search.html:6
+msgid "clear"
+msgstr "vyčistit"
+
+#: nashmsearch/templates/simple/search.html:11
+#: nashmsearch/templates/simple/simple_search.html:7
+msgid "search"
+msgstr "vyhledat"
+
+#: nashmsearch/templates/simple/stats.html:20
+msgid "There is currently no data available. "
+msgstr "Aktuálně nejsou k dispozici žádná data. "
+
+#: nashmsearch/templates/simple/preferences/engines.html:24
+#: nashmsearch/templates/simple/stats.html:24
+msgid "Engine name"
+msgstr "Jméno vyhledávače"
+
+#: nashmsearch/templates/simple/stats.html:25
+msgid "Scores"
+msgstr "Skóre"
+
+#: nashmsearch/templates/simple/stats.html:26
+msgid "Result count"
+msgstr "Počet výsledků"
+
+#: nashmsearch/templates/simple/elements/engines_msg.html:7
+#: nashmsearch/templates/simple/preferences/engines.html:30
+#: nashmsearch/templates/simple/stats.html:27
+msgid "Response time"
+msgstr "Čas odpovědi"
+
+#: nashmsearch/templates/simple/preferences/engines.html:34
+#: nashmsearch/templates/simple/stats.html:28
+msgid "Reliability"
+msgstr "Spolehlivost"
+
+#: nashmsearch/templates/simple/stats.html:58
+msgid "Total"
+msgstr "Celkem"
+
+#: nashmsearch/templates/simple/stats.html:59
+msgid "HTTP"
+msgstr "HTTP"
+
+#: nashmsearch/templates/simple/stats.html:60
+msgid "Processing"
+msgstr "Zpracovávám"
+
+#: nashmsearch/templates/simple/stats.html:98
+msgid "Warnings"
+msgstr "Varování"
+
+#: nashmsearch/templates/simple/stats.html:98
+msgid "Errors and exceptions"
+msgstr "Chyby a výjimky"
+
+#: nashmsearch/templates/simple/stats.html:104
+msgid "Exception"
+msgstr "Výjimka"
+
+#: nashmsearch/templates/simple/stats.html:106
+msgid "Message"
+msgstr "Zpráva"
+
+#: nashmsearch/templates/simple/stats.html:108
+msgid "Percentage"
+msgstr "Procenta"
+
+#: nashmsearch/templates/simple/stats.html:110
+msgid "Parameter"
+msgstr "Parametr"
+
+#: nashmsearch/templates/simple/result_templates/code.html:29
+#: nashmsearch/templates/simple/result_templates/file.html:24
+#: nashmsearch/templates/simple/stats.html:118
+msgid "Filename"
+msgstr "Název souboru"
+
+#: nashmsearch/templates/simple/stats.html:119
+msgid "Function"
+msgstr "Funkce"
+
+#: nashmsearch/templates/simple/stats.html:120
+msgid "Code"
+msgstr "Kód"
+
+#: nashmsearch/templates/simple/answer/translations.html:12
+#: nashmsearch/templates/simple/preferences/answerers.html:8
+msgid "Examples"
+msgstr "Příklady"
+
+#: nashmsearch/templates/simple/answer/translations.html:21
+msgid "Definitions"
+msgstr "Definice"
+
+#: nashmsearch/templates/simple/answer/translations.html:30
+msgid "Synonyms"
+msgstr "Synonyma"
+
+#: nashmsearch/templates/simple/answer/weather.html:19
+msgid "Feels Like"
+msgstr "Pocity jako"
+
+#: nashmsearch/templates/simple/elements/answers.html:2
+msgid "Answers"
+msgstr "Odpovědi"
+
+#: nashmsearch/templates/simple/elements/apis.html:3
+msgid "Download results"
+msgstr "Stáhnout výsledky vyhledávání"
+
+#: nashmsearch/templates/simple/elements/corrections.html:2
+msgid "Try searching for:"
+msgstr "Zkuste vyhledat:"
+
+#: nashmsearch/templates/simple/elements/engines_msg.html:4
+msgid "Messages from the search engines"
+msgstr "Hlášení vyhledávačů"
+
+#: nashmsearch/templates/simple/elements/engines_msg.html:7
+msgid "seconds"
+msgstr "sekund"
+
+#: nashmsearch/templates/simple/elements/search_url.html:3
+msgid "Search URL"
+msgstr "URL vyhledávání"
+
+#: nashmsearch/templates/simple/elements/search_url.html:4
+#: nashmsearch/templates/simple/preferences/cookies.html:54
+msgid "Copied"
+msgstr "Zkopírováno"
+
+#: nashmsearch/templates/simple/elements/search_url.html:4
+#: nashmsearch/templates/simple/preferences/cookies.html:54
+msgid "Copy"
+msgstr "Kopírovat"
+
+#: nashmsearch/templates/simple/elements/suggestions.html:3
+msgid "Suggestions"
+msgstr "Návrhy"
+
+#: nashmsearch/templates/simple/filters/languages.html:1
+#: nashmsearch/templates/simple/preferences/language.html:2
+msgid "Search language"
+msgstr "Jazyk hledání"
+
+#: nashmsearch/templates/simple/filters/languages.html:4
+#: nashmsearch/templates/simple/preferences/language.html:7
+msgid "Default language"
+msgstr "Výchozí jazyk"
+
+#: nashmsearch/templates/simple/filters/languages.html:8
+#: nashmsearch/templates/simple/preferences/language.html:11
+msgid "Auto-detect"
+msgstr "Automatická detekce"
+
+#: nashmsearch/templates/simple/filters/safesearch.html:1
+#: nashmsearch/templates/simple/filters/safesearch.html:2
+#: nashmsearch/templates/simple/filters/safesearch.html:3
+#: nashmsearch/templates/simple/filters/safesearch.html:4
+#: nashmsearch/templates/simple/preferences/engines.html:26
+#: nashmsearch/templates/simple/preferences/safesearch.html:2
+msgid "SafeSearch"
+msgstr "Bezpečné vyhledávání"
+
+#: nashmsearch/templates/simple/filters/safesearch.html:2
+#: nashmsearch/templates/simple/preferences/safesearch.html:7
+msgid "Strict"
+msgstr "Přísné"
+
+#: nashmsearch/templates/simple/filters/safesearch.html:3
+#: nashmsearch/templates/simple/preferences/safesearch.html:11
+msgid "Moderate"
+msgstr "Střední"
+
+#: nashmsearch/templates/simple/filters/safesearch.html:4
+#: nashmsearch/templates/simple/preferences/safesearch.html:15
+msgid "None"
+msgstr "Vypnuto"
+
+#: nashmsearch/templates/simple/filters/time_range.html:1
+#: nashmsearch/templates/simple/preferences/engines.html:27
+msgid "Time range"
+msgstr "Časový interval"
+
+#: nashmsearch/templates/simple/filters/time_range.html:3
+msgid "Anytime"
+msgstr "Kdykoli"
+
+#: nashmsearch/templates/simple/filters/time_range.html:6
+msgid "Last day"
+msgstr "Dnes"
+
+#: nashmsearch/templates/simple/filters/time_range.html:9
+msgid "Last week"
+msgstr "Tento týden"
+
+#: nashmsearch/templates/simple/filters/time_range.html:12
+msgid "Last month"
+msgstr "Měsíc"
+
+#: nashmsearch/templates/simple/filters/time_range.html:15
+msgid "Last year"
+msgstr "Rok"
+
+#: nashmsearch/templates/simple/messages/no_cookies.html:3
+msgid "Information!"
+msgstr "Informace!"
+
+#: nashmsearch/templates/simple/messages/no_cookies.html:4
+msgid "currently, there are no cookies defined."
+msgstr "aktuálně nejsou definované žádné cookies."
+
+#: nashmsearch/templates/simple/messages/no_results.html:6
+msgid "Sorry!"
+msgstr "Omlouváme se!"
+
+#: nashmsearch/templates/simple/messages/no_results.html:12
+msgid "No results were found. You can try to:"
+msgstr "Nebyly nalezeny žádné výsledky. Můžete zkusit:"
+
+#: nashmsearch/templates/simple/messages/no_results.html:14
+msgid "There are no more results. You can try to:"
+msgstr "Nenašli jsme žádné další výsledky. Můžete zkusit:"
+
+#: nashmsearch/templates/simple/messages/no_results.html:19
+msgid "Refresh the page."
+msgstr "Znovu načíst stránku."
+
+#: nashmsearch/templates/simple/messages/no_results.html:20
+msgid "Search for another query or select another category (above)."
+msgstr "Vyhledat jinou frázi nebo vybrat jinou kategorii (výše)."
+
+#: nashmsearch/templates/simple/messages/no_results.html:21
+msgid "Change the search engine used in the preferences:"
+msgstr "Změnit použitý vyhledávač v předvolbách:"
+
+#: nashmsearch/templates/simple/messages/no_results.html:22
+msgid "Switch to another instance:"
+msgstr "Přepnout na jinou instanci:"
+
+#: nashmsearch/templates/simple/messages/no_results.html:24
+msgid "Search for another query or select another category."
+msgstr "Vyhledat jiný dotaz nebo vybrat jinou kategorii."
+
+#: nashmsearch/templates/simple/messages/no_results.html:25
+msgid "Go back to the previous page using the previous page button."
+msgstr "Vrátit se zpět na předchozí stranu."
+
+#: nashmsearch/templates/simple/preferences/answerers.html:4
+#: nashmsearch/templates/simple/preferences/engines.html:23
+msgid "Allow"
+msgstr "Povolit"
+
+#: nashmsearch/templates/simple/preferences/answerers.html:5
+msgid "Keywords (first word in query)"
+msgstr "Klíčová slova (první slovo v dotazu)"
+
+#: nashmsearch/templates/simple/preferences/answerers.html:6
+#: nashmsearch/templates/simple/result_templates/packages.html:7
+msgid "Name"
+msgstr "Název"
+
+#: nashmsearch/templates/simple/preferences/answerers.html:7
+msgid "Description"
+msgstr "Popis"
+
+#: nashmsearch/templates/simple/preferences/answerers.html:13
+msgid "This is the list of Nashm Search's instant answering modules."
+msgstr "Toto je seznam našeptávačů Nashm Search."
+
+#: nashmsearch/templates/simple/preferences/answerers.html:29
+msgid "This is the list of plugins."
+msgstr "Toto je seznam doplňků."
+
+#: nashmsearch/templates/simple/preferences/autocomplete.html:2
+msgid "Autocomplete"
+msgstr "Našeptávač"
+
+#: nashmsearch/templates/simple/preferences/autocomplete.html:15
+msgid "Show possible queries as you type"
+msgstr "Zobrazení možných dotazů při psaní"
+
+#: nashmsearch/templates/simple/preferences/center_alignment.html:2
+msgid "Center Alignment"
+msgstr "Zarovnání na střed"
+
+#: nashmsearch/templates/simple/preferences/center_alignment.html:14
+msgid "Display results in the center of the page (Oscar layout)."
+msgstr "Zobrazit výsledky uprostřed stránky (rozložení Oscar)."
+
+#: nashmsearch/templates/simple/preferences/cookies.html:2
+msgid ""
+"This is the list of cookies and their values Nashm Search is storing on your "
+"computer."
+msgstr ""
+"Toto je seznam cookies a jejich hodnoty, které si Nashm Search ukládá na vašem"
+" počítači."
+
+#: nashmsearch/templates/simple/preferences/cookies.html:3
+msgid "With this list, you can assess the transparency of Nashm Search."
+msgstr "Pomocí tohoto seznamu můžete posoudit transparentnost Nashm Search."
+
+#: nashmsearch/templates/simple/preferences/cookies.html:9
+msgid "Cookie name"
+msgstr "Název cookie"
+
+#: nashmsearch/templates/simple/preferences/cookies.html:10
+msgid "Value"
+msgstr "Hodnota"
+
+#: nashmsearch/templates/simple/preferences/cookies.html:23
+msgid "Search URL of the currently saved preferences"
+msgstr "URL pro vyhledávání s aktuálně uloženými předvolbami"
+
+#: nashmsearch/templates/simple/preferences/cookies.html:32
+msgid ""
+"Note: specifying custom settings in the search URL can reduce privacy by "
+"leaking data to the clicked result sites."
+msgstr ""
+"Poznámka: zadaní vlastních nastavení v URL může snížit soukromí "
+"prozrazením dat při kliknutí na výsledky hledání."
+
+#: nashmsearch/templates/simple/preferences/cookies.html:35
+msgid "URL to restore your preferences in another browser"
+msgstr "URL k obnovení vašich preferencí v jiném prohlížeči"
+
+#: nashmsearch/templates/simple/preferences/cookies.html:43
+msgid ""
+"A URL containing your preferences. This URL can be used to restore your "
+"settings on a different device."
+msgstr ""
+"Adresa URL obsahující vaše předvolby. Tuto adresu lze použít k obnovení "
+"vašich nastavení na jiném zařízení."
+
+#: nashmsearch/templates/simple/preferences/cookies.html:46
+msgid "Copy preferences hash"
+msgstr "Kopírovat hash předvoleb"
+
+#: nashmsearch/templates/simple/preferences/cookies.html:57
+msgid "Insert copied preferences hash (without URL) to restore"
+msgstr "Pro obnovení vložte zkopírovaný hash předvoleb (bez adresy URL)"
+
+#: nashmsearch/templates/simple/preferences/cookies.html:59
+msgid "Preferences hash"
+msgstr "Hash předvoleb"
+
+#: nashmsearch/templates/simple/preferences/doi_resolver.html:1
+msgid "Digital Object Identifier (DOI)"
+msgstr "Digital Object Identifier (DOI)"
+
+#: nashmsearch/templates/simple/preferences/doi_resolver.html:6
+msgid "Open Access DOI resolver"
+msgstr "Web pro přesměrování na Open Access DOI"
+
+#: nashmsearch/templates/simple/preferences/doi_resolver.html:18
+msgid "Select service used by DOI rewrite"
+msgstr "Výběr služby použité při přepisu DOI"
+
+#: nashmsearch/templates/simple/preferences/engines.html:9
+msgid ""
+"This tab does not exist in the user interface, but you can search with "
+"these engines via !bangs."
+msgstr ""
+"Tato karta v uživatelském rozhraní neexistuje, ale můžete v nich "
+"vyhledávat pomocí !bangs."
+
+#: nashmsearch/templates/simple/preferences/engines.html:15
+msgid "Enable all"
+msgstr "Povolit vše"
+
+#: nashmsearch/templates/simple/preferences/engines.html:16
+msgid "Disable all"
+msgstr "Zakázat vše"
+
+#: nashmsearch/templates/simple/preferences/engines.html:25
+msgid "!bang"
+msgstr "!bang"
+
+#: nashmsearch/templates/simple/preferences/engines.html:28
+msgid "Weight"
+msgstr "Váha"
+
+#: nashmsearch/templates/simple/preferences/engines.html:32
+msgid "Max time"
+msgstr "Max. čas"
+
+#: nashmsearch/templates/simple/preferences/favicon.html:2
+msgid "Favicon Resolver"
+msgstr "Zobrazit ikony"
+
+#: nashmsearch/templates/simple/preferences/favicon.html:15
+msgid "Display favicons near search results"
+msgstr "Zobrazit ikony webů vedle výsledků vyhledávání"
+
+#: nashmsearch/templates/simple/preferences/footer.html:2
+msgid ""
+"These settings are stored in your cookies. This allows us not to store "
+"this data about you."
+msgstr ""
+"Tato nastavení jsou uložena ve vašich souborech cookie. To nám umožňuje "
+"neukládat data o vás."
+
+#: nashmsearch/templates/simple/preferences/footer.html:3
+msgid "These cookies serve your sole convenience; we don't use them to track you."
+msgstr ""
+"Tyto soubory cookie slouží pouze pro vaše pohodlí; nepoužíváme je, "
+"abychom vás sledovali."
+
+#: nashmsearch/templates/simple/preferences/footer.html:6
+msgid "Save"
+msgstr "Uložit"
+
+#: nashmsearch/templates/simple/preferences/footer.html:9
+msgid "Reset defaults"
+msgstr "Obnovit výchozí"
+
+#: nashmsearch/templates/simple/preferences/footer.html:13
+msgid "Back"
+msgstr "Zpět"
+
+#: nashmsearch/templates/simple/preferences/hotkeys.html:2
+msgid "Hotkeys"
+msgstr "Klávesové zkratky"
+
+#: nashmsearch/templates/simple/preferences/hotkeys.html:13
+msgid "Vim-like"
+msgstr "Podobné editoru Vim"
+
+#: nashmsearch/templates/simple/preferences/hotkeys.html:18
+msgid ""
+"Navigate search results with hotkeys (JavaScript required). Press \"h\" "
+"key on main or result page to get help."
+msgstr ""
+"Procházejte výsledky vyhledávání klávesovými zkratkami (vyžadován "
+"JavaScript). Pro nápovědu stiskněte na hlavní stránce nebo stránce s "
+"výsledky klávesu „H“."
+
+#: nashmsearch/templates/simple/preferences/image_proxy.html:2
+msgid "Image proxy"
+msgstr "Nepřímé vyhledávání obrázků"
+
+#: nashmsearch/templates/simple/preferences/image_proxy.html:14
+msgid "Proxy image results through Nashm Search"
+msgstr "Načítat výsledky hledání obrázků skrze proxy Nashm Search"
+
+#: nashmsearch/templates/simple/preferences/language.html:24
+msgid "What language do you prefer for search?"
+msgstr "Jaký jazyk vyhledávání upřednostňujete?"
+
+#: nashmsearch/templates/simple/preferences/language.html:25
+msgid "Choose Auto-detect to let Nashm Search detect the language of your query."
+msgstr "Zvolte Automaticky detekovat, aby Nashm Search detekoval jazyk vašeho dotazu."
+
+#: nashmsearch/templates/simple/preferences/method.html:2
+msgid "HTTP Method"
+msgstr "Metoda HTTP"
+
+#: nashmsearch/templates/simple/preferences/method.html:14
+msgid "Change how forms are submitted"
+msgstr "Změnit způsob odesílání dotazů"
+
+#: nashmsearch/templates/simple/preferences/query_in_title.html:2
+msgid "Query in the page's title"
+msgstr "Dotaz v titulku stránky"
+
+#: nashmsearch/templates/simple/preferences/query_in_title.html:14
+msgid ""
+"When enabled, the result page's title contains your query. Your browser "
+"can record this title"
+msgstr ""
+"Titulek stránky s výsledky bude obsahovat váš vyhledávací dotaz, pokud "
+"toto zapnete. Váš prohlížeč může tento titulek zaznamenat"
+
+#: nashmsearch/templates/simple/preferences/results_on_new_tab.html:2
+msgid "Results in new tabs"
+msgstr "Výsledky na nových kartách"
+
+#: nashmsearch/templates/simple/preferences/results_on_new_tab.html:14
+msgid "Open result links in new browser tabs"
+msgstr "Otevření odkazů na výsledky v nových kartách prohlížeče"
+
+#: nashmsearch/templates/simple/preferences/safesearch.html:20
+msgid "Filter content"
+msgstr "Filtrovat obsah"
+
+#: nashmsearch/templates/simple/preferences/search_on_category_select.html:2
+msgid "Search on category select"
+msgstr "Spustit vyhledávání při výběru kategorie"
+
+#: nashmsearch/templates/simple/preferences/search_on_category_select.html:14
+msgid ""
+"Perform a search immediately if a category is selected. Disable to select"
+" multiple categories"
+msgstr ""
+"Při výběru kategorie okamžitě provést hledání. Zakažte pro výběr více "
+"kategorií"
+
+#: nashmsearch/templates/simple/preferences/theme.html:2
+msgid "Theme"
+msgstr "Vzhled"
+
+#: nashmsearch/templates/simple/preferences/theme.html:14
+msgid "Change the layout of Nashm Search"
+msgstr "Změnit rozvržení Nashm Search"
+
+#: nashmsearch/templates/simple/preferences/theme.html:19
+msgid "Theme style"
+msgstr "Styl vzhledu"
+
+#: nashmsearch/templates/simple/preferences/theme.html:31
+msgid "Choose auto to follow your browser settings"
+msgstr "Zvolte automaticky pro sledování nastavení vašeho prohlížeče"
+
+#: nashmsearch/templates/simple/preferences/tokens.html:2
+msgid "Engine tokens"
+msgstr "Tokeny vyhledávačů"
+
+#: nashmsearch/templates/simple/preferences/tokens.html:9
+msgid "Access tokens for private engines"
+msgstr "Přístupové tokeny pro soukromé vyhledávače"
+
+#: nashmsearch/templates/simple/preferences/ui_locale.html:2
+msgid "Interface language"
+msgstr "Jazyk rozhraní"
+
+#: nashmsearch/templates/simple/preferences/ui_locale.html:14
+msgid "Change the language of the layout"
+msgstr "Nastavit jazyk rozhraní"
+
+#: nashmsearch/templates/simple/preferences/urlformatting.html:2
+msgid "URL formatting"
+msgstr "Formátování adres URL"
+
+#: nashmsearch/templates/simple/preferences/urlformatting.html:8
+msgid "Pretty"
+msgstr "Pěkné"
+
+#: nashmsearch/templates/simple/preferences/urlformatting.html:13
+msgid "Full"
+msgstr "Plné"
+
+#: nashmsearch/templates/simple/preferences/urlformatting.html:18
+msgid "Host"
+msgstr "Hostitel"
+
+#: nashmsearch/templates/simple/preferences/urlformatting.html:23
+msgid "Change result URL formatting"
+msgstr "Změnit formátování adres URL výsledků"
+
+#: nashmsearch/templates/simple/result_templates/code.html:13
+msgid "Repository"
+msgstr "Organizace"
+
+#: nashmsearch/templates/simple/result_templates/default.html:6
+#: nashmsearch/templates/simple/result_templates/file.html:53
+#: nashmsearch/templates/simple/result_templates/file.html:56
+msgid "show media"
+msgstr "ukázat média"
+
+#: nashmsearch/templates/simple/result_templates/default.html:6
+#: nashmsearch/templates/simple/result_templates/file.html:54
+msgid "hide media"
+msgstr "skrýt média"
+
+#: nashmsearch/templates/simple/result_templates/default.html:14
+#: nashmsearch/templates/simple/result_templates/videos.html:14
+msgid "This site did not provide any description."
+msgstr "Tato stránka nemá žádný popis."
+
+#: nashmsearch/templates/simple/result_templates/file.html:30
+#: nashmsearch/templates/simple/result_templates/images.html:61
+#: nashmsearch/templates/simple/result_templates/torrent.html:18
+msgid "Filesize"
+msgstr "Velikost"
+
+#: nashmsearch/templates/simple/result_templates/file.html:36
+msgid "Date"
+msgstr "Datum"
+
+#: nashmsearch/templates/simple/result_templates/file.html:42
+#: nashmsearch/templates/simple/result_templates/paper.html:44
+msgid "Type"
+msgstr "Typ"
+
+#: nashmsearch/templates/simple/result_templates/file.html:67
+msgid "Download"
+msgstr "Stáhnout"
+
+#: nashmsearch/templates/simple/result_templates/images.html:53
+msgid "Resolution"
+msgstr "Rozlišení"
+
+#: nashmsearch/templates/simple/result_templates/images.html:55
+msgid "Image formats"
+msgstr "Formáty obrázků"
+
+#: nashmsearch/templates/simple/result_templates/images.html:56
+msgid "original format"
+msgstr "původní formát"
+
+#: nashmsearch/templates/simple/result_templates/images.html:64
+msgid "View source"
+msgstr "Zobrazit zdroj"
+
+#: nashmsearch/templates/simple/result_templates/map.html:12
+msgid "address"
+msgstr "adresa"
+
+#: nashmsearch/templates/simple/result_templates/map.html:43
+msgid "show map"
+msgstr "zobrazit mapu"
+
+#: nashmsearch/templates/simple/result_templates/map.html:43
+msgid "hide map"
+msgstr "skrýt mapu"
+
+#: nashmsearch/templates/simple/result_templates/packages.html:12
+msgid "Version"
+msgstr "Verze"
+
+#: nashmsearch/templates/simple/result_templates/packages.html:18
+msgid "Maintainer"
+msgstr "Správce"
+
+#: nashmsearch/templates/simple/result_templates/packages.html:24
+msgid "Updated at"
+msgstr "Aktualizováno"
+
+#: nashmsearch/templates/simple/result_templates/packages.html:30
+#: nashmsearch/templates/simple/result_templates/paper.html:50
+msgid "Tags"
+msgstr "Značky"
+
+#: nashmsearch/templates/simple/result_templates/packages.html:36
+msgid "Popularity"
+msgstr "Popularita"
+
+#: nashmsearch/templates/simple/result_templates/packages.html:42
+msgid "License"
+msgstr "Licence"
+
+#: nashmsearch/templates/simple/result_templates/packages.html:52
+msgid "Project"
+msgstr "Projekt"
+
+#: nashmsearch/templates/simple/result_templates/packages.html:55
+msgid "Project homepage"
+msgstr "Domovská stránka projektu"
+
+#: nashmsearch/templates/simple/result_templates/paper.html:8
+msgid "Published date"
+msgstr "Datum vydání"
+
+#: nashmsearch/templates/simple/result_templates/paper.html:20
+msgid "Journal"
+msgstr "Časopis"
+
+#: nashmsearch/templates/simple/result_templates/paper.html:32
+msgid "Editor"
+msgstr "Editor"
+
+#: nashmsearch/templates/simple/result_templates/paper.html:38
+msgid "Publisher"
+msgstr "Nakladatel"
+
+#: nashmsearch/templates/simple/result_templates/paper.html:56
+msgid "DOI"
+msgstr "DOI"
+
+#: nashmsearch/templates/simple/result_templates/paper.html:62
+msgid "ISSN"
+msgstr "ISSN"
+
+#: nashmsearch/templates/simple/result_templates/paper.html:68
+msgid "ISBN"
+msgstr "ISBN"
+
+#: nashmsearch/templates/simple/result_templates/paper.html:91
+msgid "PDF"
+msgstr "PDF"
+
+#: nashmsearch/templates/simple/result_templates/paper.html:92
+msgid "HTML"
+msgstr "HTML"
+
+#: nashmsearch/templates/simple/result_templates/torrent.html:7
+msgid "magnet link"
+msgstr "odkaz magnet"
+
+#: nashmsearch/templates/simple/result_templates/torrent.html:8
+msgid "torrent file"
+msgstr "soubor torrentu"
+
+#: nashmsearch/templates/simple/result_templates/torrent.html:13
+msgid "Seeder"
+msgstr "Seeder"
+
+#: nashmsearch/templates/simple/result_templates/torrent.html:14
+msgid "Leecher"
+msgstr "Leecher"
+
+#: nashmsearch/templates/simple/result_templates/torrent.html:19
+msgid "Number of Files"
+msgstr "Počet souborů"
+
+#: nashmsearch/templates/simple/result_templates/videos.html:6
+msgid "show video"
+msgstr "zobrazit video"
+
+#: nashmsearch/templates/simple/result_templates/videos.html:6
+msgid "hide video"
+msgstr "skrýt video"
+
+#~ msgid "Engine time (sec)"
+#~ msgstr "Strojový čas (s)"
+
+#~ msgid "Page loads (sec)"
+#~ msgstr "Načítání stránky (s)"
+
+#~ msgid "Errors"
+#~ msgstr "Chyby"
+
+#~ msgid "CAPTCHA required"
+#~ msgstr "Je vyžadována CAPTCHA"
+
+#~ msgid "Rewrite HTTP links to HTTPS if possible"
+#~ msgstr "Přesměrovat HTTP na HTTPS, pokud je to možné"
+
+#~ msgid ""
+#~ "Results are opened in the same "
+#~ "window by default. This plugin "
+#~ "overwrites the default behaviour to open"
+#~ " links on new tabs/windows. (JavaScript "
+#~ "required)"
+#~ msgstr ""
+#~ "Ve výchozím nastavení se výsledky "
+#~ "zobrazují v aktuálním okně. Tento "
+#~ "zásuvný modul umožňuje otevírat odkazy v"
+#~ " novém panelu/okně (vyžaduje JavaScript)."
+
+#~ msgid "Color"
+#~ msgstr "Barva"
+
+#~ msgid "Blue (default)"
+#~ msgstr "Modrá (výchozí)"
+
+#~ msgid "Violet"
+#~ msgstr "Fialová"
+
+#~ msgid "Green"
+#~ msgstr "Zelená"
+
+#~ msgid "Cyan"
+#~ msgstr "Modrozelená"
+
+#~ msgid "Orange"
+#~ msgstr "Oranžová"
+
+#~ msgid "Red"
+#~ msgstr "Červená"
+
+#~ msgid "Category"
+#~ msgstr "Kategorie"
+
+#~ msgid "Block"
+#~ msgstr "Zakázat"
+
+#~ msgid "original context"
+#~ msgstr "původní kontext"
+
+#~ msgid "Plugins"
+#~ msgstr "Zásuvné moduly"
+
+#~ msgid "Answerers"
+#~ msgstr "Odpovídači"
+
+#~ msgid "Avg. time"
+#~ msgstr "Prům. čas"
+
+#~ msgid "show details"
+#~ msgstr "zobrazit podrobnosti"
+
+#~ msgid "hide details"
+#~ msgstr "skrýt podrobnosti"
+
+#~ msgid "Load more..."
+#~ msgstr "Načíst více…"
+
+#~ msgid "Loading..."
+#~ msgstr "Načítání…"
+
+#~ msgid "Change nashmsearch layout"
+#~ msgstr "Motiv rozhraní nashmsearch"
+
+#~ msgid "Proxying image results through nashmsearch"
+#~ msgstr "Načítat výsledky vyhledávání obrázků přes proxy"
+
+#~ msgid "This is the list of nashmsearch's instant answering modules."
+#~ msgstr ""
+#~ "Toto je seznam modulů vyhledávače nashmsearch,"
+#~ " které poskytují okamžité odpovědi."
+
+#~ msgid ""
+#~ "This is the list of cookies and"
+#~ " their values nashmsearch is storing on "
+#~ "your computer."
+#~ msgstr ""
+#~ "Toto je seznam cookies a jejich "
+#~ "hodnot, které nashmsearch ukládá na vašem "
+#~ "počítači."
+
+#~ msgid "With that list, you can assess nashmsearch transparency."
+#~ msgstr "Pomocí něj můžete posoudit, jestli je nashmsearch transparentní."
+
+#~ msgid "It look like you are using nashmsearch first time."
+#~ msgstr "Zdá se, že používáte nashmsearch poprvé."
+
+#~ msgid "Please, try again later or find another nashmsearch instance."
+#~ msgstr "Zkuste to prosím později, nebo použijte jinou instanci nashmsearch."
+
+#~ msgid "Themes"
+#~ msgstr "Motivy"
+
+#~ msgid "Reliablity"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "When enabled, the result page's title"
+#~ " contains your query. Your browser "
+#~ "can record this title."
+#~ msgstr ""
+
+#~ msgid "Method"
+#~ msgstr "Dotazovací metoda"
+
+#~ msgid ""
+#~ "This tab does not show up for "
+#~ "search results but you can search "
+#~ "the engines listed here via bangs."
+#~ msgstr ""
+
+#~ msgid "Advanced settings"
+#~ msgstr "Pokročilá nastavení"
+
+#~ msgid "Close"
+#~ msgstr "Zavřít"
+
+#~ msgid "Language"
+#~ msgstr "Jazyk"
+
+#~ msgid "broken"
+#~ msgstr "rozbitý"
+
+#~ msgid "supported"
+#~ msgstr "podporováno"
+
+#~ msgid "not supported"
+#~ msgstr "nepodporováno"
+
+#~ msgid "about"
+#~ msgstr "o nás"
+
+#~ msgid "Avg."
+#~ msgstr "Prům."
+
+#~ msgid "User Interface"
+#~ msgstr "Uživatelské rozhraní"
+
+#~ msgid "Choose style for this theme"
+#~ msgstr "Styl daného motivu"
+
+#~ msgid "Style"
+#~ msgstr "Styl"
+
+#~ msgid "Show advanced settings"
+#~ msgstr "Zobrazit rozšířená nastavení"
+
+#~ msgid "Show advanced settings panel in the home page by default"
+#~ msgstr ""
+#~ "Ve výchozím stavu zobrazovat na domovské"
+#~ " stránce panel pokročilého nastavení"
+
+#~ msgid "Allow all"
+#~ msgstr "Povolit vše"
+
+#~ msgid "Disable all"
+#~ msgstr "Zakázat vše"
+
+#~ msgid "Selected language"
+#~ msgstr "Váš jazyk vyhledávání"
+
+#~ msgid "Query"
+#~ msgstr "Dotaz"
+
+#~ msgid "save"
+#~ msgstr "uložit"
+
+#~ msgid "back"
+#~ msgstr "zpět"
+
+#~ msgid "Links"
+#~ msgstr "Odkazy"
+
+#~ msgid "RSS subscription"
+#~ msgstr "Odběr RSS"
+
+#~ msgid "Search results"
+#~ msgstr "Výsledky vyhledávání"
+
+#~ msgid "next page"
+#~ msgstr "další stránka"
+
+#~ msgid "previous page"
+#~ msgstr "předchozí stránka"
+
+#~ msgid "Start search"
+#~ msgstr "Začít hledat"
+
+#~ msgid "Clear search"
+#~ msgstr "Smazat vyhledávání"
+
+#~ msgid "Clear"
+#~ msgstr "Smazat"
+
+#~ msgid "stats"
+#~ msgstr "statistiky"
+
+#~ msgid "Heads up!"
+#~ msgstr "Jen krátká informace!"
+
+#~ msgid "It look like you are using Nashm Search first time."
+#~ msgstr "Zdá se, že jste použili Nashm Search poprvé."
+
+#~ msgid "Well done!"
+#~ msgstr "Výborně!"
+
+#~ msgid "Settings saved successfully."
+#~ msgstr "Nastavení úspěšně uloženo."
+
+#~ msgid "Oh snap!"
+#~ msgstr "Ale ne!"
+
+#~ msgid "Something went wrong."
+#~ msgstr "Něco se nepovedlo."
+
+#~ msgid "Date"
+#~ msgstr "Datum"
+
+#~ msgid "Type"
+#~ msgstr "Typ"
+
+#~ msgid "Get image"
+#~ msgstr "Načíst obrázek"
+
+#~ msgid "Center Alignment"
+#~ msgstr ""
+
+#~ msgid "Displays results in the center of the page (Oscar layout)."
+#~ msgstr "Zobrazí výsledky uprostřed stránky (rozložení Oscar)."
+
+#~ msgid "preferences"
+#~ msgstr "nastavení"
+
+#~ msgid "Scores per result"
+#~ msgstr "Skóre na výsledek"
+
+#~ msgid "a privacy-respecting, hackable metasearch engine"
+#~ msgstr "soukromí respektujícím, nastavitelným multivyhledávačem"
+
+#~ msgid "No abstract is available for this publication."
+#~ msgstr "Pro tuto publikaci neexistuje žádný abstrakt."
+
+#~ msgid "Self Informations"
+#~ msgstr "Informace o sobě"
+
+#~ msgid ""
+#~ "Change how forms are submited, <a "
+#~ "href=\"http://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol#Request_methods\""
+#~ " rel=\"external\">learn more about request "
+#~ "methods</a>"
+#~ msgstr ""
+#~ "Určuje způsob odesílání formulářů. Informace"
+#~ " o dotazovacích metodách <a "
+#~ "href=\"http://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol#Request_methods\""
+#~ " rel=\"external\">viz Wikipedie</a>"
+
+#~ msgid ""
+#~ "This plugin checks if the address "
+#~ "of the request is a TOR exit "
+#~ "node, and informs the user if it"
+#~ " is, like check.torproject.org but from "
+#~ "nashmsearch."
+#~ msgstr ""
+#~ "Tento plugin kontroluje, jestli adresa "
+#~ "požadavku je výstupní uzel TORu, a "
+#~ "infromuje uživatele pokud je, jako "
+#~ "check.torproject.org ale od nashmsearch."
+
+#~ msgid ""
+#~ "The TOR exit node list "
+#~ "(https://check.torproject.org/exit-addresses) is "
+#~ "unreachable."
+#~ msgstr ""
+#~ "Seznam výstupních uzlů TOR "
+#~ "(https://check.torproject.org/exit-addresses) je "
+#~ "nedostupný."
+
+#~ msgid "You are using TOR. Your IP address seems to be: {ip_address}."
+#~ msgstr "Používáte TOR. Zdá se, že vaše IP adresa je: {ip_address}."
+
+#~ msgid "You are not using TOR. Your IP address seems to be: {ip_address}."
+#~ msgstr "Nepoužíváte TOR. Zdá se, že vaše IP adresa je: {ip_address}."
+
+#~ msgid ""
+#~ "The could not download the list of"
+#~ " Tor exit-nodes from "
+#~ "https://check.torproject.org/exit-addresses."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "You are using Tor. It looks like"
+#~ " you have this external IP address:"
+#~ " {ip_address}."
+#~ msgstr ""
+
+#~ msgid "You are not using Tor. You have this external IP address: {ip_address}."
+#~ msgstr ""
+
+#~ msgid "Autodetect search language"
+#~ msgstr "Automaticky rozpoznaný jazyk vyhledávání"
+
+#~ msgid "Automatically detect the query search language and switch to it."
+#~ msgstr "Automaticky detekuj jazyk vyhledávaného dotazu a přepni se do něj."
+
+#~ msgid "others"
+#~ msgstr "ostatní"
+
+#~ msgid ""
+#~ "This tab does not show up for "
+#~ "search results, but you can search "
+#~ "the engines listed here via bangs."
+#~ msgstr ""
+#~ "Tato záložka se nezobrazuje ve "
+#~ "výsledcích vyhledávání, ale můžete použít "
+#~ "vyhledávače zde uvedené pomocí vykřičníku."
+
+#~ msgid "Shortcut"
+#~ msgstr "Zkratka"
+
+#~ msgid "!bang"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "This tab dues not exists in the"
+#~ " user interface, but you can search"
+#~ " in these engines by its !bangs."
+#~ msgstr ""
+#~ "Tato karta v uživatelském rozhraní "
+#~ "neexistuje, ale můžete v těchto "
+#~ "vyhledávačích vyhledávat podle jejích !bang."
+
+#~ msgid "Engines cannot retrieve results."
+#~ msgstr "Načtení výsledků vyhledávači se nezdařilo."
+
+#~ msgid "Please, try again later or find another Nashm Search instance."
+#~ msgstr "Prosím zkuste to znovu později, nebo si najděte jinou instanci Nashm Search."
+
+#~ msgid ""
+#~ "Redirect to open-access versions of "
+#~ "publications when available (plugin required)"
+#~ msgstr ""
+#~ "Přesměrovat na volně přístupné verze "
+#~ "publikací, pokud jsou k dispozici "
+#~ "(vyžaduje zásuvný modul)"
+
+#~ msgid "Bang"
+#~ msgstr "!bang"
+
+#~ msgid ""
+#~ "Change how forms are submitted, <a "
+#~ "href=\"http://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol#Request_methods\""
+#~ " rel=\"external\">learn more about request "
+#~ "methods</a>"
+#~ msgstr ""
+#~ "Změna způsobu odesílání formulářů, <a "
+#~ "href=\"http://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol#Request_methods\""
+#~ " rel=\"external\">naočit se více o metodách"
+#~ " žádání</a>"
+
+#~ msgid "On"
+#~ msgstr "Zapnuto"
+
+#~ msgid "Off"
+#~ msgstr "Vypnuto"
+
+#~ msgid "Enabled"
+#~ msgstr "Zapnuto"
+
+#~ msgid "Disabled"
+#~ msgstr "Vypnuto"
+
+#~ msgid ""
+#~ "Perform search immediately if a category"
+#~ " selected. Disable to select multiple "
+#~ "categories. (JavaScript required)"
+#~ msgstr ""
+#~ "Provede hledání okamžitě při výběru "
+#~ "kategorie. Pokud je tato funkce vypnuta,"
+#~ " je možné vybrat více kategorií "
+#~ "(vyžaduje JavaScript)"
+
+#~ msgid "Vim-like hotkeys"
+#~ msgstr "Klávesové zkratky jako v textovém editoru Vim"
+
+#~ msgid ""
+#~ "Navigate search results with Vim-like"
+#~ " hotkeys (JavaScript required). Press \"h\""
+#~ " key on main or result page to"
+#~ " get help."
+#~ msgstr ""
+#~ "Procházení výsledků pomocí kláves stejných "
+#~ "jako v textovém editoru Vim (vyžaduje"
+#~ " JavaScript). Stisknutím klávesy \"h\" na"
+#~ " hlavní stránce či stránce výsledků "
+#~ "zobrazíte nápovědu."
+
+#~ msgid ""
+#~ "we didn't find any results. Please "
+#~ "use another query or search in "
+#~ "more categories."
+#~ msgstr ""
+#~ "Nenašli jsme žádné výsledky. Použijte "
+#~ "prosím jiný dotaz nebo hledejte ve "
+#~ "více kategoriích."
+
+#~ msgid "Rewrite result hostnames or remove results based on the hostname"
+#~ msgstr "Přepsat adresy serverů nebo odstranit výsledky podle adresy"
+
+#~ msgid "Bytes"
+#~ msgstr "bajtů"
+
+#~ msgid "kiB"
+#~ msgstr "kiB"
+
+#~ msgid "MiB"
+#~ msgstr "MiB"
+
+#~ msgid "GiB"
+#~ msgstr "GiB"
+
+#~ msgid "TiB"
+#~ msgstr "TiB"
+
+#~ msgid "Hostname replace"
+#~ msgstr "Nahrazení adresy serveru"
+
+#~ msgid "Error!"
+#~ msgstr "Chyba!"
+
+#~ msgid "Engines cannot retrieve results"
+#~ msgstr "Vyhledávače nemohou získat výsledky"
+
+#~ msgid "Start submiting a new issue on GitHub"
+#~ msgstr "Začněte přidávat novou chybu na Githubu"
+
+#~ msgid "dummy"
+#~ msgstr ""
+
+#~ msgid "Random value generator"
+#~ msgstr "Generátor náhodných hodnot"
+
+#~ msgid "Statistics functions"
+#~ msgstr "Statistické funkce"
+
+#~ msgid "Compute {functions} of the arguments"
+#~ msgstr "Výpočet funkcí {functions} pro daný argument"
+
+#~ msgid "Get directions"
+#~ msgstr "Získat pokyny"
+
+#~ msgid ""
+#~ "Displays your IP if the query is"
+#~ " \"ip\" and your user agent if "
+#~ "the query contains \"user agent\"."
+#~ msgstr ""
+#~ "Umožňuje hledat informace o sobě: \"ip\""
+#~ " zobrazí vaši IP adresu a \"user "
+#~ "agent\" zobrazí identifikátor prohlížeče."
+
+#~ msgid ""
+#~ "Could not download the list of Tor"
+#~ " exit-nodes from: https://check.torproject.org"
+#~ "/exit-addresses"
+#~ msgstr ""
+#~ "Nelze stáhnout seznam výstupních uzlů "
+#~ "Tor z: https://check.torproject.org/exit-addresses"
+
+#~ msgid ""
+#~ "You are using Tor and it looks "
+#~ "like you have this external IP "
+#~ "address: {ip_address}"
+#~ msgstr "Používáte Tor a vypadá to, že máte tuto externí IP adresu: {ip_address}"
+
+#~ msgid ""
+#~ "You are not using Tor and you "
+#~ "have this external IP address: "
+#~ "{ip_address}"
+#~ msgstr "Nepoužíváte Tor a máte tuto externí IP adresu: {ip_address}"
+
+#~ msgid "Keywords"
+#~ msgstr "Klíčová slova"
+
+#~ msgid "/"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Specifying custom settings in the "
+#~ "preferences URL can be used to "
+#~ "sync preferences across devices."
+#~ msgstr ""
+#~ "Zadání vlastních nastavení v URL "
+#~ "předvoleb lze použít k synchronizaci "
+#~ "předvoleb mezi zařízeními."
+
+#~ msgid "proxied"
+#~ msgstr "přes proxy"
+
+#~ msgid ""
+#~ "This tab does not exists in the"
+#~ " user interface, but you can search"
+#~ " in these engines by its !bangs."
+#~ msgstr ""
+#~ "Tato karta v uživatelském rozhraní "
+#~ "neexistuje, ale můžete v těchto "
+#~ "vyhledávačích vyhledávat podle jejích !bang."
+
+#~ msgid "Results on new tabs"
+#~ msgstr "Výsledky na novém panelu"
+
+#~ msgid "Open result links on new browser tabs"
+#~ msgstr "Otevírat výsledky na novém panelu prohlížeče"
+
+#~ msgid "Find stuff as you type"
+#~ msgstr "Vyhledávat během psaní"
+
+#~ msgid "Converts strings to different hash digests."
+#~ msgstr "Převádí řetězce na různé hash hodnoty."
+
+#~ msgid ""
+#~ "Rewrite hostnames, remove results or "
+#~ "prioritize them based on the hostname"
+#~ msgstr ""
+#~ "Přepsat hostitelská jména, odstranit výsledky"
+#~ " nebo je prioritizovat na základě "
+#~ "hostitelského jména"
+
+#~ msgid "With that list, you can assess Nashm Search transparency."
+#~ msgstr "S pomocí tohoto seznamu můžete určit transparentnost Nashm Search."
+
+#~ msgid ""
+#~ "These settings are stored in your "
+#~ "cookies, this allows us not to "
+#~ "store this data about you."
+#~ msgstr ""
+#~ "Tato nastavení jsou uložena ve vašich"
+#~ " cookies, což nám umožňuje tyto data"
+#~ " neuchovávat nikde jinde."
+
+#~ msgid ""
+#~ "These cookies serve your sole "
+#~ "convenience, we don't use these cookies"
+#~ " to track you."
+#~ msgstr ""
+#~ "Tyto cookies existují výhradně pro vaše"
+#~ " pohodlí, nepoužíváme je ke sledování."
+
+#~ msgid "Proxying image results through Nashm Search"
+#~ msgstr "Používat Nashm Search jako prostředníka pro vyhledávání obrázků"
+
+#~ msgid "Automatically load next page when scrolling to bottom of current page"
+#~ msgstr "Automaticky načítat další výsledky při rolování"
+
+#~ msgid ""
+#~ "Perform search immediately if a category"
+#~ " selected. Disable to select multiple "
+#~ "categories"
+#~ msgstr ""
+#~ "Pokud je vybrána kategorie, ihned "
+#~ "provést vyhledávání. Zakažte pro vybrání "
+#~ "několika kategorií"
+
+#~ msgid "Change Nashm Search layout"
+#~ msgstr "Změnit vzhled Nashm Search"
+
+#~ msgid "repo"
+#~ msgstr "repozitář"
+
+#~ msgid "Basic Calculator"
+#~ msgstr "Základní kalkulačka"
+
+#~ msgid "Calculate mathematical expressions via the search bar"
+#~ msgstr "Vypočítejte matematické výrazy pomocí vyhledávací lišty"
+
+#~ msgid ""
+#~ "Automatically load the next page when"
+#~ " scrolling to the bottom of the "
+#~ "current page"
+#~ msgstr "Automaticky načíst další stránku při posunu na konec aktuální stránky"
+
+#~ msgid "Failed checker test(s): "
+#~ msgstr "Neúspešné testy zkoušečů: "
+
+#~ msgid "Checker"
+#~ msgstr "Zkoušeč"
+
+#~ msgid "Failed test"
+#~ msgstr "Test selhal"
+
+#~ msgid "Comment(s)"
+#~ msgstr "Komentář(e)"
+
+#~ msgid "Start submitting a new issue on GitHub"
+#~ msgstr "Přidat nový problém na GitHub"
+
+#~ msgid "Please check for existing bugs about this engine on GitHub"
+#~ msgstr "Zkontrolujte prosím existující chyby tohoto enginu na GitHubu"
+
+#~ msgid "I confirm there is no existing bug about the issue I encounter"
+#~ msgstr ""
+#~ "Potvrzuji, že neexistuje žádná chyba "
+#~ "týkající se problému, se kterým se "
+#~ "setkávám"
+
+#~ msgid "If this is a public instance, please specify the URL in the bug report"
+#~ msgstr "Pokud je toto veřejná instance, uveďte prosím URL v náhlášení chyby"
+
+#~ msgid "Submit a new issue on Github including the above information"
+#~ msgstr "Odeslat nový problém na GitHub včetně výše uvedených informací"
+
+#~ msgid "Supports selected language"
+#~ msgstr "Podporuje vybraný jazyk"
+
+#~ msgid "Number of results"
+#~ msgstr "Počet výsledků"
+
+#~ msgid "Format"
+#~ msgstr "Formát"
+
+#~ msgid "Engine"
+#~ msgstr "Vyhledávač"
+
